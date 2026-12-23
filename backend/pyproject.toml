@@ -1,0 +1,29 @@
+[project]
+name = "dermaflow-backend"
+version = "2.0.0"
+description = "DermaFlow v2 - LangGraph multi-agent dermatology assistant"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "fastapi",
+    "uvicorn[standard]",
+    "python-multipart",
+    "pydantic>=2.7",
+    "pydantic-settings",
+    "langgraph",
+    "langgraph-checkpoint-mongodb",
+    "google-genai",
+    "pinecone",
+    "pypdf",
+    "tavily-python",
+    "pymongo",
+    "numpy",
+    "pillow",
+    "langchain-text-splitters>=1.2.0",
+]
+
+[dependency-groups]
+dev = ["pytest", "httpx"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

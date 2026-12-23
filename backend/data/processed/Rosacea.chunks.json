@@ -1,0 +1,388 @@
+{
+  "key": "6683465c5005346f2a896879a88be2773365f20c",
+  "source": "Rosacea.pdf",
+  "pages": 4,
+  "doc": {
+    "title": "Rosacea Patient Information Leaflet",
+    "publisher": "Primary Care Dermatology Society",
+    "document_type": "patient_leaflet",
+    "audience": "patient",
+    "conditions": [
+      "rosacea"
+    ],
+    "summary": "This patient information leaflet explains the symptoms, types, and causes of rosacea, highlighting common triggers and self-care tips. It advises patients to consult their GP for tailored treatment options such as topical medications or oral antibiotics."
+  },
+  "chunks": [
+    {
+      "id": "doc:rosacea#c000",
+      "text": "Promoting Confident Dermatology Since 1994\nWhat is rosacea?\nRosacea is a long-term skin condition mainly affecting the central face often starting between the age of 30-60 years old. Although rosacea can affect anyone, it is more common in women and those with lighter skin. The severity of rosacea tends to fluctuate.",
+      "embed_text": "Rosacea Patient Information Leaflet overview covering the definition, typical age of onset, and demographic distribution of rosacea.\n\nPCDS Patient Information Leaflet – Rosacea / What is rosacea?\nPromoting Confident Dermatology Since 1994\nWhat is rosacea?\nRosacea is a long-term skin condition mainly affecting the central face often starting between the age of 30-60 years old. Although rosacea can affect anyone, it is more common in women and those with lighter skin. The severity of rosacea tends to fluctuate.",
+      "questions": [
+        "What is rosacea and who does it affect?",
+        "At what age does rosacea usually start?"
+      ],
+      "metadata": {
+        "type": "document",
+        "source": "Rosacea.pdf",
+        "doc_id": "rosacea",
+        "doc_title": "Rosacea Patient Information Leaflet",
+        "publisher": "Primary Care Dermatology Society",
+        "audience": "patient",
+        "section_title": "PCDS Patient Information Leaflet – Rosacea / What is rosacea?",
+        "page_start": 1,
+        "page_end": 1,
+        "chunk_index": 0,
+        "section_type": "overview",
+        "conditions": [
+          "rosacea"
+        ],
+        "symptoms": [],
+        "body_locations": [
+          "central face",
+          "face"
+        ],
+        "treatments": [],
+        "ingredients": [],
+        "severity": "any",
+        "has_safety_warning": false,
+        "is_substantive": true,
+        "summary": "Rosacea is a chronic skin condition primarily affecting the central face, commonly appearing between the ages of 30 and 60."
+      }
+    },
+    {
+      "id": "doc:rosacea#c001",
+      "text": "Rosacea, which may feel sore, mainly affects the cheeks, forehead, chin, and nose. There are several types of rosacea, which is important, as they respond to different treatments. Some people have more than one type.\n• Inflammatory rosacea – small bumps (papules) and pus-filled spots (pustules)\n• Vascular rosacea – frequent flushing/blushing. A red face (erythema) and/or prominent bloods vessels (telangiectasia). The redness is more difficult to see in skin of colour. This type of rosacea does NOT respond to any form of antibiotic\n• Ocular rosacea (sometimes called blepharitis) – sore red eyes with crusting around the eyelashes. A few patients develop more serious eye problems, such as inflammation involving the front part of the eye (rosacea keratitis) causing painful blurred vision\n• Rhinophyma – thickened skin on the nose. If you would like to see images of rosacea refer to the A-Z guidelines from the homepage of www.pcds.org.uk",
+      "embed_text": "Rosacea Patient Information Leaflet symptoms section detailing the various clinical types and physical signs of rosacea.\n\nWhat does rosacea look and feel like?\nRosacea, which may feel sore, mainly affects the cheeks, forehead, chin, and nose. There are several types of rosacea, which is important, as they respond to different treatments. Some people have more than one type.\n• Inflammatory rosacea – small bumps (papules) and pus-filled spots (pustules)\n• Vascular rosacea – frequent flushing/blushing. A red face (erythema) and/or prominent bloods vessels (telangiectasia). The redness is more difficult to see in skin of colour. This type of rosacea does NOT respond to any form of antibiotic\n• Ocular rosacea (sometimes called blepharitis) – sore red eyes with crusting around the eyelashes. A few patients develop more serious eye problems, such as inflammation involving the front part of the eye (rosacea keratitis) causing painful blurred vision\n• Rhinophyma – thickened skin on the nose. If you would like to see images of rosacea refer to the A-Z guidelines from the homepage of www.pcds.org.uk",
+      "questions": [
+        "What are the different types of rosacea?",
+        "What does rosacea look and feel like on the skin and eyes?"
+      ],
+      "metadata": {
+        "type": "document",
+        "source": "Rosacea.pdf",
+        "doc_id": "rosacea",
+        "doc_title": "Rosacea Patient Information Leaflet",
+        "publisher": "Primary Care Dermatology Society",
+        "audience": "patient",
+        "section_title": "What does rosacea look and feel like?",
+        "page_start": 1,
+        "page_end": 1,
+        "chunk_index": 1,
+        "section_type": "symptoms",
+        "conditions": [
+          "rosacea"
+        ],
+        "symptoms": [
+          "soreness",
+          "flushing",
+          "blushing",
+          "red face",
+          "erythema",
+          "prominent blood vessels",
+          "telangiectasia",
+          "papules",
+          "pustules",
+          "crusting around eyelashes",
+          "painful blurred vision",
+          "thickened skin on the nose"
+        ],
+        "body_locations": [
+          "cheeks",
+          "forehead",
+          "chin",
+          "nose",
+          "eyes",
+          "eyelashes"
+        ],
+        "treatments": [],
+        "ingredients": [],
+        "severity": "any",
+        "has_safety_warning": false,
+        "is_substantive": true,
+        "summary": "Rosacea presents in several types including inflammatory, vascular, ocular, and rhinophyma, each with distinct physical signs and symptoms."
+      }
+    },
+    {
+      "id": "doc:rosacea#c002",
+      "text": "The cause is uncertain. One factor in some patients is the mite Demodex folliculorum; this is found on the skin of all humans, although frequently occurs in greater numbers in those with rosacea. Despite of this, rosacea is not contagious (i.e. cannot be passed onto someone else).",
+      "embed_text": "Rosacea Patient Information Leaflet causes section discussing the uncertainty of its origins and the role of Demodex mites.\n\nWhat causes rosacea?\nThe cause is uncertain. One factor in some patients is the mite Demodex folliculorum; this is found on the skin of all humans, although frequently occurs in greater numbers in those with rosacea. Despite of this, rosacea is not contagious (i.e. cannot be passed onto someone else).",
+      "questions": [
+        "What causes rosacea?",
+        "Is rosacea contagious?"
+      ],
+      "metadata": {
+        "type": "document",
+        "source": "Rosacea.pdf",
+        "doc_id": "rosacea",
+        "doc_title": "Rosacea Patient Information Leaflet",
+        "publisher": "Primary Care Dermatology Society",
+        "audience": "patient",
+        "section_title": "What causes rosacea?",
+        "page_start": 1,
+        "page_end": 1,
+        "chunk_index": 2,
+        "section_type": "causes",
+        "conditions": [
+          "rosacea"
+        ],
+        "symptoms": [],
+        "body_locations": [
+          "skin"
+        ],
+        "treatments": [],
+        "ingredients": [],
+        "severity": "na",
+        "has_safety_warning": false,
+        "is_substantive": true,
+        "summary": "The exact cause of rosacea is uncertain, though Demodex folliculorum mites may be a factor, and the condition is not contagious."
+      }
+    },
+    {
+      "id": "doc:rosacea#c003",
+      "text": "The following triggers affect some people with rosacea: • Sunlight • alcohol PCDS Patient Information Leaflet – Rosacea Promoting Confident Dermatology Since 1994 • caffeine and hot drinks • spicy foods",
+      "embed_text": "Rosacea Patient Information Leaflet triggers section listing environmental and dietary factors that provoke symptoms.\n\nWhat else can contribute to rosacea?\nThe following triggers affect some people with rosacea: • Sunlight • alcohol PCDS Patient Information Leaflet – Rosacea Promoting Confident Dermatology Since 1994 • caffeine and hot drinks • spicy foods",
+      "questions": [
+        "What lifestyle factors or foods trigger rosacea?",
+        "Can sunlight and alcohol make rosacea worse?"
+      ],
+      "metadata": {
+        "type": "document",
+        "source": "Rosacea.pdf",
+        "doc_id": "rosacea",
+        "doc_title": "Rosacea Patient Information Leaflet",
+        "publisher": "Primary Care Dermatology Society",
+        "audience": "patient",
+        "section_title": "What else can contribute to rosacea?",
+        "page_start": 1,
+        "page_end": 3,
+        "chunk_index": 3,
+        "section_type": "triggers",
+        "conditions": [
+          "rosacea"
+        ],
+        "symptoms": [],
+        "body_locations": [],
+        "treatments": [],
+        "ingredients": [],
+        "severity": "any",
+        "has_safety_warning": false,
+        "is_substantive": true,
+        "summary": "Common triggers for rosacea include sunlight, alcohol, caffeine, hot drinks, and spicy foods."
+      }
+    },
+    {
+      "id": "doc:rosacea#c004",
+      "text": "• high and low temperatures • exercise like running Things you can do to help yourself Rosacea is not caused by poor hygiene. If you know that a trigger, for example alcohol or spicy food, makes symptoms worse, try to avoid it as much as possible. If the rosacea is made worse by the sun, then wear a sunscreen of at least SPF 30. Avoid soap. Use an unperfumed moisturiser on a regular basis if your skin is dry or sore. Avoid steroid creams as these will make rosacea worse. If you have sore eyes (blepharitis) clean your eyelids at least once a day and take advice from your pharmacist who can recommend eye drops. If you suddenly develop a painful red eye (rosacea keratitis), which may affect your vision, you must report this immediately to a health professional as urgent treatment may be needed to prevent long-term damage to your eye. Fortunately, keratitis is uncommon.",
+      "embed_text": "Rosacea Patient Information Leaflet self-care and safety warnings section outlining practical management tips and red flags.\n\nWhat else can contribute to rosacea?\n• high and low temperatures • exercise like running Things you can do to help yourself Rosacea is not caused by poor hygiene. If you know that a trigger, for example alcohol or spicy food, makes symptoms worse, try to avoid it as much as possible. If the rosacea is made worse by the sun, then wear a sunscreen of at least SPF 30. Avoid soap. Use an unperfumed moisturiser on a regular basis if your skin is dry or sore. Avoid steroid creams as these will make rosacea worse. If you have sore eyes (blepharitis) clean your eyelids at least once a day and take advice from your pharmacist who can recommend eye drops. If you suddenly develop a painful red eye (rosacea keratitis), which may affect your vision, you must report this immediately to a health professional as urgent treatment may be needed to prevent long-term damage to your eye. Fortunately, keratitis is uncommon.",
+      "questions": [
+        "What self-care steps can I take to manage rosacea?",
+        "Should I use steroid creams on my rosacea?",
+        "When should I seek urgent help for rosacea-related eye symptoms?"
+      ],
+      "metadata": {
+        "type": "document",
+        "source": "Rosacea.pdf",
+        "doc_id": "rosacea",
+        "doc_title": "Rosacea Patient Information Leaflet",
+        "publisher": "Primary Care Dermatology Society",
+        "audience": "patient",
+        "section_title": "What else can contribute to rosacea?",
+        "page_start": 1,
+        "page_end": 3,
+        "chunk_index": 4,
+        "section_type": "self_care",
+        "conditions": [
+          "rosacea"
+        ],
+        "symptoms": [
+          "dry skin",
+          "sore skin",
+          "sore red eyes",
+          "painful red eye",
+          "blurred vision"
+        ],
+        "body_locations": [
+          "skin",
+          "eyes",
+          "eyelids",
+          "nose"
+        ],
+        "treatments": [
+          "sunscreen",
+          "moisturiser",
+          "steroid creams",
+          "eye drops"
+        ],
+        "ingredients": [],
+        "severity": "any",
+        "has_safety_warning": true,
+        "is_substantive": true,
+        "summary": "Patients can manage rosacea by avoiding identified triggers, wearing sunscreen, using gentle skincare, and seeking urgent help for severe eye symptoms while avoiding steroid creams."
+      }
+    },
+    {
+      "id": "doc:rosacea#c005",
+      "text": "Take steps to manage stress. Make an appointment at your GP surgery Although there is no cure for rosacea, if you need help there are various treatments that can be prescribed. Treatment options provided by your GP include topical treatments (applied directly to the skin), and oral antibiotics (taken by mouth). Treatment choice depends on the type of rosacea: • Inflammatory rosacea often responds well to topical treatments and oral antibiotics taken for 2-3 months at a time • Vascular rosacea is often more difficult to treat as antibiotic creams and tablets will not help. There is only one topical treatment available to reduce the redness (erythema) and not all patients benefit. Laser treatment can help but is unlikely to be available locally on the NHS and improvements are not permanent. Tablets can sometimes improve flushing. Various cosmetics can often cover up rosacea effectively, and some patients benefit from using skin camouflage to help hide excessive redness.",
+      "embed_text": "Rosacea Patient Information Leaflet treatment section describing prescription options and aesthetic management for different rosacea subtypes.\n\nWhat else can contribute to rosacea?\nTake steps to manage stress. Make an appointment at your GP surgery Although there is no cure for rosacea, if you need help there are various treatments that can be prescribed. Treatment options provided by your GP include topical treatments (applied directly to the skin), and oral antibiotics (taken by mouth). Treatment choice depends on the type of rosacea: • Inflammatory rosacea often responds well to topical treatments and oral antibiotics taken for 2-3 months at a time • Vascular rosacea is often more difficult to treat as antibiotic creams and tablets will not help. There is only one topical treatment available to reduce the redness (erythema) and not all patients benefit. Laser treatment can help but is unlikely to be available locally on the NHS and improvements are not permanent. Tablets can sometimes improve flushing. Various cosmetics can often cover up rosacea effectively, and some patients benefit from using skin camouflage to help hide excessive redness.",
+      "questions": [
+        "What treatments can my GP prescribe for rosacea?",
+        "How are inflammatory and vascular rosacea treated differently?",
+        "Can laser treatment cure my rosacea redness?"
+      ],
+      "metadata": {
+        "type": "document",
+        "source": "Rosacea.pdf",
+        "doc_id": "rosacea",
+        "doc_title": "Rosacea Patient Information Leaflet",
+        "publisher": "Primary Care Dermatology Society",
+        "audience": "patient",
+        "section_title": "What else can contribute to rosacea?",
+        "page_start": 1,
+        "page_end": 3,
+        "chunk_index": 5,
+        "section_type": "treatment",
+        "conditions": [
+          "rosacea"
+        ],
+        "symptoms": [
+          "flushing",
+          "redness",
+          "erythema"
+        ],
+        "body_locations": [
+          "skin",
+          "face"
+        ],
+        "treatments": [
+          "topical treatments",
+          "oral antibiotics",
+          "laser treatment",
+          "tablets",
+          "cosmetics",
+          "skin camouflage"
+        ],
+        "ingredients": [],
+        "severity": "any",
+        "has_safety_warning": false,
+        "is_substantive": true,
+        "summary": "Although there is no cure, various medical treatments like topical medications, oral antibiotics, and lasers can help manage symptoms depending on the specific type of rosacea."
+      }
+    },
+    {
+      "id": "doc:rosacea#c006",
+      "text": "You may have a local skin camouflage service where your PCDS Patient Information Leaflet – Rosacea Promoting Confident Dermatology Since 1994 health professional can refer you, otherwise see the resources section at the bottom of this page • Rhinophyma does not respond to topical treatments or tablets. Carbon dioxide laser therapy and surgery can help but may not be available locally on the NHS (ask your health professional) • Blepharitis may require eye drops and sometimes antibiotics For advice on specific treatments for rosacea refer to the 'Best Practice Concise Guidelines' on the homepage of www.pcds.org.uk. Your mental health Rosacea can have a significant psychological impact and may affect many areas of daily life including work and personal relationships.",
+      "embed_text": "Rosacea Patient Information Leaflet: What else can contribute to rosacea? covering advanced treatments, eye care, skin camouflage, and mental health.\n\nWhat else can contribute to rosacea?\nYou may have a local skin camouflage service where your PCDS Patient Information Leaflet – Rosacea Promoting Confident Dermatology Since 1994 health professional can refer you, otherwise see the resources section at the bottom of this page • Rhinophyma does not respond to topical treatments or tablets. Carbon dioxide laser therapy and surgery can help but may not be available locally on the NHS (ask your health professional) • Blepharitis may require eye drops and sometimes antibiotics For advice on specific treatments for rosacea refer to the 'Best Practice Concise Guidelines' on the homepage of www.pcds.org.uk. Your mental health Rosacea can have a significant psychological impact and may affect many areas of daily life including work and personal relationships.",
+      "questions": [
+        "What treatments are available for rhinophyma?",
+        "Can rosacea affect my mental health?",
+        "Where can I get help for skin camouflage?"
+      ],
+      "metadata": {
+        "type": "document",
+        "source": "Rosacea.pdf",
+        "doc_id": "rosacea",
+        "doc_title": "Rosacea Patient Information Leaflet",
+        "publisher": "Primary Care Dermatology Society",
+        "audience": "patient",
+        "section_title": "What else can contribute to rosacea?",
+        "page_start": 1,
+        "page_end": 3,
+        "chunk_index": 6,
+        "section_type": "treatment",
+        "conditions": [
+          "rosacea"
+        ],
+        "symptoms": [],
+        "body_locations": [
+          "eyes"
+        ],
+        "treatments": [
+          "carbon dioxide laser therapy",
+          "surgery",
+          "eye drops",
+          "antibiotics",
+          "topical treatments",
+          "tablets",
+          "skin camouflage"
+        ],
+        "ingredients": [],
+        "severity": "any",
+        "has_safety_warning": false,
+        "is_substantive": true,
+        "summary": "This section covers advanced rosacea treatments like laser therapy and surgery for rhinophyma, treatments for blepharitis, skin camouflage services, and the psychological impact of the condition."
+      }
+    },
+    {
+      "id": "doc:rosacea#c007",
+      "text": "If the rosacea is affecting your mental health, you should discuss this with a heath professional. Referral to a specialist If your rosacea is not responding adequately to treatment you may need to be referred to a specialist who will be either a Dermatologist or a GPwER in Dermatology (a GP who has also been trained in relevant areas of dermatology). One of the treatments sometimes used to treat inflammatory rosacea is called Isotretinoin.",
+      "embed_text": "Rosacea Patient Information Leaflet: What else can contribute to rosacea? covering specialist referrals and isotretinoin.\n\nWhat else can contribute to rosacea?\nIf the rosacea is affecting your mental health, you should discuss this with a heath professional. Referral to a specialist If your rosacea is not responding adequately to treatment you may need to be referred to a specialist who will be either a Dermatologist or a GPwER in Dermatology (a GP who has also been trained in relevant areas of dermatology). One of the treatments sometimes used to treat inflammatory rosacea is called Isotretinoin.",
+      "questions": [
+        "When should I be referred to a dermatologist for rosacea?",
+        "What is isotretinoin used for in rosacea?"
+      ],
+      "metadata": {
+        "type": "document",
+        "source": "Rosacea.pdf",
+        "doc_id": "rosacea",
+        "doc_title": "Rosacea Patient Information Leaflet",
+        "publisher": "Primary Care Dermatology Society",
+        "audience": "patient",
+        "section_title": "What else can contribute to rosacea?",
+        "page_start": 1,
+        "page_end": 3,
+        "chunk_index": 7,
+        "section_type": "treatment",
+        "conditions": [
+          "rosacea"
+        ],
+        "symptoms": [],
+        "body_locations": [],
+        "treatments": [
+          "isotretinoin",
+          "specialist referral"
+        ],
+        "ingredients": [],
+        "severity": "any",
+        "has_safety_warning": false,
+        "is_substantive": true,
+        "summary": "Patients whose rosacea does not respond to standard treatment may be referred to a specialist dermatologist or GPwER, and may be prescribed isotretinoin for inflammatory rosacea."
+      }
+    },
+    {
+      "id": "doc:rosacea#c008",
+      "text": "The appointment may be face-to-face (the person attends the clinics), or a video call (Teledermatology).\nOther resources for skin camouflage\n• British Association of Skin Camouflage (NHS and private practice) – Email info@skin-camouflage.net Web address www.skin-camouflage.net\n• Changing Faces – Email skincam@changingfaces.org.uk Web address www.changingfaces.org.uk PCDS Patient Information Leaflet – Rosacea Promoting Confident Dermatology Since 1994 Helping with other skin conditions If you, a family member, or friend has an undiagnosed skin condition; the website www.pcds.org.uk contains useful diagnostic tools. On the homepage there are two diagnostic tools:\n• Skin Lesion Diagnostic Tool – for a skin lesion (changes to a small area of skin, lump or bump)\n• General Dermatology Diagnostic Tool – for a rash or other larger area of skin change, or a problem with the hair or nails",
+      "embed_text": "Rosacea Patient Information Leaflet: What will happen when you are referred? covering appointment formats, skin camouflage resources, and diagnostic tools.\n\nWhat will happen when you are referred?\nThe appointment may be face-to-face (the person attends the clinics), or a video call (Teledermatology).\nOther resources for skin camouflage\n• British Association of Skin Camouflage (NHS and private practice) – Email info@skin-camouflage.net Web address www.skin-camouflage.net\n• Changing Faces – Email skincam@changingfaces.org.uk Web address www.changingfaces.org.uk PCDS Patient Information Leaflet – Rosacea Promoting Confident Dermatology Since 1994 Helping with other skin conditions If you, a family member, or friend has an undiagnosed skin condition; the website www.pcds.org.uk contains useful diagnostic tools. On the homepage there are two diagnostic tools:\n• Skin Lesion Diagnostic Tool – for a skin lesion (changes to a small area of skin, lump or bump)\n• General Dermatology Diagnostic Tool – for a rash or other larger area of skin change, or a problem with the hair or nails",
+      "questions": [
+        "What should I expect at a dermatology referral appointment?",
+        "Where can I find skin camouflage services?",
+        "How can I use online diagnostic tools for skin conditions?"
+      ],
+      "metadata": {
+        "type": "document",
+        "source": "Rosacea.pdf",
+        "doc_id": "rosacea",
+        "doc_title": "Rosacea Patient Information Leaflet",
+        "publisher": "Primary Care Dermatology Society",
+        "audience": "patient",
+        "section_title": "What will happen when you are referred?",
+        "page_start": 3,
+        "page_end": 4,
+        "chunk_index": 8,
+        "section_type": "other",
+        "conditions": [
+          "rosacea"
+        ],
+        "symptoms": [],
+        "body_locations": [],
+        "treatments": [
+          "skin camouflage"
+        ],
+        "ingredients": [],
+        "severity": "na",
+        "has_safety_warning": false,
+        "is_substantive": true,
+        "summary": "This section outlines what to expect during a referral appointment, provides contact details for skin camouflage organizations, and lists diagnostic tools on the PCDS website."
+      }
+    }
+  ]
+}

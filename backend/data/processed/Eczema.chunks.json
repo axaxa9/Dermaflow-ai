@@ -1,0 +1,711 @@
+{
+  "key": "4e65bd0d7b79283d5ce43dfff4e81c45497be812",
+  "source": "Eczema.pdf",
+  "pages": 4,
+  "doc": {
+    "title": "Eczema (Atopic Dermatitis) Patient Guide",
+    "publisher": "unknown",
+    "document_type": "patient_leaflet",
+    "audience": "patient",
+    "conditions": [
+      "eczema"
+    ],
+    "summary": "This patient leaflet explains atopic dermatitis in children, outlining causes such as skin barrier dysfunction and family allergy history. It provides practical advice on managing symptoms through regular moisturizing, avoiding soaps and irritants, and cautious dietary management."
+  },
+  "chunks": [
+    {
+      "id": "doc:eczema#c000",
+      "text": "Eczema (atopic dermatitis)\nWhat is eczema?\nEczema, or atopic dermatitis, is a common skin problem in children. About 1 in 3 children under 5 years of age have eczema. It may be worse for the first 2 years of life. The exact cause is not known, but often the child and other family members will have allergic conditions, e.g. hay fever or asthma.\nChildren with eczema have dry, sensitive skin, which becomes itchy. This leads to scratching which means the skin becomes sore and cracked. If the skin then becomes infected the eczema is harder to treat. At times, your child's skin will be good and other times the eczema will flare up (inflammation).\nThis is part of the condition. Flare-ups are more common in winter and when children have mild infection, e.g. a 'cold' or babies are teething.",
+      "embed_text": "This chunk from the Eczema Patient Guide covers the basic overview of atopic dermatitis, including its prevalence in children, symptoms, and flare-up triggers.\n\nEczema (Atopic Dermatitis) Patient Guide / What is eczema?\nEczema (atopic dermatitis)\nWhat is eczema?\nEczema, or atopic dermatitis, is a common skin problem in children. About 1 in 3 children under 5 years of age have eczema. It may be worse for the first 2 years of life. The exact cause is not known, but often the child and other family members will have allergic conditions, e.g. hay fever or asthma.\nChildren with eczema have dry, sensitive skin, which becomes itchy. This leads to scratching which means the skin becomes sore and cracked. If the skin then becomes infected the eczema is harder to treat. At times, your child's skin will be good and other times the eczema will flare up (inflammation).\nThis is part of the condition. Flare-ups are more common in winter and when children have mild infection, e.g. a 'cold' or babies are teething.",
+      "questions": [
+        "What is eczema and why do children get it?",
+        "What are the main symptoms of eczema in young children?",
+        "Why does my child's eczema get worse in the winter?"
+      ],
+      "metadata": {
+        "type": "document",
+        "source": "Eczema.pdf",
+        "doc_id": "eczema",
+        "doc_title": "Eczema (Atopic Dermatitis) Patient Guide",
+        "publisher": "unknown",
+        "audience": "patient",
+        "section_title": "Eczema (Atopic Dermatitis) Patient Guide / What is eczema?",
+        "page_start": 1,
+        "page_end": 1,
+        "chunk_index": 0,
+        "section_type": "overview",
+        "conditions": [
+          "eczema"
+        ],
+        "symptoms": [
+          "dry skin",
+          "sensitive skin",
+          "itchy",
+          "sore",
+          "cracked",
+          "inflammation",
+          "flare-ups"
+        ],
+        "body_locations": [
+          "skin"
+        ],
+        "treatments": [],
+        "ingredients": [],
+        "severity": "any",
+        "has_safety_warning": false,
+        "is_substantive": true,
+        "summary": "Eczema is a common, chronic skin condition in young children characterized by dry, itchy, and easily irritated skin that can flare up during winter or infections."
+      }
+    },
+    {
+      "id": "doc:eczema#c001",
+      "text": "It is not well understood why some people develop eczema and others don't. A person with a history of asthma, food allergy as a baby or hay fever, or a family history of these conditions, is more likely to develop eczema.\nDry, itchy skin with eczema has less oils and fats in the skin. A damaged barrier lets moisture escape; irritants get in In people with eczema the skin barrier works less well than in people without eczema. The skin dries out easily. Irritants get into the gaps in the barrier, leading to redness, irritation and itch. Using moisturiser often and avoiding irritants are the most important ways to control eczema.",
+      "embed_text": "This chunk from the Eczema Patient Guide explains the causes and skin barrier dysfunction associated with atopic dermatitis.\n\nWhat is the cause?\nIt is not well understood why some people develop eczema and others don't. A person with a history of asthma, food allergy as a baby or hay fever, or a family history of these conditions, is more likely to develop eczema.\nDry, itchy skin with eczema has less oils and fats in the skin. A damaged barrier lets moisture escape; irritants get in In people with eczema the skin barrier works less well than in people without eczema. The skin dries out easily. Irritants get into the gaps in the barrier, leading to redness, irritation and itch. Using moisturiser often and avoiding irritants are the most important ways to control eczema.",
+      "questions": [
+        "What causes eczema and dry skin?",
+        "Why is my child's skin barrier damaged?",
+        "What is the most important way to control eczema?"
+      ],
+      "metadata": {
+        "type": "document",
+        "source": "Eczema.pdf",
+        "doc_id": "eczema",
+        "doc_title": "Eczema (Atopic Dermatitis) Patient Guide",
+        "publisher": "unknown",
+        "audience": "patient",
+        "section_title": "What is the cause?",
+        "page_start": 1,
+        "page_end": 1,
+        "chunk_index": 1,
+        "section_type": "causes",
+        "conditions": [
+          "eczema"
+        ],
+        "symptoms": [
+          "dry skin",
+          "itchy skin",
+          "redness",
+          "irritation",
+          "itch"
+        ],
+        "body_locations": [
+          "skin"
+        ],
+        "treatments": [
+          "moisturiser"
+        ],
+        "ingredients": [],
+        "severity": "any",
+        "has_safety_warning": false,
+        "is_substantive": true,
+        "summary": "Eczema is caused by a compromised skin barrier with fewer oils and fats, allowing moisture to escape and irritants to enter, which can be managed with frequent moisturisation."
+      }
+    },
+    {
+      "id": "doc:eczema#c002",
+      "text": "Eczema is a chronic condition (lasts a long time) and may persist to adolescence or adulthood.\nWe can help you learn how to get the skin back to being soft and having a barrier there is no \"cure\" a lot can be done to control it.\nBelow, shows how the skin works in people who don't have eczema. No gaps in the skin barrier and one's own fats and oils are in between the skin cells.",
+      "embed_text": "This chunk from the Eczema Patient Guide discusses the prognosis and chronic nature of atopic dermatitis.\n\nHow long does it last?\nEczema is a chronic condition (lasts a long time) and may persist to adolescence or adulthood.\nWe can help you learn how to get the skin back to being soft and having a barrier there is no \"cure\" a lot can be done to control it.\nBelow, shows how the skin works in people who don't have eczema. No gaps in the skin barrier and one's own fats and oils are in between the skin cells.",
+      "questions": [
+        "Will my child ever outgrow eczema?",
+        "Is there a cure for eczema?"
+      ],
+      "metadata": {
+        "type": "document",
+        "source": "Eczema.pdf",
+        "doc_id": "eczema",
+        "doc_title": "Eczema (Atopic Dermatitis) Patient Guide",
+        "publisher": "unknown",
+        "audience": "patient",
+        "section_title": "How long does it last?",
+        "page_start": 1,
+        "page_end": 1,
+        "chunk_index": 2,
+        "section_type": "prognosis",
+        "conditions": [
+          "eczema"
+        ],
+        "symptoms": [],
+        "body_locations": [
+          "skin"
+        ],
+        "treatments": [],
+        "ingredients": [],
+        "severity": "any",
+        "has_safety_warning": false,
+        "is_substantive": true,
+        "summary": "While eczema is a chronic condition that has no cure and can persist into adolescence or adulthood, it can be effectively controlled to restore a healthy skin barrier."
+      }
+    },
+    {
+      "id": "doc:eczema#c003",
+      "text": "In some infants with eczema, some foods cause eczema to flare up. If you suspect a food is causing your child's flare-ups, talk to your doctor about referral to an allergy specialist who can find out whether there is a food allergy. Try not to restrict your child's foods before you have the allergist's advice and/or an accredited dietitian with special knowledge in allergies. Food restriction without medical supervision may cause your child to miss out on important nutrients. This may lead to food intolerance. It is wise to avoid moisturisers containing foods, plants or flowers (e.g.sunflower, calendula) If you seek advice from natural therapists, it is important to check their training and credentials, especially if they suggest food restrictions for your child and/or perform \"allergy testing\".\nHow to reduce or prevent eczema flares.",
+      "embed_text": "This chunk from the Eczema Patient Guide covers the connection between foods and eczema triggers, emphasizing medical supervision.\n\nIs it due to foods?\nIn some infants with eczema, some foods cause eczema to flare up. If you suspect a food is causing your child's flare-ups, talk to your doctor about referral to an allergy specialist who can find out whether there is a food allergy. Try not to restrict your child's foods before you have the allergist's advice and/or an accredited dietitian with special knowledge in allergies. Food restriction without medical supervision may cause your child to miss out on important nutrients. This may lead to food intolerance. It is wise to avoid moisturisers containing foods, plants or flowers (e.g.sunflower, calendula) If you seek advice from natural therapists, it is important to check their training and credentials, especially if they suggest food restrictions for your child and/or perform \"allergy testing\".\nHow to reduce or prevent eczema flares.",
+      "questions": [
+        "Could food allergies be causing my child's eczema flare-ups?",
+        "Should I restrict certain foods in my child's diet for eczema?"
+      ],
+      "metadata": {
+        "type": "document",
+        "source": "Eczema.pdf",
+        "doc_id": "eczema",
+        "doc_title": "Eczema (Atopic Dermatitis) Patient Guide",
+        "publisher": "unknown",
+        "audience": "patient",
+        "section_title": "Is it due to foods?",
+        "page_start": 1,
+        "page_end": 1,
+        "chunk_index": 3,
+        "section_type": "triggers",
+        "conditions": [
+          "eczema"
+        ],
+        "symptoms": [],
+        "body_locations": [],
+        "treatments": [],
+        "ingredients": [],
+        "severity": "any",
+        "has_safety_warning": true,
+        "is_substantive": true,
+        "summary": "Certain foods can trigger eczema flares in some children, but food restriction should only be done under medical supervision to prevent nutrient deficiencies."
+      }
+    },
+    {
+      "id": "doc:eczema#c004",
+      "text": "Children with eczema always have dry skin, but after a bath, the skin is hydrated and feels good. Bathe your child in a lukewarm (not hot) bath for 10 minutes daily then pat (not rub) the skin half-dry with a soft towel.\ncreative-commons Use non-soap based wash. Do not use soap;\neven 'moisturising soap' dries the skin.\nEczema skin, including hands, is very sensitive to soaps and bubble bath.\nTeenagers should still use a gentle cleanser to wash under the arms, genitals, feet.",
+      "embed_text": "This chunk from the Eczema Patient Guide provides self-care instructions on bathing practices and avoiding soaps.\n\nBathing\nChildren with eczema always have dry skin, but after a bath, the skin is hydrated and feels good. Bathe your child in a lukewarm (not hot) bath for 10 minutes daily then pat (not rub) the skin half-dry with a soft towel.\ncreative-commons Use non-soap based wash. Do not use soap;\neven 'moisturising soap' dries the skin.\nEczema skin, including hands, is very sensitive to soaps and bubble bath.\nTeenagers should still use a gentle cleanser to wash under the arms, genitals, feet.",
+      "questions": [
+        "How should I bathe a child with eczema?",
+        "Can I use regular soap on my child's eczema?",
+        "Is bubble bath safe for children with eczema?"
+      ],
+      "metadata": {
+        "type": "document",
+        "source": "Eczema.pdf",
+        "doc_id": "eczema",
+        "doc_title": "Eczema (Atopic Dermatitis) Patient Guide",
+        "publisher": "unknown",
+        "audience": "patient",
+        "section_title": "Bathing",
+        "page_start": 1,
+        "page_end": 2,
+        "chunk_index": 4,
+        "section_type": "self_care",
+        "conditions": [
+          "eczema"
+        ],
+        "symptoms": [
+          "dry skin"
+        ],
+        "body_locations": [
+          "skin",
+          "hands",
+          "under the arms",
+          "genitals",
+          "feet"
+        ],
+        "treatments": [
+          "non-soap based wash",
+          "gentle cleanser"
+        ],
+        "ingredients": [],
+        "severity": "any",
+        "has_safety_warning": false,
+        "is_substantive": true,
+        "summary": "Proper bathing routines involving lukewarm water and non-soap cleansers help hydrate dry eczema-prone skin while avoiding harsh drying soaps and bubble baths."
+      }
+    },
+    {
+      "id": "doc:eczema#c005",
+      "text": "Most non-soap-based wash can be used as shampoo. Commercial shampoos bubble up and dry out the head and facial skin (and hands, as you use them to wash the hair). If you believe shampoo is important, use one recommended for people with eczema (eg.\nQV or Dermaveen).",
+      "embed_text": "This chunk from the Eczema Patient Guide discusses hair washing and shampoo recommendations for individuals with eczema.\n\nHair\nMost non-soap-based wash can be used as shampoo. Commercial shampoos bubble up and dry out the head and facial skin (and hands, as you use them to wash the hair). If you believe shampoo is important, use one recommended for people with eczema (eg.\nQV or Dermaveen).",
+      "questions": [
+        "What kind of shampoo should I use for a child with eczema?",
+        "Do commercial shampoos dry out eczema-prone skin?"
+      ],
+      "metadata": {
+        "type": "document",
+        "source": "Eczema.pdf",
+        "doc_id": "eczema",
+        "doc_title": "Eczema (Atopic Dermatitis) Patient Guide",
+        "publisher": "unknown",
+        "audience": "patient",
+        "section_title": "Hair",
+        "page_start": 2,
+        "page_end": 2,
+        "chunk_index": 5,
+        "section_type": "self_care",
+        "conditions": [
+          "eczema"
+        ],
+        "symptoms": [
+          "dry skin"
+        ],
+        "body_locations": [
+          "head",
+          "facial skin",
+          "hands"
+        ],
+        "treatments": [
+          "non-soap-based wash",
+          "commercial shampoos",
+          "eczema-recommended shampoo"
+        ],
+        "ingredients": [],
+        "severity": "any",
+        "has_safety_warning": false,
+        "is_substantive": true,
+        "summary": "Non-soap-based washes can double as gentle shampoos to prevent commercial shampoos from drying out the scalp and facial skin."
+      }
+    },
+    {
+      "id": "doc:eczema#c006",
+      "text": "After bathing or showering and at other times of the day, apply a thick moisturising cream or ointment all over your child's skin. Putting moisture back into the skin and keeping it there is VITAL to control eczema. Wash your hands before applying. Use a spatula or spoon to remove cream from the tub. Do not use lotion as these are runny and often sting the skin.",
+      "embed_text": "From 'Eczema (Atopic Dermatitis) Patient Guide', section 'Moisturising'.\n\nMoisturising\nAfter bathing or showering and at other times of the day, apply a thick moisturising cream or ointment all over your child's skin. Putting moisture back into the skin and keeping it there is VITAL to control eczema. Wash your hands before applying. Use a spatula or spoon to remove cream from the tub. Do not use lotion as these are runny and often sting the skin.",
+      "questions": [],
+      "metadata": {
+        "type": "document",
+        "source": "Eczema.pdf",
+        "doc_id": "eczema",
+        "doc_title": "Eczema (Atopic Dermatitis) Patient Guide",
+        "publisher": "unknown",
+        "audience": "patient",
+        "section_title": "Moisturising",
+        "page_start": 2,
+        "page_end": 2,
+        "chunk_index": 6,
+        "section_type": "self_care",
+        "conditions": [
+          "eczema"
+        ],
+        "symptoms": [],
+        "body_locations": [],
+        "treatments": [],
+        "ingredients": [],
+        "severity": "na",
+        "has_safety_warning": false,
+        "is_substantive": true,
+        "summary": "After bathing or showering and at other times of the day, apply a thick moisturising cream or ointment all over your child's skin. Putting moisture back into th"
+      }
+    },
+    {
+      "id": "doc:eczema#c007",
+      "text": "Minimum use - twice daily Volume to use per week 500 gms for adults/teenager 250 gms for child/baby Very-hydrating creams or ointments are QV balm, Epaderm, QV Intensive with Ceramides (non-sting only), Dermeze, Dermaveen or CeraVe. In summer, it may help to keep these in the fridge; applying cool cream can soothe skin. Medicated baths If eczema becomes infected the doctor may suggest swimming in a pool for your child. If you do not have a pool, you can make up the pool water solution at home. Very dilute bleach works like pool water and may help settle the skin infection which then may lessen the itch. Use the recipe found at the QR Code below. If you do not have a bath tell the doctor or nurse.",
+      "embed_text": "From 'Eczema (Atopic Dermatitis) Patient Guide', section 'How much moisturiser do I use?'.\n\nHow much moisturiser do I use?\nMinimum use - twice daily Volume to use per week 500 gms for adults/teenager 250 gms for child/baby Very-hydrating creams or ointments are QV balm, Epaderm, QV Intensive with Ceramides (non-sting only), Dermeze, Dermaveen or CeraVe. In summer, it may help to keep these in the fridge; applying cool cream can soothe skin. Medicated baths If eczema becomes infected the doctor may suggest swimming in a pool for your child. If you do not have a pool, you can make up the pool water solution at home. Very dilute bleach works like pool water and may help settle the skin infection which then may lessen the itch. Use the recipe found at the QR Code below. If you do not have a bath tell the doctor or nurse.",
+      "questions": [],
+      "metadata": {
+        "type": "document",
+        "source": "Eczema.pdf",
+        "doc_id": "eczema",
+        "doc_title": "Eczema (Atopic Dermatitis) Patient Guide",
+        "publisher": "unknown",
+        "audience": "patient",
+        "section_title": "How much moisturiser do I use?",
+        "page_start": 2,
+        "page_end": 3,
+        "chunk_index": 7,
+        "section_type": "self_care",
+        "conditions": [
+          "eczema"
+        ],
+        "symptoms": [],
+        "body_locations": [],
+        "treatments": [],
+        "ingredients": [],
+        "severity": "na",
+        "has_safety_warning": false,
+        "is_substantive": true,
+        "summary": "Minimum use - twice daily Volume to use per week 500 gms for adults/teenager 250 gms for child/baby Very-hydrating creams or ointments are QV balm, Epaderm, QV "
+      }
+    },
+    {
+      "id": "doc:eczema#c008",
+      "text": "They will explain what to do in the shower. Treating the flare-ups: Cortico-steroid (cortisone) creams and Ointments Sometimes a doctor may prescribe a corticosteroid ('steroid' or cortisone) cream or ointment to help settle the inflammation (redness) and itch of eczema when a flare up occurs. Although your child's body produces its own cortisone, when a flare happens, the body needs extra to help turn down the flare. The help is the Cortico-steroid ointments which are safe when used as directed by your doctor. You should put the cortisone (steroid) cream/ointment on BEFORE the moisturiser. Some doctors suggest a time gap between putting on the steroid and moisturiser. There is different evidence on this. It may be sometimes difficult to get your child to wait. What is most important is that the prescribed creams are applied. Or Google \"RCH bleach baths\" for instructions on diluting the bleach creative-commons",
+      "embed_text": "From 'Eczema (Atopic Dermatitis) Patient Guide', section 'How much moisturiser do I use?'.\n\nHow much moisturiser do I use?\nThey will explain what to do in the shower. Treating the flare-ups: Cortico-steroid (cortisone) creams and Ointments Sometimes a doctor may prescribe a corticosteroid ('steroid' or cortisone) cream or ointment to help settle the inflammation (redness) and itch of eczema when a flare up occurs. Although your child's body produces its own cortisone, when a flare happens, the body needs extra to help turn down the flare. The help is the Cortico-steroid ointments which are safe when used as directed by your doctor. You should put the cortisone (steroid) cream/ointment on BEFORE the moisturiser. Some doctors suggest a time gap between putting on the steroid and moisturiser. There is different evidence on this. It may be sometimes difficult to get your child to wait. What is most important is that the prescribed creams are applied. Or Google \"RCH bleach baths\" for instructions on diluting the bleach creative-commons",
+      "questions": [],
+      "metadata": {
+        "type": "document",
+        "source": "Eczema.pdf",
+        "doc_id": "eczema",
+        "doc_title": "Eczema (Atopic Dermatitis) Patient Guide",
+        "publisher": "unknown",
+        "audience": "patient",
+        "section_title": "How much moisturiser do I use?",
+        "page_start": 2,
+        "page_end": 3,
+        "chunk_index": 8,
+        "section_type": "self_care",
+        "conditions": [
+          "eczema"
+        ],
+        "symptoms": [],
+        "body_locations": [],
+        "treatments": [],
+        "ingredients": [],
+        "severity": "na",
+        "has_safety_warning": false,
+        "is_substantive": true,
+        "summary": "They will explain what to do in the shower. Treating the flare-ups: Cortico-steroid (cortisone) creams and Ointments Sometimes a doctor may prescribe a corticos"
+      }
+    },
+    {
+      "id": "doc:eczema#c009",
+      "text": "When you put on the cream, put enough on to leave a 'shine' on your child's skin. Squeeze cream onto your fingertip (wear gloves if possible) like shown in the picture. 1 Finger-tip of steroid cream covers the area of two adult hands Children may need 2 types of steroid creamsone is weaker than the other. Make sure your doctor and/or nurse explains to you which one to use on what body areas. Also, ask the doctor or nurse how long you need to use the steroid for.",
+      "embed_text": "From 'Eczema (Atopic Dermatitis) Patient Guide', section 'How much steroid cream to put on?'.\n\nHow much steroid cream to put on?\nWhen you put on the cream, put enough on to leave a 'shine' on your child's skin. Squeeze cream onto your fingertip (wear gloves if possible) like shown in the picture. 1 Finger-tip of steroid cream covers the area of two adult hands Children may need 2 types of steroid creamsone is weaker than the other. Make sure your doctor and/or nurse explains to you which one to use on what body areas. Also, ask the doctor or nurse how long you need to use the steroid for.",
+      "questions": [],
+      "metadata": {
+        "type": "document",
+        "source": "Eczema.pdf",
+        "doc_id": "eczema",
+        "doc_title": "Eczema (Atopic Dermatitis) Patient Guide",
+        "publisher": "unknown",
+        "audience": "patient",
+        "section_title": "How much steroid cream to put on?",
+        "page_start": 3,
+        "page_end": 3,
+        "chunk_index": 9,
+        "section_type": "other",
+        "conditions": [
+          "eczema"
+        ],
+        "symptoms": [],
+        "body_locations": [],
+        "treatments": [],
+        "ingredients": [],
+        "severity": "na",
+        "has_safety_warning": false,
+        "is_substantive": true,
+        "summary": "When you put on the cream, put enough on to leave a 'shine' on your child's skin. Squeeze cream onto your fingertip (wear gloves if possible) like shown in the "
+      }
+    },
+    {
+      "id": "doc:eczema#c010",
+      "text": "Today's recommendations: Facial / mild steroid cream Your child's steroid cream is Apply__________________________ Apply this cream 2 times a day when the skin is rough, red and itchy, once a day if only mildly red or rough. This cream is mild enough for the face but can also be used on other areas when the skin is not severely affected. Stronger steroid cream (body only) This is for severe flare-ups only and is too strong to use on the face or genital area. Make sure the nurse or doctor helps you understand how long to use the creams. Your child's stronger cream is __________________________________ Apply this cream twice a day when the skin is both rough and red, once a day if only mildly red or rough. Never apply this more powerful steroid cream to the face or genital area without a doctor's advice.",
+      "embed_text": "From 'Eczema (Atopic Dermatitis) Patient Guide', section 'How much steroid cream to put on?'.\n\nHow much steroid cream to put on?\nToday's recommendations: Facial / mild steroid cream Your child's steroid cream is Apply__________________________ Apply this cream 2 times a day when the skin is rough, red and itchy, once a day if only mildly red or rough. This cream is mild enough for the face but can also be used on other areas when the skin is not severely affected. Stronger steroid cream (body only) This is for severe flare-ups only and is too strong to use on the face or genital area. Make sure the nurse or doctor helps you understand how long to use the creams. Your child's stronger cream is __________________________________ Apply this cream twice a day when the skin is both rough and red, once a day if only mildly red or rough. Never apply this more powerful steroid cream to the face or genital area without a doctor's advice.",
+      "questions": [],
+      "metadata": {
+        "type": "document",
+        "source": "Eczema.pdf",
+        "doc_id": "eczema",
+        "doc_title": "Eczema (Atopic Dermatitis) Patient Guide",
+        "publisher": "unknown",
+        "audience": "patient",
+        "section_title": "How much steroid cream to put on?",
+        "page_start": 3,
+        "page_end": 3,
+        "chunk_index": 10,
+        "section_type": "other",
+        "conditions": [
+          "eczema"
+        ],
+        "symptoms": [],
+        "body_locations": [],
+        "treatments": [],
+        "ingredients": [],
+        "severity": "na",
+        "has_safety_warning": false,
+        "is_substantive": true,
+        "summary": "Today's recommendations: Facial / mild steroid cream Your child's steroid cream is Apply__________________________ Apply this cream 2 times a day when the skin "
+      }
+    },
+    {
+      "id": "doc:eczema#c011",
+      "text": "Once the flare is improving you may need to gradually reduce how much and how often this cream is used (so-called \"weaning\"). Change back to the weaker steroid cream when the severe flare-up is over, or stop as your doctor/nurses advised. Preventive non-steroid cream (e.g.pimecrolimus) This cream is usually only prescribed by a dermatologist (skin specialist) or allergy specialist.",
+      "embed_text": "From 'Eczema (Atopic Dermatitis) Patient Guide', section 'How much steroid cream to put on?'.\n\nHow much steroid cream to put on?\nOnce the flare is improving you may need to gradually reduce how much and how often this cream is used (so-called \"weaning\"). Change back to the weaker steroid cream when the severe flare-up is over, or stop as your doctor/nurses advised. Preventive non-steroid cream (e.g.pimecrolimus) This cream is usually only prescribed by a dermatologist (skin specialist) or allergy specialist.",
+      "questions": [],
+      "metadata": {
+        "type": "document",
+        "source": "Eczema.pdf",
+        "doc_id": "eczema",
+        "doc_title": "Eczema (Atopic Dermatitis) Patient Guide",
+        "publisher": "unknown",
+        "audience": "patient",
+        "section_title": "How much steroid cream to put on?",
+        "page_start": 3,
+        "page_end": 3,
+        "chunk_index": 11,
+        "section_type": "other",
+        "conditions": [
+          "eczema"
+        ],
+        "symptoms": [],
+        "body_locations": [],
+        "treatments": [],
+        "ingredients": [],
+        "severity": "na",
+        "has_safety_warning": false,
+        "is_substantive": true,
+        "summary": "Once the flare is improving you may need to gradually reduce how much and how often this cream is used (so-called \"weaning\"). Change back to the weaker steroid "
+      }
+    },
+    {
+      "id": "doc:eczema#c012",
+      "text": "At the first sign of any itching, apply moisturiser. You may need to use an ointment. It must be thick enough that it does not fall out of the tub when you turn the tub upside down with the lid off. Use the steroid cream if redness or raised and/or itchy patches develop. Keep your child's fingernails cut short or consider having them wear mittens or special splints to bed if the itching is severe. Also, wash your child's hands with water and a non-soap based wash often to avoid infecting the eczema.\nAntihistamine (anti-itch) medicine An antihistamine may be helpful to reduce night time itch. Antihistamines suitable for children over 6 months of age include Cetirizine (Zyrtec), Loratidine (Claratyne) or Fexofenadine (Telfast). Your pharmacist can assist with advice about how much to give your child. Diphenhydramine (Benadryl) may make your child sleepy so it may be a good choice at night time, but only for children over 5 years of age.",
+      "embed_text": "From the Eczema (Atopic Dermatitis) Patient Guide, this section covers managing itching and administering anti-itch treatments.\n\nItching\nAt the first sign of any itching, apply moisturiser. You may need to use an ointment. It must be thick enough that it does not fall out of the tub when you turn the tub upside down with the lid off. Use the steroid cream if redness or raised and/or itchy patches develop. Keep your child's fingernails cut short or consider having them wear mittens or special splints to bed if the itching is severe. Also, wash your child's hands with water and a non-soap based wash often to avoid infecting the eczema.\nAntihistamine (anti-itch) medicine An antihistamine may be helpful to reduce night time itch. Antihistamines suitable for children over 6 months of age include Cetirizine (Zyrtec), Loratidine (Claratyne) or Fexofenadine (Telfast). Your pharmacist can assist with advice about how much to give your child. Diphenhydramine (Benadryl) may make your child sleepy so it may be a good choice at night time, but only for children over 5 years of age.",
+      "questions": [
+        "What should I do when my child starts itching from eczema?",
+        "Which antihistamines are safe for children with eczema?",
+        "How can I stop my child from scratching their eczema at night?"
+      ],
+      "metadata": {
+        "type": "document",
+        "source": "Eczema.pdf",
+        "doc_id": "eczema",
+        "doc_title": "Eczema (Atopic Dermatitis) Patient Guide",
+        "publisher": "unknown",
+        "audience": "patient",
+        "section_title": "Itching",
+        "page_start": 3,
+        "page_end": 3,
+        "chunk_index": 12,
+        "section_type": "self_care",
+        "conditions": [
+          "eczema"
+        ],
+        "symptoms": [
+          "itching",
+          "redness",
+          "raised patches",
+          "itchy patches",
+          "night time itch"
+        ],
+        "body_locations": [
+          "hands",
+          "fingernails"
+        ],
+        "treatments": [
+          "ointment",
+          "steroid cream",
+          "mittens",
+          "special splints",
+          "non-soap based wash",
+          "antihistamine medicine",
+          "wet dressings"
+        ],
+        "ingredients": [
+          "cetirizine",
+          "loratidine",
+          "fexofenadine",
+          "diphenhydramine"
+        ],
+        "severity": "severe",
+        "has_safety_warning": true,
+        "is_substantive": true,
+        "summary": "This section outlines self-care strategies for managing itching in children with eczema, including frequent moisturizing, steroid creams, anti-itch medications, and preventive measures like keeping fingernails short."
+      }
+    },
+    {
+      "id": "doc:eczema#c013",
+      "text": "Urgently if: • Your child has a fever. • The rash flares up or blisters, after your child has been in contact with someone who has cold sores. Within 24 hours if: • The rash becomes raw and open • The rash looks infected (pus, yellow scabs or pain are present) • The rash hasn't greatly improved in 7 days of treatment creative-commons Eczema Plan Have your doctor fill in the Step wise eczema plan found at this QR code or at Other tips • Use loose, mostly cotton clothes where possible.",
+      "embed_text": "From the Eczema (Atopic Dermatitis) Patient Guide, this section covers when to seek medical attention for warning signs.\n\nWhen should I see a doctor?\nUrgently if: • Your child has a fever. • The rash flares up or blisters, after your child has been in contact with someone who has cold sores. Within 24 hours if: • The rash becomes raw and open • The rash looks infected (pus, yellow scabs or pain are present) • The rash hasn't greatly improved in 7 days of treatment creative-commons Eczema Plan Have your doctor fill in the Step wise eczema plan found at this QR code or at Other tips • Use loose, mostly cotton clothes where possible.",
+      "questions": [
+        "When should I urgently take my child with eczema to the doctor?",
+        "What signs mean my child's eczema rash is infected?",
+        "How soon should I see a doctor if my child's eczema doesn't improve?"
+      ],
+      "metadata": {
+        "type": "document",
+        "source": "Eczema.pdf",
+        "doc_id": "eczema",
+        "doc_title": "Eczema (Atopic Dermatitis) Patient Guide",
+        "publisher": "unknown",
+        "audience": "patient",
+        "section_title": "When should I see a doctor?",
+        "page_start": 3,
+        "page_end": 4,
+        "chunk_index": 13,
+        "section_type": "when_to_seek_help",
+        "conditions": [
+          "eczema"
+        ],
+        "symptoms": [
+          "fever",
+          "rash flare up",
+          "blisters",
+          "raw and open rash",
+          "infected rash",
+          "pus",
+          "yellow scabs",
+          "pain"
+        ],
+        "body_locations": [
+          "skin"
+        ],
+        "treatments": [],
+        "ingredients": [],
+        "severity": "severe",
+        "has_safety_warning": true,
+        "is_substantive": true,
+        "summary": "This section details red flag symptoms and urgency timelines for when a child with eczema needs to see a doctor, such as developing a fever, signs of infection, or blisters."
+      }
+    },
+    {
+      "id": "doc:eczema#c014",
+      "text": "Wool fibre, scratchy, rough. synthetics make eczema worse. • When it is cold, use layers of light clothes, not heavy clothes. • Avoid overheating any room, using electric blankets or woollen underblankets. Try to use soft cotton or satin-like sheets. • Avoid triggers that cause eczema to flare up, e.g. excessive heat, sweating, cold, dry air (use a humidifier), chlorine, chemicals, soaps. • Avoid laundry detergents with enzymes.",
+      "embed_text": "From the Eczema (Atopic Dermatitis) Patient Guide, this section covers environmental and clothing triggers to avoid.\n\nWhen should I see a doctor?\nWool fibre, scratchy, rough. synthetics make eczema worse. • When it is cold, use layers of light clothes, not heavy clothes. • Avoid overheating any room, using electric blankets or woollen underblankets. Try to use soft cotton or satin-like sheets. • Avoid triggers that cause eczema to flare up, e.g. excessive heat, sweating, cold, dry air (use a humidifier), chlorine, chemicals, soaps. • Avoid laundry detergents with enzymes.",
+      "questions": [
+        "What types of clothing should my child with eczema avoid?",
+        "What environmental factors can trigger an eczema flare-up?",
+        "Are laundry detergents with enzymes bad for eczema?"
+      ],
+      "metadata": {
+        "type": "document",
+        "source": "Eczema.pdf",
+        "doc_id": "eczema",
+        "doc_title": "Eczema (Atopic Dermatitis) Patient Guide",
+        "publisher": "unknown",
+        "audience": "patient",
+        "section_title": "When should I see a doctor?",
+        "page_start": 3,
+        "page_end": 4,
+        "chunk_index": 14,
+        "section_type": "triggers",
+        "conditions": [
+          "eczema"
+        ],
+        "symptoms": [],
+        "body_locations": [
+          "skin"
+        ],
+        "treatments": [],
+        "ingredients": [],
+        "severity": "any",
+        "has_safety_warning": false,
+        "is_substantive": true,
+        "summary": "This section lists clothing types, environmental factors, and household items that can trigger or worsen eczema flares, advising the use of cotton clothing, humidifiers, and avoidance of harsh detergents."
+      }
+    },
+    {
+      "id": "doc:eczema#c015",
+      "text": "Look for products labelled 'sensitive', 'gentle' or 'Eco-friendly'. Rinsing twice removes detergent • Minimise your child's grass contact in pollen season (September-December). Moisturise skin before playing on grass • Keep your child away from anyone with cold sores. The herpes virus can cause a serious skin infection in children with eczema. • Cover the skin with moisturiser before swimming.",
+      "embed_text": "From the Eczema (Atopic Dermatitis) Patient Guide, this section covers everyday precautions regarding products, pollen, and viral exposure.\n\nWhen should I see a doctor?\nLook for products labelled 'sensitive', 'gentle' or 'Eco-friendly'. Rinsing twice removes detergent • Minimise your child's grass contact in pollen season (September-December). Moisturise skin before playing on grass • Keep your child away from anyone with cold sores. The herpes virus can cause a serious skin infection in children with eczema. • Cover the skin with moisturiser before swimming.",
+      "questions": [
+        "What kind of household and laundry products are safe for eczema?",
+        "Why should my child with eczema stay away from people with cold sores?",
+        "How can I protect my child's skin when playing outside or swimming?"
+      ],
+      "metadata": {
+        "type": "document",
+        "source": "Eczema.pdf",
+        "doc_id": "eczema",
+        "doc_title": "Eczema (Atopic Dermatitis) Patient Guide",
+        "publisher": "unknown",
+        "audience": "patient",
+        "section_title": "When should I see a doctor?",
+        "page_start": 3,
+        "page_end": 4,
+        "chunk_index": 15,
+        "section_type": "self_care",
+        "conditions": [
+          "eczema"
+        ],
+        "symptoms": [],
+        "body_locations": [
+          "skin"
+        ],
+        "treatments": [
+          "moisturise skin"
+        ],
+        "ingredients": [],
+        "severity": "any",
+        "has_safety_warning": true,
+        "is_substantive": true,
+        "summary": "This section provides practical preventive tips for children with eczema, including choosing gentle products, minimizing grass contact during pollen season, and avoiding contact with cold sores."
+      }
+    },
+    {
+      "id": "doc:eczema#c016",
+      "text": "• Cover skin with greasy moisturiser before going in sea water as it may sting • Try to breast-feed all high-risk infants at least until they are 6 months old Wet dressings/wraps These are used when your child's itching gets bad, or if the skin is very cracked and sore. Wet wraps help the steroid cream and moisturiser work better and protect the skin from scratching and infection. For wet dressings/wraps: use warm water to dampen some soft, stretchy fabric such as Chux wipes, T-shirts, leggings, pyjamas (PJs) or Tubifast (a special stretch material like a stocking). Place the damp fabric over the eczema after the creams have been applied. To keep the wet dressing in place you can use dry Tubifast to fit the arms and legs, crepe bandages, Gro-suit, a T-shirt, or leggings, depending on where the eczema is and what suits your child. My child hates wet wraps If your child hates the damp feel, put on the bandages/tubifast dry. Then make the dry dressing damp by spraying water on using a clean spray bottle containing warm, clean water. Spray enough water on to fabric damp, not dripping with water.",
+      "embed_text": "From the Eczema (Atopic Dermatitis) Patient Guide, this section covers the application and use of wet dressings and wraps.\n\nWhen should I see a doctor?\n• Cover skin with greasy moisturiser before going in sea water as it may sting • Try to breast-feed all high-risk infants at least until they are 6 months old Wet dressings/wraps These are used when your child's itching gets bad, or if the skin is very cracked and sore. Wet wraps help the steroid cream and moisturiser work better and protect the skin from scratching and infection. For wet dressings/wraps: use warm water to dampen some soft, stretchy fabric such as Chux wipes, T-shirts, leggings, pyjamas (PJs) or Tubifast (a special stretch material like a stocking). Place the damp fabric over the eczema after the creams have been applied. To keep the wet dressing in place you can use dry Tubifast to fit the arms and legs, crepe bandages, Gro-suit, a T-shirt, or leggings, depending on where the eczema is and what suits your child. My child hates wet wraps If your child hates the damp feel, put on the bandages/tubifast dry. Then make the dry dressing damp by spraying water on using a clean spray bottle containing warm, clean water. Spray enough water on to fabric damp, not dripping with water.",
+      "questions": [
+        "How do I apply wet wraps for my child's severe eczema?",
+        "What materials can I use to make wet dressings for eczema?",
+        "What should I do if my child hates the damp feeling of wet wraps?"
+      ],
+      "metadata": {
+        "type": "document",
+        "source": "Eczema.pdf",
+        "doc_id": "eczema",
+        "doc_title": "Eczema (Atopic Dermatitis) Patient Guide",
+        "publisher": "unknown",
+        "audience": "patient",
+        "section_title": "When should I see a doctor?",
+        "page_start": 3,
+        "page_end": 4,
+        "chunk_index": 16,
+        "section_type": "self_care",
+        "conditions": [
+          "eczema"
+        ],
+        "symptoms": [
+          "itching",
+          "cracked skin",
+          "sore skin"
+        ],
+        "body_locations": [
+          "arms",
+          "legs",
+          "skin"
+        ],
+        "treatments": [
+          "moisturiser",
+          "greasy moisturiser",
+          "wet dressings",
+          "wet wraps",
+          "steroid cream",
+          "tubifast",
+          "crepe bandages"
+        ],
+        "ingredients": [],
+        "severity": "severe",
+        "has_safety_warning": false,
+        "is_substantive": true,
+        "summary": "This section explains how to prepare and apply wet dressings and wraps using bandages or damp fabric over creams to manage severe itching, cracked skin, and protect against infection."
+      }
+    },
+    {
+      "id": "doc:eczema#c017",
+      "text": "If the eczema is on your child's face or head, you can hold a wet dressing to the area for 510 minutes. Wet dressings to the face or head should not be bandaged. When the dressings dry out, they will make the skin hot and itchy. Either remove them or re-moisten them with the spray bottle warm water. The doctor or nurse will explain wet wraps. Scan this QR code for the short video on wet wraps. Clips also show you how to apply moisturiser, cortisone cream, and prepare bleach baths. For more information Paediatric Emergency Department Women's and Children's Hospital 72 King William Road North Adelaide SA 5006 http://www.wch.sa.gov.au September 2021",
+      "embed_text": "From the Eczema (Atopic Dermatitis) Patient Guide, this section covers facial wet dressings, safety rules, and resources for further information.\n\nWhen should I see a doctor?\nIf the eczema is on your child's face or head, you can hold a wet dressing to the area for 510 minutes. Wet dressings to the face or head should not be bandaged. When the dressings dry out, they will make the skin hot and itchy. Either remove them or re-moisten them with the spray bottle warm water. The doctor or nurse will explain wet wraps. Scan this QR code for the short video on wet wraps. Clips also show you how to apply moisturiser, cortisone cream, and prepare bleach baths. For more information Paediatric Emergency Department Women's and Children's Hospital 72 King William Road North Adelaide SA 5006 http://www.wch.sa.gov.au September 2021",
+      "questions": [
+        "Can I use wet wraps on my child's face and head for eczema?",
+        "Where can I watch a video on how to apply eczema creams and wet wraps?",
+        "Who can I contact for emergency pediatric help regarding severe eczema?"
+      ],
+      "metadata": {
+        "type": "document",
+        "source": "Eczema.pdf",
+        "doc_id": "eczema",
+        "doc_title": "Eczema (Atopic Dermatitis) Patient Guide",
+        "publisher": "unknown",
+        "audience": "patient",
+        "section_title": "When should I see a doctor?",
+        "page_start": 3,
+        "page_end": 4,
+        "chunk_index": 17,
+        "section_type": "self_care",
+        "conditions": [
+          "eczema"
+        ],
+        "symptoms": [
+          "hot skin",
+          "itchy skin"
+        ],
+        "body_locations": [
+          "face",
+          "head",
+          "skin"
+        ],
+        "treatments": [
+          "wet dressing",
+          "cortisone cream",
+          "bleach baths"
+        ],
+        "ingredients": [],
+        "severity": "any",
+        "has_safety_warning": true,
+        "is_substantive": true,
+        "summary": "This concluding section covers modified wet dressing instructions for the face and head, safety considerations to prevent overheating, and directs readers to video resources and hospital contact information."
+      }
+    }
+  ]
+}
