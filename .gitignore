@@ -1,11 +1,13 @@
-venv/
-.env
+# Python
 __pycache__/
 *.pyc
+.venv/
+venv/
 .pytest_cache/
 
-# Local database and uploads
-memory/sessions/*.json
-sample_images/
-data/uploads/
+# Secrets
+.env
+.env.local
 
+# Runtime data
+backend/data/uploads/
