@@ -1,13 +1,15 @@
 """Query time (every question):
 
     queries -> embed -> vector search in Pinecone (with condition filter)
-            -> one result per chunk -> rerank -> top_k -> grade "is this enough?"
+            -> one result per chunk -> rerank small passages -> top_k whole chunks -> grade "is this enough?"
 """
 from __future__ import annotations
 
 import logging
+from itertools import zip_longest
 from typing import Literal
 
+from langchain_text_splitters import RecursiveCharacterTextSplitter
 from pydantic import BaseModel, Field
 
 from app.core import llm
@@ -15,6 +17,8 @@ from app.core.config import settings
 from app.rag import vectorstore
 
 log = logging.getLogger("retrieval")
+MAX_RERANK_DOCS = 100  # Pinecone's limit per rerank call
+_passage_splitter = RecursiveCharacterTextSplitter(chunk_size=settings.RERANK_PASSAGE_SIZE, chunk_overlap=80)
 
 
 def build_filter(conditions: list[str] | None) -> dict | None:
@@ -46,25 +50,60 @@ def _search(queries: list[str], flt: dict | None) -> list[dict]:
     return list(best.values())
 
 
-def retrieve(query: str, variants: list[str] | None = None, conditions: list[str] | None = None) -> list[dict]:
-    queries = list(dict.fromkeys([query, *(variants or [])]))  # the query + its variants, no duplicates
+def _rank(question: str, candidates: list[dict]) -> list[dict]:
+    """Rerank candidates for one question, best first.
+    A chunk can cover several topics, which drags its score down. So we score small passages
+    and give the chunk its best passage's score; the whole chunk is still what we return."""
+    passages, owners = [], []
+    for i, c in enumerate(candidates):
+        for piece in _passage_splitter.split_text(c["text"]):
+            passages.append(f"{c['section_title']}\n{piece}")
+            owners.append(i)
+    passages, owners = passages[:MAX_RERANK_DOCS], owners[:MAX_RERANK_DOCS]
+    best: dict[int, float] = {}
+    for p, score in vectorstore.rerank(question, passages, top_n=len(passages)):
+        best[owners[p]] = max(score, best.get(owners[p], 0.0))
+    order = sorted(best, key=best.get, reverse=True)
+    return [{**candidates[i], "score": round(best[i], 4)} for i in order]
+
+
+def _select(rankings: list[list[dict]], limit: int, min_keep: int) -> list[dict]:
+    """Take turns between the questions' rankings, so every part of the message gets evidence."""
+    kept = [
+        [c for n, c in enumerate(r) if n < min_keep or c["score"] >= settings.RERANK_MIN_SCORE]
+        for r in rankings
+    ]
+    out: dict[str, dict] = {}
+    for row in zip_longest(*kept):
+        for c in row:
+            if c and c["id"] not in out and len(out) < limit:
+                out[c["id"]] = c
+    return list(out.values())
+
+
+def retrieve(
+    query: str,
+    variants: list[str] | None = None,
+    conditions: list[str] | None = None,
+    sub_questions: list[str] | None = None,
+    wants_list: bool = False,
+) -> list[dict]:
+    questions = sub_questions or [query]
+    queries = list(dict.fromkeys([query, *(variants or []), *questions]))  # no duplicates
     # Strict: with conditions, search only those conditions' chunks. If that isn't enough,
     # the grader says "insufficient" and the graph falls back to the web.
     candidates = _search(queries, build_filter(conditions))
     if not candidates:
         return []
+    candidates.sort(key=lambda c: c["score"], reverse=True)
 
+    limit = settings.TOP_K_LIST if wants_list else max(settings.TOP_K, 3 * len(questions))
+    min_keep = limit if wants_list else settings.RERANK_MIN_KEEP
     try:
-        ranked = vectorstore.rerank(query, [f"{c['section_title']}\n{c['text']}" for c in candidates], top_n=settings.TOP_K)
-        return [
-            {**candidates[i], "score": round(score, 4)}
-            for i, score in ranked
-            if score >= settings.RERANK_MIN_SCORE  # drop weak matches
-        ]
+        return _select([_rank(q, candidates) for q in questions], limit, min_keep)
     except Exception as e:  # noqa: BLE001
         log.warning("Rerank failed (%s); using vector scores", e)
-        candidates.sort(key=lambda c: c["score"], reverse=True)
-        return candidates[: settings.TOP_K]
+        return candidates[:limit]
 
 
 class Grade(BaseModel):
@@ -82,7 +121,7 @@ to answer the user's question accurately.
 def grade(question: str, chunks: list[dict]) -> Grade:
     if not chunks:
         return Grade(verdict="insufficient", missing="no passages retrieved")
-    passages = "\n\n".join(f"[{i + 1}] ({c['section_title']}) {c['text'][:900]}" for i, c in enumerate(chunks))
+    passages = "\n\n".join(f"[{i + 1}] ({c['section_title']}) {c['text']}" for i, c in enumerate(chunks))
     try:
         return llm.generate_json(f"Question: {question}\n\nPassages:\n{passages}", Grade, system=_GRADE_SYSTEM)
     except Exception as e:  # noqa: BLE001

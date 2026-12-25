@@ -12,15 +12,14 @@ def run(graph, q, sid="t1", image_id=None):
     return graph.get_state(cfg).values, events
 
 
-def test_condition_question_uses_kb_and_cites(fake):
+def test_condition_question_uses_kb(fake):
     g = build_graph(InMemorySaver())
     state, events = run(g, "what triggers my eczema?")
     assert state["intent"] == "knowledge_base"
     assert fake.retrieve_calls[0]["conditions"] == ["eczema"]
     assert fake.web_calls == []  # grade sufficient -> no web
-    assert state["citations"][0]["source"] == "Eczema.pdf"
-    assert state["citations"][0]["page"] == 2
-    assert "".join(e["text"] for e in events if e["event"] == "token") == state["answer"]
+    assert "Soap, heat and wool" in fake.prompts[-1]  # the chunk reaches the synthesizer
+    assert "".join(e["text"] for e in events if e["event"] == "token") == state["messages"][-1]["content"]
     assert [m["role"] for m in state["messages"]] == ["user", "assistant"]
 
 
@@ -29,8 +28,7 @@ def test_insufficient_kb_falls_back_to_web(fake):
     g = build_graph(InMemorySaver())
     state, _ = run(g, "newest eczema cream")
     assert fake.web_calls, "web agent should run"
-    kinds = [c["kind"] for c in state["citations"]]
-    assert kinds == ["kb"]  # only [1] was cited by the fake answer
+    assert "Soap, heat and wool" in fake.prompts[-1] and "Web info" in fake.prompts[-1]
     assert state["web_results"]
 
 
@@ -54,6 +52,7 @@ def test_memory_across_turns(fake):
     state, _ = run(g, "is it contagious?", sid="mem")
     assert len(state["messages"]) == 4
     assert "what is psoriasis?" in fake.prompts[-1]  # history reaches the synthesizer
+    assert fake.prompts[-1].count("is it contagious?") == 1  # the current question is not repeated as history
     assert state["rag_chunks"]  # per-turn fields were reset and refilled
 
 
@@ -72,7 +71,7 @@ def test_image_analysis_path(fake, tmp_path, monkeypatch):
     state, events = run(g, "what is this?", image_id="x" * 32 + ".jpg")
     assert state["intent"] == "image"
     assert "psoriasis" in fake.retrieve_calls[0]["conditions"]
-    assert "not a diagnosis" in state["answer"]
+    assert "not a diagnosis" in state["messages"][-1]["content"]
     assert any(e["event"] == "vision" for e in events)
 
 
@@ -124,3 +123,10 @@ def test_image_with_insufficient_kb_goes_to_web(fake, monkeypatch):
     run(g, "", image_id="z" * 32 + ".jpg")
     assert fake.retrieve_calls and fake.web_calls
     assert "Vitiligo" in fake.web_calls[0]
+
+
+def test_question_is_saved_before_the_answer(fake):
+    g = build_graph(InMemorySaver())
+    cfg = {"configurable": {"thread_id": "early"}}
+    list(g.stream(new_turn_input("what is this?", "a.jpg"), cfg, stream_mode="custom"))  # no respond() yet
+    assert g.get_state(cfg).values["messages"] == [{"role": "user", "content": "what is this?", "image_id": "a.jpg"}]

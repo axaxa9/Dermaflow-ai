@@ -26,13 +26,13 @@ def test_chat_stream_and_sessions(fake, monkeypatch, tmp_path):
     assert r.status_code == 200
     evs = _parse(r.text)
     names = [e for e, _ in evs]
-    assert names[0] == "session" and names[-1] == "done" and "token" in names and "citations" in names
+    assert names[0] == "session" and names[-1] == "done" and "token" in names and "citations" not in names
     sid = evs[0][1]["session_id"]
 
     sessions = c.get("/api/sessions").json()
     assert sessions[0]["id"] == sid and "eczema" in sessions[0]["title"]
     msgs = c.get(f"/api/sessions/{sid}").json()["messages"]
-    assert msgs[1]["citations"][0]["source"] == "Eczema.pdf"
+    assert [m["role"] for m in msgs] == ["user", "assistant"] and "citations" not in msgs[1]
 
     assert c.delete(f"/api/sessions/{sid}").status_code == 200
     assert c.get(f"/api/sessions/{sid}").status_code == 404

@@ -40,7 +40,7 @@ class FakeLLM:
 
     def stream_text(self, prompt, **kw):
         self.prompts.append(prompt)
-        yield "Eczema can flare with soap and heat [1]. "
+        yield "Eczema can flare with soap and heat. "
         yield "See a doctor if infected."
 
 
@@ -74,7 +74,7 @@ def fake(monkeypatch):
     monkeypatch.setattr(llm, "embed", fake_embed)
     f.retrieve_calls = []
 
-    def fake_retrieve(query, variants=None, conditions=None):
+    def fake_retrieve(query, variants=None, conditions=None, **kw):
         f.retrieve_calls.append({"query": query, "conditions": conditions})
         return [dict(KB_CHUNK)]
 

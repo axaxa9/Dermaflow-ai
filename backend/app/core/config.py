@@ -42,7 +42,10 @@ class Settings(BaseSettings):
     # --- Retrieval ---
     RETRIEVE_CANDIDATES: int = 24
     TOP_K: int = 5
-    RERANK_MIN_SCORE: float = 0.15  # below this a reranked chunk is dropped
+    TOP_K_LIST: int = 12  # "list all ..." questions need more than TOP_K
+    RERANK_MIN_SCORE: float = 0.15  # below this a reranked chunk is dropped...
+    RERANK_MIN_KEEP: int = 3  # ...except the best few: the grader decides if they are good enough
+    RERANK_PASSAGE_SIZE: int = 400  # chunks are scored in small passages, but returned whole
 
     # --- Web search ---
     WEB_MAX_RESULTS: int = 5

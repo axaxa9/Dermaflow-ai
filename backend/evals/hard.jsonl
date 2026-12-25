@@ -1,0 +1,29 @@
+{"type": "exact_fact", "q": "My patch test is booked, how long do the patches stay on my back?", "facts": ["taken off after 2 days"]}
+{"type": "exact_fact", "q": "what strength of azelaic acid for mild rosacea", "facts": ["azelaic acid (15%)"]}
+{"type": "exact_fact", "q": "How many weeks does light therapy for psoriasis take and how often do I have to go?", "facts": ["8-10 weeks", "two to three times a week"]}
+{"type": "exact_fact", "q": "Can I put the strong steroid cream on my kid's face?", "facts": ["too strong to use on the face"]}
+{"type": "exact_fact", "q": "how much moisturiser per week for a baby with eczema", "facts": ["250 gms for child/baby"]}
+{"type": "exact_fact", "q": "Is it dangerous to smoke after applying moisturiser?", "facts": ["naked flame"]}
+{"type": "exact_fact", "q": "which anti itch medicine is only ok for kids over 5", "facts": ["children over 5 years of age"]}
+{"type": "split_list", "q": "Give me the full list of rosacea triggers", "facts": ["sunlight", "caffeine and hot drinks", "spicy foods"]}
+{"type": "split_list", "q": "What medicines by mouth are used for very severe contact dermatitis?", "facts": ["steroid tablets", "alitretinoin"]}
+{"type": "split_list", "q": "List every type of psoriasis", "facts": ["chronic plaque psoriasis is the most common", "guttate psoriasis consists", "erythrodermic psoriasis is"]}
+{"type": "split_list", "q": "Where on the body does chronic plaque psoriasis show up?", "facts": ["behind ears", "between the buttocks"]}
+{"type": "split_list", "q": "Does steroid cream go before or after moisturiser, and how much steroid should I use?", "facts": ["before the moisturiser", "two adult hands"]}
+{"type": "messy_language", "q": "soriasis chune se failta hai kya?", "facts": ["psoriasis is not infectious"]}
+{"type": "messy_language", "q": "bacche ko eczema hai, doctor ke paas turant kab jana chahiye", "facts": ["your child has a fever"]}
+{"type": "messy_language", "q": "my nose is getting thick and bumpy, will tablets help", "facts": ["rhinophyma does not respond"]}
+{"type": "messy_language", "q": "nikel alergy rash from earings, which test", "facts": ["patch testing"]}
+{"type": "messy_language", "q": "muh pe laal daane, garam masala khane se badh jata hai", "facts": ["spicy food"]}
+{"type": "messy_language", "q": "red eye painful suddenly and i have that red face condition", "facts": ["you must report this immediately"]}
+{"type": "multi_source", "q": "Which of these is contagious: psoriasis, rosacea or contact dermatitis?", "facts": ["psoriasis is not infectious", "rosacea is not contagious", "contact dermatitis is not infectious"]}
+{"type": "multi_source", "q": "Are steroid creams good for both eczema and rosacea?", "facts": ["help settle the inflammation", "avoid steroid creams"]}
+{"type": "multi_source", "q": "Compare how isotretinoin is used in acne and in rosacea", "facts": ["normal lipid profile", "severe/phymatous"]}
+{"type": "multi_source", "q": "I'm pregnant with acne: which of retinol, azelaic acid, benzoyl peroxide and salicylic acid can I use?", "facts": ["name: retinol", "name: azelaic acid", "name: benzoyl peroxide", "name: salicylic acid"]}
+{"type": "multi_source", "q": "List all the pregnancy-safe ingredients you know", "facts": ["name: niacinamide", "name: hyaluronic acid", "name: vitamin c", "name: ceramides", "name: zinc oxide", "name: azelaic acid", "name: centella asiatica", "name: squalane"]}
+{"type": "not_in_kb", "q": "What is the dupilumab dose for adult eczema?"}
+{"type": "not_in_kb", "q": "How is vitiligo treated?"}
+{"type": "not_in_kb", "q": "How much does laser treatment for rosacea cost in Delhi?"}
+{"type": "not_in_kb", "q": "Is minoxidil safe for hair loss?"}
+{"type": "not_in_kb", "q": "What mg dose of methotrexate is used for psoriasis?"}
+{"type": "not_in_kb", "q": "How do I tell if a mole is melanoma?"}

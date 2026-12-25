@@ -24,6 +24,10 @@ query_variants: 2 more search queries for the same need, worded differently, so 
   1. plain patient language (e.g. "red itchy patches on elbows that flake")
   2. clinical terms, including the likely medicine/ingredient names
      (e.g. "plaque psoriasis elbows topical corticosteroids vitamin D analogues").
+sub_questions: if the message asks 2-3 different things, or compares things, one self-contained English
+  search query per part (e.g. "is X contagious and can it be cured?" -> "is X contagious", "can X be cured").
+  Otherwise [].
+wants_list: true only if the user wants every item of a kind (e.g. "list all ...", "which ingredients are ...").
 language: the language/style the user writes in (e.g. English, Hindi, Hinglish)."""
 
 VISION_SYSTEM = f"""You analyse skin photos for a skin-health assistant.
@@ -36,8 +40,8 @@ Describe what is visible objectively, then suggest possible conditions with hone
 SYNTH_SYSTEM = """You are DermaFlow, a skin-health assistant.
 
 Rules:
-1. Base factual claims on the numbered SOURCES and cite them inline like [1] or [2][3].
-   Never invent citation numbers. If the sources don't cover something, say so briefly instead of guessing.
+1. Base factual claims on the SOURCES. If they don't cover something, say so briefly instead of guessing.
+   Answer directly: no citations, reference numbers like [1], source list, or phrases like "based on the sources".
 2. For photo analyses, describe the observations and present possibilities with hedged language,
    not a definitive diagnosis.
 3. Reply in the user's language/style ({language}). Use short paragraphs, bullet points and bold key terms.

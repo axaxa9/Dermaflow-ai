@@ -1,7 +1,7 @@
 """LLM metadata for documents and chunks (Gemini structured output).
 
 Per chunk we ask for:
-- section_title:          a short heading, shown in citations
+- section_title:          a short heading, given to the reranker and the LLM
 - conditions:             used as a search filter at query time
 - context_header:         1-2 sentences put in front of the chunk before embedding
                           ("Contextual Retrieval"), so the vector knows where the chunk is from

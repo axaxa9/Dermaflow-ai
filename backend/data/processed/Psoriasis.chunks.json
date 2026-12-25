@@ -1,878 +1,257 @@
 {
-  "key": "f4b157096dccb6cf2b58c106bfd75e016aedff8d",
-  "source": "Psoriasis.pdf",
-  "pages": 5,
-  "doc": {
-    "title": "Psoriasis – An Overview",
-    "publisher": "British Association of Dermatologists",
-    "document_type": "patient_leaflet",
-    "audience": "patient",
-    "conditions": [
-      "psoriasis"
-    ],
-    "summary": "This patient information leaflet provides a comprehensive overview of psoriasis, explaining its causes, non-infectious nature, and association with psoriatic arthritis and other immune-mediated inflammatory diseases. It outlines that while it is a long-term condition affecting the skin and nails, numerous effective treatments and lifestyle measures are available to keep it under control."
-  },
+  "key": "e27eca037a6028b73f0e1771b77b614c85245d0c",
   "chunks": [
     {
       "id": "doc:psoriasis#c000",
-      "text": "Psoriasis is a common, long term skin condition that comes and goes throughout your lifetime. It happens due to over-activity of the immune system. Psoriasis is not infectious; therefore, you cannot catch it from someone else. It does not scar the skin, although sometimes it can cause temporary changes of skin colour. Although psoriasis is a long-term condition there are many effective treatments available to keep it under good control. Psoriasis affects about 1 in 50 people. It may occur at any age from puberty onwards, but rarely can affect younger children. Psoriasis affects the skin and may affect the nails. It is also associated with a condition called psoriatic arthritis in about 1 in 5 people. Psoriatic arthritis is an inflammatory condition of the joints which can cause pain and sometimes joint damage. The pain can be quite variable but is typically worse in the morning and after rest periods. It may be associated with hot and swollen joints.",
-      "embed_text": "Psoriasis – An Overview, WHAT IS PSORIASIS?, covering the basic definition, frequency, affected areas, and association with psoriatic arthritis.\n\nWHAT IS PSORIASIS?\nPsoriasis is a common, long term skin condition that comes and goes throughout your lifetime. It happens due to over-activity of the immune system. Psoriasis is not infectious; therefore, you cannot catch it from someone else. It does not scar the skin, although sometimes it can cause temporary changes of skin colour. Although psoriasis is a long-term condition there are many effective treatments available to keep it under good control. Psoriasis affects about 1 in 50 people. It may occur at any age from puberty onwards, but rarely can affect younger children. Psoriasis affects the skin and may affect the nails. It is also associated with a condition called psoriatic arthritis in about 1 in 5 people. Psoriatic arthritis is an inflammatory condition of the joints which can cause pain and sometimes joint damage. The pain can be quite variable but is typically worse in the morning and after rest periods. It may be associated with hot and swollen joints.",
+      "text": "PATIENT INFORMATION LEAFLET \nPSORIASIS – AN OVERVIEW \n \n \nPATIENT INFORMATION LEAFLET | PSORIASIS – AN OVERVIEW Members  bad.org.uk | Patient hub  skinhealthinfo.org.uk | 1 \nWHAT ARE THE AIMS OF THIS LEAFLET? \nThe British Association of Dermatologists \noffers three patient information leaflets on \npsoriasis. This leaflet has been written to \nprovide you with an overview of psoriasis. It \ntells you what psoriasis is, what causes it, \nwhat can be done about it, and where you \ncan find out more about it. The two other \nleaflets (Topical treatments for psoriasis \nand Treatment of moderate and severe \npsoriasis) give more details about the \ndifferent types of treatment. \nWHAT IS PSORIASIS? \nPsoriasis is a common, long term skin \ncondition that comes and goes throughout \nyour lifetime. It happens due to over-activity \nof the immune system. \nPsoriasis is not infectious; therefore, you \ncannot catch it from someone else. It does \nnot scar the skin, although sometimes it can \ncause temporary changes of skin colour. \nAlthough psoriasis is a long-term condition \nthere are many effective treatments \navailable to keep it under good control. \nPsoriasis affects about 1 in 50 people. It",
+      "embed_text": "From the Psoriasis Overview leaflet, section 'What is Psoriasis?': explains the basic definition, nature, and prevalence of the skin condition.\nKey terms: psoriasis, immune system, skin condition, non-infectious, treatments\n\nPATIENT INFORMATION LEAFLET \nPSORIASIS – AN OVERVIEW \n \n \nPATIENT INFORMATION LEAFLET | PSORIASIS – AN OVERVIEW Members  bad.org.uk | Patient hub  skinhealthinfo.org.uk | 1 \nWHAT ARE THE AIMS OF THIS LEAFLET? \nThe British Association of Dermatologists \noffers three patient information leaflets on \npsoriasis. This leaflet has been written to \nprovide you with an overview of psoriasis. It \ntells you what psoriasis is, what causes it, \nwhat can be done about it, and where you \ncan find out more about it. The two other \nleaflets (Topical treatments for psoriasis \nand Treatment of moderate and severe \npsoriasis) give more details about the \ndifferent types of treatment. \nWHAT IS PSORIASIS? \nPsoriasis is a common, long term skin \ncondition that comes and goes throughout \nyour lifetime. It happens due to over-activity \nof the immune system. \nPsoriasis is not infectious; therefore, you \ncannot catch it from someone else. It does \nnot scar the skin, although sometimes it can \ncause temporary changes of skin colour. \nAlthough psoriasis is a long-term condition \nthere are many effective treatments \navailable to keep it under good control. \nPsoriasis affects about 1 in 50 people. It",
       "questions": [
+        "What is psoriasis?",
         "Is psoriasis contagious?",
-        "Can psoriasis affect my joints?"
+        "Can psoriasis be cured or controlled?"
       ],
       "metadata": {
         "type": "document",
         "source": "Psoriasis.pdf",
-        "doc_id": "psoriasis",
-        "doc_title": "Psoriasis – An Overview",
-        "publisher": "British Association of Dermatologists",
-        "audience": "patient",
-        "section_title": "WHAT IS PSORIASIS?",
-        "page_start": 1,
-        "page_end": 1,
-        "chunk_index": 0,
-        "section_type": "overview",
+        "doc_title": "Psoriasis - An Overview",
+        "section_title": "What is Psoriasis?",
+        "page": 1,
         "conditions": [
-          "other",
           "psoriasis"
-        ],
-        "symptoms": [
-          "temporary changes of skin colour",
-          "joint pain",
-          "hot and swollen joints",
-          "stiffness"
-        ],
-        "body_locations": [
-          "skin",
-          "nails",
-          "joints",
-          "lower back"
-        ],
-        "treatments": [],
-        "ingredients": [],
-        "severity": "any",
-        "has_safety_warning": false,
-        "is_substantive": true,
-        "summary": "Psoriasis is a non-infectious, long-term immune-mediated skin and nail condition that can also be associated with psoriatic arthritis affecting the joints."
+        ]
       }
     },
     {
       "id": "doc:psoriasis#c001",
-      "text": "Individuals may also report stiffness in the lower back. It is important to identify any possible joint pain early to help alleviate the symptoms and reduce long-term complications associated with joint symptoms. This should be managed by a rheumatologist who works with your dermatologist and/or your GP. Psoriasis is considered to be one of a number of immune-mediated inflammatory diseases (IMID).",
-      "embed_text": "Psoriasis – An Overview, WHAT IS PSORIASIS?, covering joint symptom management and immune-mediated inflammatory diseases.\n\nWHAT IS PSORIASIS?\nIndividuals may also report stiffness in the lower back. It is important to identify any possible joint pain early to help alleviate the symptoms and reduce long-term complications associated with joint symptoms. This should be managed by a rheumatologist who works with your dermatologist and/or your GP. Psoriasis is considered to be one of a number of immune-mediated inflammatory diseases (IMID).",
+      "text": "there are many effective treatments \navailable to keep it under good control. \nPsoriasis affects about 1 in 50 people. It \nmay occur at any age from puberty \nonwards, but rarely can affect younger \nchildren.  \nPsoriasis affects the skin and may affect the \nnails. It is also associated with a condition \ncalled psoriatic arthritis in about 1 in 5 \npeople. Psoriatic arthritis is an inflammatory \ncondition of the joints which can cause pain \nand sometimes joint damage. The pain can \nbe quite variable but is typically worse in \nthe morning and after rest periods. It may \nbe associated with hot and swollen joints. \nIndividuals may also report stiffness in the \nlower back. It is important to identify any \npossible joint pain early to help alleviate the \nsymptoms and reduce long-term \ncomplications associated with joint \nsymptoms. This should be managed by a \nrheumatologist who works with your \ndermatologist and/or your GP. \nPsoriasis is considered to be one of a \nnumber of immune-mediated inflammatory \ndiseases (IMID). Other IMIDs include \nankylosing spondylitis, psoriatic arthritis and \ninflammatory bowel disease (IBD).  \nPeople affected by psoriasis and other",
+      "embed_text": "From the Psoriasis Overview leaflet, section 'Psoriatic Arthritis': covers joint involvement, nail symptoms, and related systemic inflammatory diseases.\nKey terms: psoriatic arthritis, joints, stiffness, rheumatologist, nails, IMID\n\nthere are many effective treatments \navailable to keep it under good control. \nPsoriasis affects about 1 in 50 people. It \nmay occur at any age from puberty \nonwards, but rarely can affect younger \nchildren.  \nPsoriasis affects the skin and may affect the \nnails. It is also associated with a condition \ncalled psoriatic arthritis in about 1 in 5 \npeople. Psoriatic arthritis is an inflammatory \ncondition of the joints which can cause pain \nand sometimes joint damage. The pain can \nbe quite variable but is typically worse in \nthe morning and after rest periods. It may \nbe associated with hot and swollen joints. \nIndividuals may also report stiffness in the \nlower back. It is important to identify any \npossible joint pain early to help alleviate the \nsymptoms and reduce long-term \ncomplications associated with joint \nsymptoms. This should be managed by a \nrheumatologist who works with your \ndermatologist and/or your GP. \nPsoriasis is considered to be one of a \nnumber of immune-mediated inflammatory \ndiseases (IMID). Other IMIDs include \nankylosing spondylitis, psoriatic arthritis and \ninflammatory bowel disease (IBD).  \nPeople affected by psoriasis and other",
       "questions": [
-        "Who should I see if I have joint pain with my psoriasis?",
-        "Is lower back stiffness related to psoriasis?"
+        "Does psoriasis affect the joints?",
+        "What is psoriatic arthritis?",
+        "Can psoriasis affect my fingernails and toenails?"
       ],
       "metadata": {
         "type": "document",
         "source": "Psoriasis.pdf",
-        "doc_id": "psoriasis",
-        "doc_title": "Psoriasis – An Overview",
-        "publisher": "British Association of Dermatologists",
-        "audience": "patient",
-        "section_title": "WHAT IS PSORIASIS?",
-        "page_start": 1,
-        "page_end": 1,
-        "chunk_index": 1,
-        "section_type": "overview",
+        "doc_title": "Psoriasis - An Overview",
+        "section_title": "Psoriatic Arthritis and Associated Conditions",
+        "page": 1,
         "conditions": [
-          "other",
           "psoriasis"
-        ],
-        "symptoms": [
-          "stiffness in the lower back",
-          "joint pain"
-        ],
-        "body_locations": [
-          "lower back",
-          "joints"
-        ],
-        "treatments": [],
-        "ingredients": [],
-        "severity": "any",
-        "has_safety_warning": true,
-        "is_substantive": true,
-        "summary": "Early identification of joint symptoms linked to psoriasis is important and should be managed by a rheumatologist working alongside a dermatologist or GP."
+        ]
       }
     },
     {
       "id": "doc:psoriasis#c002",
-      "text": "Other IMIDs include ankylosing spondylitis, psoriatic arthritis and inflammatory bowel disease (IBD). People affected by psoriasis and other IMIDs may also have a higher risk of experiencing other health problems. These can include things like feeling anxious or depressed, heart disease, stroke, diabetes, obesity, blood clots, high cholesterol, and high blood pressure. While we do not fully understand why these conditions are connected, scientists are actively studying this relationship.",
-      "embed_text": "Psoriasis – An Overview, WHAT IS PSORIASIS?, covering associated health conditions and comorbidities.\n\nWHAT IS PSORIASIS?\nOther IMIDs include ankylosing spondylitis, psoriatic arthritis and inflammatory bowel disease (IBD). People affected by psoriasis and other IMIDs may also have a higher risk of experiencing other health problems. These can include things like feeling anxious or depressed, heart disease, stroke, diabetes, obesity, blood clots, high cholesterol, and high blood pressure. While we do not fully understand why these conditions are connected, scientists are actively studying this relationship.",
+      "text": "ankylosing spondylitis, psoriatic arthritis and \ninflammatory bowel disease (IBD).  \nPeople affected by psoriasis and other \nIMIDs may also have a higher risk of \nexperiencing other health problems. These \ncan include things like feeling anxious or \ndepressed, heart disease, stroke, diabetes, \nobesity, blood clots, high cholesterol, and \nhigh blood pressure. While we do not fully \nunderstand why these conditions are \nconnected, scientists are actively studying \nthis relationship.  \nUnderstanding this connection can help \nindividuals take steps to identify and \naddress these concerns. It is important to \nmake informed choices about your lifestyle \nand consider using health screening \nservices provided by your doctor (GP). This \nway, you can take proactive measures to \nmanage your overall health and well-being. \nWHAT CAUSES PSORIASIS? \nThe cause of psoriasis is unknown. It is \nbelieved that both genetic and \nenvironmental factors play a role in its \ndevelopment. It is thought that something \ntriggers the immune system making it more \nactive. This then leads to a long-lasting \n(chronic) inflammation that causes the skin \ncells to reproduce too quickly.",
+      "embed_text": "From the Psoriasis Overview leaflet, section 'Health Risks and Causes': explains associated health risks and suspected immune system triggers.\nKey terms: heart disease, depression, diabetes, causes, genetic, environmental factors, inflammation\n\nankylosing spondylitis, psoriatic arthritis and \ninflammatory bowel disease (IBD).  \nPeople affected by psoriasis and other \nIMIDs may also have a higher risk of \nexperiencing other health problems. These \ncan include things like feeling anxious or \ndepressed, heart disease, stroke, diabetes, \nobesity, blood clots, high cholesterol, and \nhigh blood pressure. While we do not fully \nunderstand why these conditions are \nconnected, scientists are actively studying \nthis relationship.  \nUnderstanding this connection can help \nindividuals take steps to identify and \naddress these concerns. It is important to \nmake informed choices about your lifestyle \nand consider using health screening \nservices provided by your doctor (GP). This \nway, you can take proactive measures to \nmanage your overall health and well-being. \nWHAT CAUSES PSORIASIS? \nThe cause of psoriasis is unknown. It is \nbelieved that both genetic and \nenvironmental factors play a role in its \ndevelopment. It is thought that something \ntriggers the immune system making it more \nactive. This then leads to a long-lasting \n(chronic) inflammation that causes the skin \ncells to reproduce too quickly.",
       "questions": [
-        "Does psoriasis increase my risk for other health problems?",
-        "Is there a connection between psoriasis and heart disease?"
+        "Does psoriasis increase the risk of other health problems?",
+        "What causes psoriasis to develop?",
+        "Is there a link between psoriasis and heart disease?"
       ],
       "metadata": {
         "type": "document",
         "source": "Psoriasis.pdf",
-        "doc_id": "psoriasis",
-        "doc_title": "Psoriasis – An Overview",
-        "publisher": "British Association of Dermatologists",
-        "audience": "patient",
-        "section_title": "WHAT IS PSORIASIS?",
-        "page_start": 1,
-        "page_end": 1,
-        "chunk_index": 2,
-        "section_type": "overview",
+        "doc_title": "Psoriasis - An Overview",
+        "section_title": "Health Risks and Causes of Psoriasis",
+        "page": 1,
         "conditions": [
-          "other",
           "psoriasis"
-        ],
-        "symptoms": [
-          "anxious or depressed"
-        ],
-        "body_locations": [],
-        "treatments": [],
-        "ingredients": [],
-        "severity": "any",
-        "has_safety_warning": true,
-        "is_substantive": true,
-        "summary": "Psoriasis is linked to other immune-mediated inflammatory diseases and may increase the risk of conditions like heart disease, stroke, diabetes, and mental health concerns."
+        ]
       }
     },
     {
       "id": "doc:psoriasis#c003",
-      "text": "Understanding this connection can help individuals take steps to identify and address these concerns. It is important to make informed choices about your lifestyle and consider using health screening services provided by your doctor (GP). This way, you can take proactive measures to manage your overall health and well-being.",
-      "embed_text": "Psoriasis – An Overview, WHAT IS PSORIASIS?, covering proactive lifestyle management and health screenings.\n\nWHAT IS PSORIASIS?\nUnderstanding this connection can help individuals take steps to identify and address these concerns. It is important to make informed choices about your lifestyle and consider using health screening services provided by your doctor (GP). This way, you can take proactive measures to manage your overall health and well-being.",
+      "text": "PATIENT INFORMATION LEAFLET | PSORIASIS – AN OVERVIEW Members  bad.org.uk | Patient hub  skinhealthinfo.org.uk | 2 \nTriggers can include infections, certain \nmedications, ultraviolet (UV) light and low-\ngrade inflammation. For many people, \npsoriasis can get better with exposure to \nUV light (a type of light that comes from the \nsun and some artificial sources such as \nsunbeds). However, for others, UV light can \nworsen psoriasis. Changes in the body, \nsuch as pregnancy, can make psoriasis \nbetter, but not always. \nThe onset and severity of psoriasis has also \nbeen linked to alcohol consumption, being \noverweight, smoking, and stress. All of these \nfactors are known to cause a type of mild \n(low-grade) inflammation in the body. \nHowever, not everyone who smokes, drinks \nalcohol or is overweight will develop \npsoriasis. \nWe do not fully understand why these \ntriggers lead to psoriasis, and it may vary \nfrom person to person. \nIS PSORIASIS HEREDITARY? \nYes, there is a strong family link to psoriasis. \nIf you have a family member affected by \npsoriasis, you are more likely to be affected \nby it too, due to shared genes. The way \npsoriasis is inherited is complex and not",
+      "embed_text": "From the Psoriasis Overview leaflet, section 'Triggers and Hereditary Factors': covers lifestyle triggers, UV light exposure, and the genetic link.\nKey terms: triggers, UV light, stress, alcohol, smoking, hereditary, family link\n\nPATIENT INFORMATION LEAFLET | PSORIASIS – AN OVERVIEW Members  bad.org.uk | Patient hub  skinhealthinfo.org.uk | 2 \nTriggers can include infections, certain \nmedications, ultraviolet (UV) light and low-\ngrade inflammation. For many people, \npsoriasis can get better with exposure to \nUV light (a type of light that comes from the \nsun and some artificial sources such as \nsunbeds). However, for others, UV light can \nworsen psoriasis. Changes in the body, \nsuch as pregnancy, can make psoriasis \nbetter, but not always. \nThe onset and severity of psoriasis has also \nbeen linked to alcohol consumption, being \noverweight, smoking, and stress. All of these \nfactors are known to cause a type of mild \n(low-grade) inflammation in the body. \nHowever, not everyone who smokes, drinks \nalcohol or is overweight will develop \npsoriasis. \nWe do not fully understand why these \ntriggers lead to psoriasis, and it may vary \nfrom person to person. \nIS PSORIASIS HEREDITARY? \nYes, there is a strong family link to psoriasis. \nIf you have a family member affected by \npsoriasis, you are more likely to be affected \nby it too, due to shared genes. The way \npsoriasis is inherited is complex and not",
       "questions": [
-        "What lifestyle steps should I take if I have psoriasis?",
-        "Should I get health screenings for conditions related to psoriasis?"
+        "What triggers a psoriasis flare-up?",
+        "Can sunlight help psoriasis?",
+        "Is psoriasis passed down in families?"
       ],
       "metadata": {
         "type": "document",
         "source": "Psoriasis.pdf",
-        "doc_id": "psoriasis",
-        "doc_title": "Psoriasis – An Overview",
-        "publisher": "British Association of Dermatologists",
-        "audience": "patient",
-        "section_title": "WHAT IS PSORIASIS?",
-        "page_start": 1,
-        "page_end": 1,
-        "chunk_index": 3,
-        "section_type": "self_care",
+        "doc_title": "Psoriasis - An Overview",
+        "section_title": "Triggers and Hereditary Factors",
+        "page": 2,
         "conditions": [
           "psoriasis"
-        ],
-        "symptoms": [],
-        "body_locations": [],
-        "treatments": [],
-        "ingredients": [],
-        "severity": "any",
-        "has_safety_warning": false,
-        "is_substantive": true,
-        "summary": "Patients with psoriasis should make informed lifestyle choices and utilize doctor health screening services to manage overall well-being."
+        ]
       }
     },
     {
       "id": "doc:psoriasis#c004",
-      "text": "The cause of psoriasis is unknown. It is believed that both genetic and environmental factors play a role in its development. It is thought that something triggers the immune system making it more active. This then leads to a long-lasting (chronic) inflammation that causes the skin cells to reproduce too quickly.\nTriggers can include infections, certain medications, ultraviolet (UV) light and lowgrade inflammation. For many people, psoriasis can get better with exposure to UV light (a type of light that comes from the sun and some artificial sources such as sunbeds). However, for others, UV light can worsen psoriasis. Changes in the body, such as pregnancy, can make psoriasis better, but not always.\nThe onset and severity of psoriasis has also been linked to alcohol consumption, being overweight, smoking, and stress. All of these factors are known to cause a type of mild (low-grade) inflammation in the body.\nHowever, not everyone who smokes, drinks alcohol or is overweight will develop psoriasis.\nWe do not fully understand why these triggers lead to psoriasis, and it may vary from person to person.",
-      "embed_text": "Psoriasis – An Overview, WHAT CAUSES PSORIASIS?, covering suspected causes, triggers like UV light and stress, and lifestyle risk factors.\n\nWHAT CAUSES PSORIASIS?\nThe cause of psoriasis is unknown. It is believed that both genetic and environmental factors play a role in its development. It is thought that something triggers the immune system making it more active. This then leads to a long-lasting (chronic) inflammation that causes the skin cells to reproduce too quickly.\nTriggers can include infections, certain medications, ultraviolet (UV) light and lowgrade inflammation. For many people, psoriasis can get better with exposure to UV light (a type of light that comes from the sun and some artificial sources such as sunbeds). However, for others, UV light can worsen psoriasis. Changes in the body, such as pregnancy, can make psoriasis better, but not always.\nThe onset and severity of psoriasis has also been linked to alcohol consumption, being overweight, smoking, and stress. All of these factors are known to cause a type of mild (low-grade) inflammation in the body.\nHowever, not everyone who smokes, drinks alcohol or is overweight will develop psoriasis.\nWe do not fully understand why these triggers lead to psoriasis, and it may vary from person to person.",
+      "text": "psoriasis, you are more likely to be affected \nby it too, due to shared genes. The way \npsoriasis is inherited is complex and not \ncompletely understood. \nWHAT DOES PSORIASIS LOOK AND FEEL \nLIKE? \n• The skin of a person affected by \npsoriasis can appear pink, red, or \ndarker, but in richly pigmented skin, \nthis may not be visible. The skin also \nappears scaly – scales are typically of \nsilvery colour. \n• The flakes and scales can be visible on \ndark coloured clothing and may cause \nanxiety. Many people with psoriasis \nprefer to avoid dark clothing so that \nthe flakes  are not obvious. \n• Psoriasis may affect any part of the \nbody, but commonly affected areas \nare the outside surface of the elbow \nand knee, belly button (umbilicus) and \nscalp. \n• Psoriasis can be itchy and painful. \nCertain sites such as the scalp, lower \nlegs and groin can be particularly \nitchy. If psoriasis affects the hands and \nfeet, painful fissures (cracks) can \ndevelop, and these can affect use of \nthe hands and walking. Severe \npsoriasis on the body can also \ndevelop cracks which are painful and \ncan bleed.  \n• Psoriasis can affect the nails which \nmay be painful and can cause lifting of",
+      "embed_text": "From the Psoriasis Overview leaflet, section 'What Does Psoriasis Look and Feel Like?': describes visual symptoms, common body locations, and physical sensations.\nKey terms: plaques, silvery scales, elbow, knee, scalp, itching, painful fissures\n\npsoriasis, you are more likely to be affected \nby it too, due to shared genes. The way \npsoriasis is inherited is complex and not \ncompletely understood. \nWHAT DOES PSORIASIS LOOK AND FEEL \nLIKE? \n• The skin of a person affected by \npsoriasis can appear pink, red, or \ndarker, but in richly pigmented skin, \nthis may not be visible. The skin also \nappears scaly – scales are typically of \nsilvery colour. \n• The flakes and scales can be visible on \ndark coloured clothing and may cause \nanxiety. Many people with psoriasis \nprefer to avoid dark clothing so that \nthe flakes  are not obvious. \n• Psoriasis may affect any part of the \nbody, but commonly affected areas \nare the outside surface of the elbow \nand knee, belly button (umbilicus) and \nscalp. \n• Psoriasis can be itchy and painful. \nCertain sites such as the scalp, lower \nlegs and groin can be particularly \nitchy. If psoriasis affects the hands and \nfeet, painful fissures (cracks) can \ndevelop, and these can affect use of \nthe hands and walking. Severe \npsoriasis on the body can also \ndevelop cracks which are painful and \ncan bleed.  \n• Psoriasis can affect the nails which \nmay be painful and can cause lifting of",
       "questions": [
-        "What causes psoriasis to flare up?",
-        "Can UV light and stress make psoriasis worse?"
+        "What does psoriasis look like on the skin?",
+        "Which parts of the body are most commonly affected by psoriasis?",
+        "Is psoriasis itchy or painful?"
       ],
       "metadata": {
         "type": "document",
         "source": "Psoriasis.pdf",
-        "doc_id": "psoriasis",
-        "doc_title": "Psoriasis – An Overview",
-        "publisher": "British Association of Dermatologists",
-        "audience": "patient",
-        "section_title": "WHAT CAUSES PSORIASIS?",
-        "page_start": 1,
-        "page_end": 2,
-        "chunk_index": 4,
-        "section_type": "causes",
+        "doc_title": "Psoriasis - An Overview",
+        "section_title": "What Does Psoriasis Look and Feel Like?",
+        "page": 2,
         "conditions": [
           "psoriasis"
-        ],
-        "symptoms": [],
-        "body_locations": [],
-        "treatments": [],
-        "ingredients": [],
-        "severity": "any",
-        "has_safety_warning": false,
-        "is_substantive": true,
-        "summary": "While the exact cause is unknown, psoriasis is triggered by genetic and environmental factors that cause immune-mediated inflammation and rapid skin cell reproduction."
+        ]
       }
     },
     {
       "id": "doc:psoriasis#c005",
-      "text": "Yes, there is a strong family link to psoriasis.\nIf you have a family member affected by psoriasis, you are more likely to be affected by it too, due to shared genes. The way psoriasis is inherited is complex and not completely understood.",
-      "embed_text": "Psoriasis – An Overview, IS PSORIASIS HEREDITARY?, covering the genetic and familial links of psoriasis.\n\nIS PSORIASIS HEREDITARY?\nYes, there is a strong family link to psoriasis.\nIf you have a family member affected by psoriasis, you are more likely to be affected by it too, due to shared genes. The way psoriasis is inherited is complex and not completely understood.",
+      "text": "develop cracks which are painful and \ncan bleed.  \n• Psoriasis can affect the nails which \nmay be painful and can cause lifting of \nthe nail, pitting of the nail or \ndisfigurement of the nail. These \nchanges can be painful and may affect \ndexterity – for example, they can limit \nthe ability to do simple tasks, such as \ndoing buttons up or picking small \nobject up; they also can catch on \nclothing when getting dressed \n• When psoriasis affects certain areas of \nthe body, quality of life may be very \nsignificantly impacted. These high \nimpact sites include hands, face, scalp \ngenitals and feet. \n• Psoriatic arthritis produces pain, \nswelling and stiffness in one or more \njoints, particularly in the morning. It \ncan also affect connective tissue, \nligaments and tendons. You must \nspeak with your doctor if you need a \nreferral to a rheumatologist. \n \nMany people have just a few plaques \nbut some individuals with moderate to \nsevere psoriasis may have several \nplaques covering large areas of their \nbody.  \nSeveral patterns of psoriasis are \nrecognised: \n• Chronic plaque psoriasis is the most \ncommon type of psoriasis. Plaques \n(circular, scaly skin lesions) of psoriasis",
+      "embed_text": "From the Psoriasis Overview leaflet, section 'Nail Involvement and Plaque Patterns': details nail symptoms, high impact areas, and plaque psoriasis.\nKey terms: nail pitting, high impact sites, chronic plaque psoriasis, lesions, hands and feet\n\ndevelop cracks which are painful and \ncan bleed.  \n• Psoriasis can affect the nails which \nmay be painful and can cause lifting of \nthe nail, pitting of the nail or \ndisfigurement of the nail. These \nchanges can be painful and may affect \ndexterity – for example, they can limit \nthe ability to do simple tasks, such as \ndoing buttons up or picking small \nobject up; they also can catch on \nclothing when getting dressed \n• When psoriasis affects certain areas of \nthe body, quality of life may be very \nsignificantly impacted. These high \nimpact sites include hands, face, scalp \ngenitals and feet. \n• Psoriatic arthritis produces pain, \nswelling and stiffness in one or more \njoints, particularly in the morning. It \ncan also affect connective tissue, \nligaments and tendons. You must \nspeak with your doctor if you need a \nreferral to a rheumatologist. \n \nMany people have just a few plaques \nbut some individuals with moderate to \nsevere psoriasis may have several \nplaques covering large areas of their \nbody.  \nSeveral patterns of psoriasis are \nrecognised: \n• Chronic plaque psoriasis is the most \ncommon type of psoriasis. Plaques \n(circular, scaly skin lesions) of psoriasis",
       "questions": [
-        "Is psoriasis hereditary?",
-        "Can I inherit psoriasis from my parents?"
-      ],
-      "metadata": {
-        "type": "document",
-        "source": "Psoriasis.pdf",
-        "doc_id": "psoriasis",
-        "doc_title": "Psoriasis – An Overview",
-        "publisher": "British Association of Dermatologists",
-        "audience": "patient",
-        "section_title": "IS PSORIASIS HEREDITARY?",
-        "page_start": 2,
-        "page_end": 2,
-        "chunk_index": 5,
-        "section_type": "causes",
-        "conditions": [
-          "psoriasis"
-        ],
-        "symptoms": [],
-        "body_locations": [],
-        "treatments": [],
-        "ingredients": [],
-        "severity": "any",
-        "has_safety_warning": false,
-        "is_substantive": true,
-        "summary": "Psoriasis has a strong genetic link, meaning individuals with affected family members are more likely to develop the condition due to shared genes."
-      }
-    },
-    {
-      "id": "doc:psoriasis#c006",
-      "text": "• The skin of a person affected by psoriasis can appear pink, red, or darker, but in richly pigmented skin, this may not be visible. The skin also appears scaly – scales are typically of silvery colour. • The flakes and scales can be visible on dark coloured clothing and may cause anxiety. Many people with psoriasis prefer to avoid dark clothing so that the flakes are not obvious. • Psoriasis may affect any part of the body, but commonly affected areas are the outside surface of the elbow and knee, belly button (umbilicus) and scalp. • Psoriasis can be itchy and painful. Certain sites such as the scalp, lower legs and groin can be particularly itchy. If psoriasis affects the hands and feet, painful fissures (cracks) can develop, and these can affect use of the hands and walking. Severe psoriasis on the body can also develop cracks which are painful and can bleed. • Psoriasis can affect the nails which may be painful and can cause lifting of the nail, pitting of the nail or disfigurement of the nail.",
-      "embed_text": "This section of the psoriasis patient leaflet describes the visual appearance, physical sensations, and common body locations affected by skin and nail psoriasis.\n\nWHAT DOES PSORIASIS LOOK AND FEEL LIKE?\n• The skin of a person affected by psoriasis can appear pink, red, or darker, but in richly pigmented skin, this may not be visible. The skin also appears scaly – scales are typically of silvery colour. • The flakes and scales can be visible on dark coloured clothing and may cause anxiety. Many people with psoriasis prefer to avoid dark clothing so that the flakes are not obvious. • Psoriasis may affect any part of the body, but commonly affected areas are the outside surface of the elbow and knee, belly button (umbilicus) and scalp. • Psoriasis can be itchy and painful. Certain sites such as the scalp, lower legs and groin can be particularly itchy. If psoriasis affects the hands and feet, painful fissures (cracks) can develop, and these can affect use of the hands and walking. Severe psoriasis on the body can also develop cracks which are painful and can bleed. • Psoriasis can affect the nails which may be painful and can cause lifting of the nail, pitting of the nail or disfigurement of the nail.",
-      "questions": [
-        "What does psoriasis look and feel like?",
-        "Can psoriasis affect my nails and cause cracks in my skin?",
-        "Where does psoriasis typically appear on the body?"
-      ],
-      "metadata": {
-        "type": "document",
-        "source": "Psoriasis.pdf",
-        "doc_id": "psoriasis",
-        "doc_title": "Psoriasis – An Overview",
-        "publisher": "British Association of Dermatologists",
-        "audience": "patient",
-        "section_title": "WHAT DOES PSORIASIS LOOK AND FEEL LIKE?",
-        "page_start": 2,
-        "page_end": 3,
-        "chunk_index": 6,
-        "section_type": "symptoms",
-        "conditions": [
-          "psoriasis"
-        ],
-        "symptoms": [
-          "pink, red, or darker skin",
-          "scaly skin",
-          "silvery scales",
-          "flakes and scales",
-          "itchy skin",
-          "painful skin",
-          "painful fissures",
-          "cracks",
-          "bleeding cracks",
-          "nail pain",
-          "nail lifting",
-          "nail pitting",
-          "nail disfigurement"
-        ],
-        "body_locations": [
-          "elbow",
-          "knee",
-          "belly button",
-          "umbilicus",
-          "scalp",
-          "lower legs",
-          "groin",
-          "hands",
-          "feet",
-          "body",
-          "nails"
-        ],
-        "treatments": [],
-        "ingredients": [],
-        "severity": "any",
-        "has_safety_warning": false,
-        "is_substantive": true,
-        "summary": "Psoriasis causes physical skin changes such as red scaly plaques, silvery flakes, itching, and painful fissures, as well as potential nail changes."
-      }
-    },
-    {
-      "id": "doc:psoriasis#c007",
-      "text": "These changes can be painful and may affect dexterity – for example, they can limit the ability to do simple tasks, such as doing buttons up or picking small object up; they also can catch on clothing when getting dressed • When psoriasis affects certain areas of the body, quality of life may be very significantly impacted. These high impact sites include hands, face, scalp genitals and feet. • Psoriatic arthritis produces pain, swelling and stiffness in one or more joints, particularly in the morning.",
-      "embed_text": "This section of the psoriasis patient leaflet details the impact of high-impact site involvement and introduces symptoms of psoriatic arthritis.\n\nWHAT DOES PSORIASIS LOOK AND FEEL LIKE?\nThese changes can be painful and may affect dexterity – for example, they can limit the ability to do simple tasks, such as doing buttons up or picking small object up; they also can catch on clothing when getting dressed • When psoriasis affects certain areas of the body, quality of life may be very significantly impacted. These high impact sites include hands, face, scalp genitals and feet. • Psoriatic arthritis produces pain, swelling and stiffness in one or more joints, particularly in the morning.",
-      "questions": [
-        "How does psoriasis affect my daily activities and quality of life?",
-        "What are the symptoms of psoriatic arthritis?"
-      ],
-      "metadata": {
-        "type": "document",
-        "source": "Psoriasis.pdf",
-        "doc_id": "psoriasis",
-        "doc_title": "Psoriasis – An Overview",
-        "publisher": "British Association of Dermatologists",
-        "audience": "patient",
-        "section_title": "WHAT DOES PSORIASIS LOOK AND FEEL LIKE?",
-        "page_start": 2,
-        "page_end": 3,
-        "chunk_index": 7,
-        "section_type": "symptoms",
-        "conditions": [
-          "other",
-          "psoriasis"
-        ],
-        "symptoms": [
-          "pain",
-          "reduced dexterity",
-          "joint pain",
-          "joint swelling",
-          "joint stiffness",
-          "morning stiffness"
-        ],
-        "body_locations": [
-          "hands",
-          "face",
-          "scalp",
-          "genitals",
-          "feet",
-          "joints"
-        ],
-        "treatments": [],
-        "ingredients": [],
-        "severity": "any",
-        "has_safety_warning": false,
-        "is_substantive": true,
-        "summary": "Psoriasis in high impact areas can severely impact quality of life and dexterity, while psoriatic arthritis causes joint pain, swelling, and morning stiffness."
-      }
-    },
-    {
-      "id": "doc:psoriasis#c008",
-      "text": "It can also affect connective tissue, ligaments and tendons. You must speak with your doctor if you need a referral to a rheumatologist. Many people have just a few plaques but some individuals with moderate to severe psoriasis may have several plaques covering large areas of their body. Several patterns of psoriasis are recognised: • Chronic plaque psoriasis is the most common type of psoriasis. Plaques (circular, scaly skin lesions) of psoriasis are usually present on the knees, elbows, trunk, scalp, behind ears and between the buttocks although other areas can be involved too. • Guttate psoriasis consists of small plaques of psoriasis scattered over the trunk and limbs. It can be caused by bacteria called streptococcus which can cause throat infections. • Palmoplantar psoriasis is psoriasis affecting the palms and soles.",
-      "embed_text": "This section of the psoriasis patient leaflet outlines specific clinical patterns of psoriasis such as chronic plaque and guttate psoriasis, and mentions tendon and ligament involvement.\n\nWHAT DOES PSORIASIS LOOK AND FEEL LIKE?\nIt can also affect connective tissue, ligaments and tendons. You must speak with your doctor if you need a referral to a rheumatologist. Many people have just a few plaques but some individuals with moderate to severe psoriasis may have several plaques covering large areas of their body. Several patterns of psoriasis are recognised: • Chronic plaque psoriasis is the most common type of psoriasis. Plaques (circular, scaly skin lesions) of psoriasis are usually present on the knees, elbows, trunk, scalp, behind ears and between the buttocks although other areas can be involved too. • Guttate psoriasis consists of small plaques of psoriasis scattered over the trunk and limbs. It can be caused by bacteria called streptococcus which can cause throat infections. • Palmoplantar psoriasis is psoriasis affecting the palms and soles.",
-      "questions": [
-        "What are the different types of psoriasis?",
-        "When should I see a rheumatologist for my psoriasis?",
+        "How does psoriasis affect the nails?",
+        "What are high impact sites for psoriasis?",
         "What is chronic plaque psoriasis?"
       ],
       "metadata": {
         "type": "document",
         "source": "Psoriasis.pdf",
-        "doc_id": "psoriasis",
-        "doc_title": "Psoriasis – An Overview",
-        "publisher": "British Association of Dermatologists",
-        "audience": "patient",
-        "section_title": "WHAT DOES PSORIASIS LOOK AND FEEL LIKE?",
-        "page_start": 2,
-        "page_end": 3,
-        "chunk_index": 8,
-        "section_type": "overview",
+        "doc_title": "Psoriasis - An Overview",
+        "section_title": "Nail Involvement and Plaque Patterns",
+        "page": 2,
         "conditions": [
           "psoriasis"
-        ],
-        "symptoms": [
-          "plaques",
-          "scaly skin lesions",
-          "joint pain",
-          "throat infections"
-        ],
-        "body_locations": [
-          "connective tissue",
-          "ligaments",
-          "tendons",
-          "knees",
-          "elbows",
-          "trunk",
-          "scalp",
-          "behind ears",
-          "between buttocks",
-          "limbs",
-          "palms",
-          "soles"
-        ],
-        "treatments": [],
-        "ingredients": [],
-        "severity": "moderate",
-        "has_safety_warning": true,
-        "is_substantive": true,
-        "summary": "Psoriasis presents in several patterns including chronic plaque psoriasis and guttate psoriasis, and can involve connective tissues requiring rheumatology referral."
+        ]
+      }
+    },
+    {
+      "id": "doc:psoriasis#c006",
+      "text": "recognised: \n• Chronic plaque psoriasis is the most \ncommon type of psoriasis. Plaques \n(circular, scaly skin lesions) of psoriasis \nare usually present on the knees, \nelbows, trunk, scalp, behind ears and",
+      "embed_text": "From the Psoriasis Overview leaflet, section 'Types of psoriasis': describes chronic plaque psoriasis and common body locations.\nKey terms: chronic plaque psoriasis, plaques, knees, elbows, scalp, scaly skin lesions\n\nrecognised: \n• Chronic plaque psoriasis is the most \ncommon type of psoriasis. Plaques \n(circular, scaly skin lesions) of psoriasis \nare usually present on the knees, \nelbows, trunk, scalp, behind ears and",
+      "questions": [
+        "What are the common types of psoriasis?",
+        "Where do psoriasis plaques usually appear on the body?"
+      ],
+      "metadata": {
+        "type": "document",
+        "source": "Psoriasis.pdf",
+        "doc_title": "Psoriasis - An Overview",
+        "section_title": "Types of Psoriasis",
+        "page": 2,
+        "conditions": [
+          "psoriasis"
+        ]
+      }
+    },
+    {
+      "id": "doc:psoriasis#c007",
+      "text": "PATIENT INFORMATION LEAFLET | PSORIASIS – AN OVERVIEW Members  bad.org.uk | Patient hub  skinhealthinfo.org.uk | 3 \nbetween the buttocks although other \nareas can be involved too. \n• Guttate psoriasis consists of small \nplaques of psoriasis scattered over \nthe trunk and limbs. It can be caused \nby bacteria called streptococcus which \ncan cause throat infections. \n• Palmoplantar psoriasis is psoriasis \naffecting the palms and soles. \nPsoriasis may appear at other sites \ntoo. \n• Pustular psoriasis is rare type of \npsoriasis where the plaques on the \ntrunk and limbs are studded with tiny \nyellow pus filled spots. It can be \nlocalised or generalised and can flare \nrapidly necessitating hospital \nadmission for treatment. \n• Flexural psoriasis affects the skin folds \n(armpits and groin) and may be seen \nalongside chronic plaque psoriasis or \nin isolation. \n• Erythrodermic psoriasis is a very \nsevere form of psoriasis which affects \nnearly all of the skin and can \nsometimes require hospital admission \nfor treatment. \nNail psoriasis is present in about half of \npeople with psoriasis. The features of nail \npsoriasis are: \n• Pitting (indentations) and ridging of \nthe surface of the nail",
+      "embed_text": "From the Psoriasis Overview leaflet, section 'Types of psoriasis': details guttate, palmoplantar, pustular, flexural, and erythrodermic variants.\nKey terms: guttate psoriasis, palmoplantar psoriasis, pustular psoriasis, flexural psoriasis, erythrodermic psoriasis, nail psoriasis, streptococcus\n\nPATIENT INFORMATION LEAFLET | PSORIASIS – AN OVERVIEW Members  bad.org.uk | Patient hub  skinhealthinfo.org.uk | 3 \nbetween the buttocks although other \nareas can be involved too. \n• Guttate psoriasis consists of small \nplaques of psoriasis scattered over \nthe trunk and limbs. It can be caused \nby bacteria called streptococcus which \ncan cause throat infections. \n• Palmoplantar psoriasis is psoriasis \naffecting the palms and soles. \nPsoriasis may appear at other sites \ntoo. \n• Pustular psoriasis is rare type of \npsoriasis where the plaques on the \ntrunk and limbs are studded with tiny \nyellow pus filled spots. It can be \nlocalised or generalised and can flare \nrapidly necessitating hospital \nadmission for treatment. \n• Flexural psoriasis affects the skin folds \n(armpits and groin) and may be seen \nalongside chronic plaque psoriasis or \nin isolation. \n• Erythrodermic psoriasis is a very \nsevere form of psoriasis which affects \nnearly all of the skin and can \nsometimes require hospital admission \nfor treatment. \nNail psoriasis is present in about half of \npeople with psoriasis. The features of nail \npsoriasis are: \n• Pitting (indentations) and ridging of \nthe surface of the nail",
+      "questions": [
+        "What are the different forms of psoriasis?",
+        "Can psoriasis affect the nails and skin folds?"
+      ],
+      "metadata": {
+        "type": "document",
+        "source": "Psoriasis.pdf",
+        "doc_title": "Psoriasis - An Overview",
+        "section_title": "Types and Forms of Psoriasis",
+        "page": 3,
+        "conditions": [
+          "psoriasis"
+        ]
+      }
+    },
+    {
+      "id": "doc:psoriasis#c008",
+      "text": "people with psoriasis. The features of nail \npsoriasis are: \n• Pitting (indentations) and ridging of \nthe surface of the nail \n• Salmon pink areas of discolouration \nunder the nail \n• Lifting of the nails, and \n• Thickening and yellowing of the nails \n• Complete nail destruction. \nHOW WILL PSORIASIS BE DIAGNOSED?  \nPsoriasis is usually diagnosed on the \nappearance and distribution of the \nplaques. Skin biopsy is rarely used. \nPsoriatic arthritis is usually diagnosed by a \nrheumatologist, but your dermatologist or \nGP may ask you if you have any joint \nsymptoms or ask you to complete a \nscreening questionnaire. \nIn most people, skin psoriasis develops first. \nA small number of people, psoriasis can \npresent with nail involvement only. Similarly, \nsome people develop joint symptoms first \nbefore having skin symptoms. In most \ncases, it usually takes few years before you \ndevelop nail or joint symptoms. \nHOW IS PSORIASIS ASSESSED? \nPsoriasis should be assessed at diagnosis, \nbefore your first referral to a specialist, \nevery time you see a specialist and to \nassess your response to treatment. \nPsoriasis may be assessed by your doctors \nusing a variety of scores which measure the",
+      "embed_text": "From the Psoriasis Overview leaflet, section 'Diagnosis and nail involvement': outlines nail symptoms and diagnostic procedures.\nKey terms: nail psoriasis, pitting, skin biopsy, psoriatic arthritis, rheumatologist, diagnosis\n\npeople with psoriasis. The features of nail \npsoriasis are: \n• Pitting (indentations) and ridging of \nthe surface of the nail \n• Salmon pink areas of discolouration \nunder the nail \n• Lifting of the nails, and \n• Thickening and yellowing of the nails \n• Complete nail destruction. \nHOW WILL PSORIASIS BE DIAGNOSED?  \nPsoriasis is usually diagnosed on the \nappearance and distribution of the \nplaques. Skin biopsy is rarely used. \nPsoriatic arthritis is usually diagnosed by a \nrheumatologist, but your dermatologist or \nGP may ask you if you have any joint \nsymptoms or ask you to complete a \nscreening questionnaire. \nIn most people, skin psoriasis develops first. \nA small number of people, psoriasis can \npresent with nail involvement only. Similarly, \nsome people develop joint symptoms first \nbefore having skin symptoms. In most \ncases, it usually takes few years before you \ndevelop nail or joint symptoms. \nHOW IS PSORIASIS ASSESSED? \nPsoriasis should be assessed at diagnosis, \nbefore your first referral to a specialist, \nevery time you see a specialist and to \nassess your response to treatment. \nPsoriasis may be assessed by your doctors \nusing a variety of scores which measure the",
+      "questions": [
+        "How is nail psoriasis recognized?",
+        "How do doctors diagnose psoriasis and psoriatic arthritis?"
+      ],
+      "metadata": {
+        "type": "document",
+        "source": "Psoriasis.pdf",
+        "doc_title": "Psoriasis - An Overview",
+        "section_title": "Nail Psoriasis and Diagnosis",
+        "page": 3,
+        "conditions": [
+          "psoriasis"
+        ]
       }
     },
     {
       "id": "doc:psoriasis#c009",
-      "text": "Psoriasis may appear at other sites too. • Pustular psoriasis is rare type of psoriasis where the plaques on the trunk and limbs are studded with tiny yellow pus filled spots. It can be localised or generalised and can flare rapidly necessitating hospital admission for treatment. • Flexural psoriasis affects the skin folds (armpits and groin) and may be seen alongside chronic plaque psoriasis or in isolation. • Erythrodermic psoriasis is a very severe form of psoriasis which affects nearly all of the skin and can sometimes require hospital admission for treatment. Nail psoriasis is present in about half of people with psoriasis.",
-      "embed_text": "This section of the psoriasis patient leaflet covers rarer and more severe subtypes of psoriasis including pustular, flexural, and erythrodermic forms.\n\nWHAT DOES PSORIASIS LOOK AND FEEL LIKE?\nPsoriasis may appear at other sites too. • Pustular psoriasis is rare type of psoriasis where the plaques on the trunk and limbs are studded with tiny yellow pus filled spots. It can be localised or generalised and can flare rapidly necessitating hospital admission for treatment. • Flexural psoriasis affects the skin folds (armpits and groin) and may be seen alongside chronic plaque psoriasis or in isolation. • Erythrodermic psoriasis is a very severe form of psoriasis which affects nearly all of the skin and can sometimes require hospital admission for treatment. Nail psoriasis is present in about half of people with psoriasis.",
+      "text": "assess your response to treatment. \nPsoriasis may be assessed by your doctors \nusing a variety of scores which measure the \nseverity in your skin and joints, how \npsoriasis is affecting your mood and your \nactivities of daily living and whether you are \nat risk of heart disease.  \nThese scores include the PASI (Psoriasis \nArea and Severity Index) and DLQI \n(Dermatology Life Quality Index – a score \nthat measures the impact of psoriasis on \nyour quality of life). This assessment will be \npart of your specialist reviews and it will \nhelp monitor the effects of treatment on \nfurther or follow up visits.  \nCAN PSORIASIS BE CURED? \nThere is no cure for psoriasis. However, \nthere are several effective treatments \navailable to keep psoriasis well controlled. \nSpontaneous (or sudden, unexpected) \nclearance of psoriasis may occur in some \npeople. \nHOW CAN PSORIASIS BE TREATED? \nTreatment of psoriasis depends upon your \nindividual circumstances. Treatment \napplied to the surface of your skin (topical \ntreatment) is sufficient alone in most \npeople. For individuals with more extensive \nor difficult to treat psoriasis, ultraviolet light",
+      "embed_text": "From the Psoriasis Overview leaflet, section 'Assessment and Treatment': explains scoring indices like PASI and DLQI, and discusses curability.\nKey terms: PASI, DLQI, quality of life, cure, topical treatment, phototherapy\n\nassess your response to treatment. \nPsoriasis may be assessed by your doctors \nusing a variety of scores which measure the \nseverity in your skin and joints, how \npsoriasis is affecting your mood and your \nactivities of daily living and whether you are \nat risk of heart disease.  \nThese scores include the PASI (Psoriasis \nArea and Severity Index) and DLQI \n(Dermatology Life Quality Index – a score \nthat measures the impact of psoriasis on \nyour quality of life). This assessment will be \npart of your specialist reviews and it will \nhelp monitor the effects of treatment on \nfurther or follow up visits.  \nCAN PSORIASIS BE CURED? \nThere is no cure for psoriasis. However, \nthere are several effective treatments \navailable to keep psoriasis well controlled. \nSpontaneous (or sudden, unexpected) \nclearance of psoriasis may occur in some \npeople. \nHOW CAN PSORIASIS BE TREATED? \nTreatment of psoriasis depends upon your \nindividual circumstances. Treatment \napplied to the surface of your skin (topical \ntreatment) is sufficient alone in most \npeople. For individuals with more extensive \nor difficult to treat psoriasis, ultraviolet light",
       "questions": [
-        "What is pustular and erythrodermic psoriasis?",
-        "Do severe forms of psoriasis require hospitalization?",
-        "What is flexural psoriasis?"
+        "How is the severity of psoriasis measured?",
+        "Is there a cure for psoriasis?"
       ],
       "metadata": {
         "type": "document",
         "source": "Psoriasis.pdf",
-        "doc_id": "psoriasis",
-        "doc_title": "Psoriasis – An Overview",
-        "publisher": "British Association of Dermatologists",
-        "audience": "patient",
-        "section_title": "WHAT DOES PSORIASIS LOOK AND FEEL LIKE?",
-        "page_start": 2,
-        "page_end": 3,
-        "chunk_index": 9,
-        "section_type": "overview",
+        "doc_title": "Psoriasis - An Overview",
+        "section_title": "Assessment and Treatment Overview",
+        "page": 3,
         "conditions": [
           "psoriasis"
-        ],
-        "symptoms": [
-          "plaques studded with tiny yellow pus filled spots",
-          "skin folds involvement",
-          "widespread severe skin involvement"
-        ],
-        "body_locations": [
-          "trunk",
-          "limbs",
-          "skin folds",
-          "armpits",
-          "groin",
-          "nearly all of the skin",
-          "nails"
-        ],
-        "treatments": [
-          "hospital admission"
-        ],
-        "ingredients": [],
-        "severity": "severe",
-        "has_safety_warning": true,
-        "is_substantive": true,
-        "summary": "Rare and severe forms of psoriasis include pustular, flexural, and erythrodermic psoriasis, some of which may require hospital admission."
+        ]
       }
     },
     {
       "id": "doc:psoriasis#c010",
-      "text": "The features of nail psoriasis are: • Pitting (indentations) and ridging of the surface of the nail • Salmon pink areas of discolouration under the nail • Lifting of the nails, and • Thickening and yellowing of the nails • Complete nail destruction.",
-      "embed_text": "This section of the psoriasis patient leaflet details the specific diagnostic features associated with nail psoriasis.\n\nWHAT DOES PSORIASIS LOOK AND FEEL LIKE?\nThe features of nail psoriasis are: • Pitting (indentations) and ridging of the surface of the nail • Salmon pink areas of discolouration under the nail • Lifting of the nails, and • Thickening and yellowing of the nails • Complete nail destruction.",
+      "text": "PATIENT INFORMATION LEAFLET | PSORIASIS – AN OVERVIEW Members  bad.org.uk | Patient hub  skinhealthinfo.org.uk | 4 \ntreatment (phototherapy), tablet treatment \nor injection treatment may be required.  \n1. Topical treatments:  \nThese include creams, ointments, gels, \npastes, foams and lotions. Topical \ntreatments are dealt with in more detail in \nanother of our leaflets (Topical treatments \nfor psoriasis). \n2. Phototherapy: \nPhototherapy is ultraviolet light delivered in \na controlled way to treat psoriasis. A course \nof treatment usually takes about 8-10 \nweeks and will require treatment sessions \ntwo to three times a week. This usually \nmeans attending a Phototherapy Unit in a \nhospital. \nTwo types of light are used: narrowband \nultraviolet B light (NB-UVB/TLO1) and \nultraviolet A light (PUVA). A treatment called \npsoralen taken as a tablet or added to a \nbath before treatment is required for PUVA. \nFurther information on phototherapy is \navailable in the following information \nleaflets: \n• Phototherapy: \no NB-UVB \no Topical PUVA \no Oral PUVA \n• Treatments for moderate and severe \npsoriasis \n3. Internal (systemic) treatments \n• Tablet options include acitretin,",
+      "embed_text": "From the Psoriasis Overview leaflet, section 'Treatments': details topical options and phototherapy modalities.\nKey terms: topical treatments, phototherapy, ultraviolet light, NB-UVB, PUVA, psoralen\n\nPATIENT INFORMATION LEAFLET | PSORIASIS – AN OVERVIEW Members  bad.org.uk | Patient hub  skinhealthinfo.org.uk | 4 \ntreatment (phototherapy), tablet treatment \nor injection treatment may be required.  \n1. Topical treatments:  \nThese include creams, ointments, gels, \npastes, foams and lotions. Topical \ntreatments are dealt with in more detail in \nanother of our leaflets (Topical treatments \nfor psoriasis). \n2. Phototherapy: \nPhototherapy is ultraviolet light delivered in \na controlled way to treat psoriasis. A course \nof treatment usually takes about 8-10 \nweeks and will require treatment sessions \ntwo to three times a week. This usually \nmeans attending a Phototherapy Unit in a \nhospital. \nTwo types of light are used: narrowband \nultraviolet B light (NB-UVB/TLO1) and \nultraviolet A light (PUVA). A treatment called \npsoralen taken as a tablet or added to a \nbath before treatment is required for PUVA. \nFurther information on phototherapy is \navailable in the following information \nleaflets: \n• Phototherapy: \no NB-UVB \no Topical PUVA \no Oral PUVA \n• Treatments for moderate and severe \npsoriasis \n3. Internal (systemic) treatments \n• Tablet options include acitretin,",
       "questions": [
-        "What does nail psoriasis look like?",
-        "Can psoriasis cause my nails to yellow or lift?"
+        "What treatments are available for psoriasis?",
+        "How does ultraviolet light phototherapy work for psoriasis?"
       ],
       "metadata": {
         "type": "document",
         "source": "Psoriasis.pdf",
-        "doc_id": "psoriasis",
-        "doc_title": "Psoriasis – An Overview",
-        "publisher": "British Association of Dermatologists",
-        "audience": "patient",
-        "section_title": "WHAT DOES PSORIASIS LOOK AND FEEL LIKE?",
-        "page_start": 2,
-        "page_end": 3,
-        "chunk_index": 10,
-        "section_type": "symptoms",
+        "doc_title": "Psoriasis - An Overview",
+        "section_title": "How Can Psoriasis Be Treated?",
+        "page": 4,
         "conditions": [
           "psoriasis"
-        ],
-        "symptoms": [
-          "nail pitting",
-          "nail ridging",
-          "salmon pink areas of discolouration under the nail",
-          "lifting of the nails",
-          "thickening of the nails",
-          "yellowing of the nails",
-          "complete nail destruction"
-        ],
-        "body_locations": [
-          "nails"
-        ],
-        "treatments": [],
-        "ingredients": [],
-        "severity": "any",
-        "has_safety_warning": false,
-        "is_substantive": true,
-        "summary": "Nail psoriasis features specific signs like pitting, ridging, discoloration, lifting, thickening, yellowing, or destruction."
+        ]
       }
     },
     {
       "id": "doc:psoriasis#c011",
-      "text": "Psoriasis is usually diagnosed on the appearance and distribution of the plaques. Skin biopsy is rarely used.\nPsoriatic arthritis is usually diagnosed by a rheumatologist, but your dermatologist or GP may ask you if you have any joint symptoms or ask you to complete a screening questionnaire.\nIn most people, skin psoriasis develops first.\nA small number of people, psoriasis can present with nail involvement only. Similarly, some people develop joint symptoms first before having skin symptoms. In most cases, it usually takes few years before you develop nail or joint symptoms.",
-      "embed_text": "This section of the psoriasis patient leaflet explains how clinicians diagnose skin psoriasis and psoriatic arthritis.\n\nHOW WILL PSORIASIS BE DIAGNOSED?\nPsoriasis is usually diagnosed on the appearance and distribution of the plaques. Skin biopsy is rarely used.\nPsoriatic arthritis is usually diagnosed by a rheumatologist, but your dermatologist or GP may ask you if you have any joint symptoms or ask you to complete a screening questionnaire.\nIn most people, skin psoriasis develops first.\nA small number of people, psoriasis can present with nail involvement only. Similarly, some people develop joint symptoms first before having skin symptoms. In most cases, it usually takes few years before you develop nail or joint symptoms.",
+      "text": "o Topical PUVA \no Oral PUVA \n• Treatments for moderate and severe \npsoriasis \n3. Internal (systemic) treatments \n• Tablet options include acitretin, \napremilast, ciclosporin, fumaric acid \nesters and methotrexate.  \n• Injectable treatments for psoriasis \ninclude adalimumab, bimekizumab, \nbrodalumab, certolizumab pegol, \netanercept, guselkumab, infliximab, \nixekizumab, risankizumab, \nsecukinumab, tildrakizumab, \nustekinumab.  Other new tablet and \ninjected treatments are being \ndeveloped in clinical studies at \npresent. \n• Tablet or injection therapy will require \nsome monitoring, including blood \ntests, which may be undertaken by \nyour dermatologist or GP.  \n• Further details of these treatments \ncan be found in the Treatments for \nmoderate and severe psoriasis and \nindividual drug patient information \nleaflets.  \nWHAT CAN I DO? \nRemember that psoriasis is an \ninflammatory condition. Therefore, it is \nimportant to consider lifestyle changes that \nwill help reduce chronic inflammation in the \nbody. Here are some suggestions on what \nyou can do: \nTalk to your general practitioner (GP) or \ndermatologist about your psoriasis and \nhow it impacts your daily life. Together, you",
+      "embed_text": "From the Psoriasis Overview leaflet, section 'Systemic treatments and self-care': lists oral and injectable medications and lifestyle guidance.\nKey terms: systemic treatments, methotrexate, adalimumab, biological injections, blood tests, inflammation\n\no Topical PUVA \no Oral PUVA \n• Treatments for moderate and severe \npsoriasis \n3. Internal (systemic) treatments \n• Tablet options include acitretin, \napremilast, ciclosporin, fumaric acid \nesters and methotrexate.  \n• Injectable treatments for psoriasis \ninclude adalimumab, bimekizumab, \nbrodalumab, certolizumab pegol, \netanercept, guselkumab, infliximab, \nixekizumab, risankizumab, \nsecukinumab, tildrakizumab, \nustekinumab.  Other new tablet and \ninjected treatments are being \ndeveloped in clinical studies at \npresent. \n• Tablet or injection therapy will require \nsome monitoring, including blood \ntests, which may be undertaken by \nyour dermatologist or GP.  \n• Further details of these treatments \ncan be found in the Treatments for \nmoderate and severe psoriasis and \nindividual drug patient information \nleaflets.  \nWHAT CAN I DO? \nRemember that psoriasis is an \ninflammatory condition. Therefore, it is \nimportant to consider lifestyle changes that \nwill help reduce chronic inflammation in the \nbody. Here are some suggestions on what \nyou can do: \nTalk to your general practitioner (GP) or \ndermatologist about your psoriasis and \nhow it impacts your daily life. Together, you",
       "questions": [
-        "How is psoriasis diagnosed?",
-        "Do doctors need a skin biopsy to diagnose psoriasis?",
-        "How is psoriatic arthritis diagnosed?"
+        "What tablets and injections are used for severe psoriasis?",
+        "What lifestyle changes help manage psoriasis inflammation?"
       ],
       "metadata": {
         "type": "document",
         "source": "Psoriasis.pdf",
-        "doc_id": "psoriasis",
-        "doc_title": "Psoriasis – An Overview",
-        "publisher": "British Association of Dermatologists",
-        "audience": "patient",
-        "section_title": "HOW WILL PSORIASIS BE DIAGNOSED?",
-        "page_start": 3,
-        "page_end": 3,
-        "chunk_index": 11,
-        "section_type": "diagnosis",
+        "doc_title": "Psoriasis - An Overview",
+        "section_title": "Internal Systemic Treatments and Lifestyle",
+        "page": 4,
         "conditions": [
-          "other",
           "psoriasis"
-        ],
-        "symptoms": [
-          "plaques",
-          "joint symptoms",
-          "nail involvement"
-        ],
-        "body_locations": [
-          "skin",
-          "nails",
-          "joints"
-        ],
-        "treatments": [
-          "skin biopsy"
-        ],
-        "ingredients": [],
-        "severity": "any",
-        "has_safety_warning": false,
-        "is_substantive": true,
-        "summary": "Psoriasis is generally diagnosed based on visual appearance and plaque distribution without a skin biopsy, while psoriatic arthritis is assessed via screening and rheumatology evaluation."
+        ]
       }
     },
     {
       "id": "doc:psoriasis#c012",
-      "text": "Psoriasis should be assessed at diagnosis, before your first referral to a specialist, every time you see a specialist and to assess your response to treatment.\nPsoriasis may be assessed by your doctors using a variety of scores which measure the severity in your skin and joints, how psoriasis is affecting your mood and your activities of daily living and whether you are at risk of heart disease.\nThese scores include the PASI (Psoriasis Area and Severity Index) and DLQI (Dermatology Life Quality Index – a score that measures the impact of psoriasis on your quality of life). This assessment will be part of your specialist reviews and it will help monitor the effects of treatment on further or follow up visits.",
-      "embed_text": "This section from the British Association of Dermatologists leaflet on psoriasis explains how doctors assess the condition and monitor treatment response using specific scoring systems.\n\nHOW IS PSORIASIS ASSESSED?\nPsoriasis should be assessed at diagnosis, before your first referral to a specialist, every time you see a specialist and to assess your response to treatment.\nPsoriasis may be assessed by your doctors using a variety of scores which measure the severity in your skin and joints, how psoriasis is affecting your mood and your activities of daily living and whether you are at risk of heart disease.\nThese scores include the PASI (Psoriasis Area and Severity Index) and DLQI (Dermatology Life Quality Index – a score that measures the impact of psoriasis on your quality of life). This assessment will be part of your specialist reviews and it will help monitor the effects of treatment on further or follow up visits.",
+      "text": "you can do: \nTalk to your general practitioner (GP) or \ndermatologist about your psoriasis and \nhow it impacts your daily life. Together, you \ncan set treatment goals. \n• Work with your GP to manage risk \nfactors for heart disease and stroke. \n• Adopt a healthy lifestyle by eating a \nbalanced diet, trying to lose weight if \nneeded, and exercising regularly. \n• If you smoke, quitting can be \nbeneficial. \n• If you consume excessive alcohol, \nreducing your intake may help. \n• Find ways to reduce stress whenever \npossible. \n• Take your prescribed medications as \ndirected by your GP or \ndermatologist. \n• If you experience joint pain, discuss it \nwith your GP or dermatologist. \n• Inform your doctor if you notice any \nnail symptoms. \n• Keep your skin well moisturized to \nprevent dryness and cracking.",
+      "embed_text": "From the Psoriasis - An Overview leaflet, section 'Things you can do': explains lifestyle measures, risk management, and communicating with your GP or dermatologist.\nKey terms: lifestyle, weight loss, smoking, alcohol, stress, joint pain, moisturizer, treatment goals\n\nyou can do: \nTalk to your general practitioner (GP) or \ndermatologist about your psoriasis and \nhow it impacts your daily life. Together, you \ncan set treatment goals. \n• Work with your GP to manage risk \nfactors for heart disease and stroke. \n• Adopt a healthy lifestyle by eating a \nbalanced diet, trying to lose weight if \nneeded, and exercising regularly. \n• If you smoke, quitting can be \nbeneficial. \n• If you consume excessive alcohol, \nreducing your intake may help. \n• Find ways to reduce stress whenever \npossible. \n• Take your prescribed medications as \ndirected by your GP or \ndermatologist. \n• If you experience joint pain, discuss it \nwith your GP or dermatologist. \n• Inform your doctor if you notice any \nnail symptoms. \n• Keep your skin well moisturized to \nprevent dryness and cracking.",
       "questions": [
-        "How do doctors measure the severity of my psoriasis?",
-        "What is the PASI and DLQI score used for during my check-ups?"
+        "What lifestyle changes can help manage my psoriasis?",
+        "Should I talk to my doctor about joint pain and nail symptoms?"
       ],
       "metadata": {
         "type": "document",
         "source": "Psoriasis.pdf",
-        "doc_id": "psoriasis",
-        "doc_title": "Psoriasis – An Overview",
-        "publisher": "British Association of Dermatologists",
-        "audience": "patient",
-        "section_title": "HOW IS PSORIASIS ASSESSED?",
-        "page_start": 3,
-        "page_end": 3,
-        "chunk_index": 12,
-        "section_type": "diagnosis",
+        "doc_title": "Psoriasis - An Overview",
+        "section_title": "Things you can do",
+        "page": 4,
         "conditions": [
           "psoriasis"
-        ],
-        "symptoms": [],
-        "body_locations": [
-          "skin",
-          "joints"
-        ],
-        "treatments": [
-          "pasi",
-          "dlqi"
-        ],
-        "ingredients": [],
-        "severity": "any",
-        "has_safety_warning": false,
-        "is_substantive": true,
-        "summary": "Psoriasis is assessed using specific scores like PASI and DLQI to measure skin and joint severity, quality of life impact, and health risks during medical reviews."
-      }
-    },
-    {
-      "id": "doc:psoriasis#c013",
-      "text": "There is no cure for psoriasis. However, there are several effective treatments available to keep psoriasis well controlled.\nSpontaneous (or sudden, unexpected) clearance of psoriasis may occur in some people.",
-      "embed_text": "This section from the British Association of Dermatologists leaflet on psoriasis discusses whether the condition can be cured and mentions the possibility of spontaneous clearance.\n\nCAN PSORIASIS BE CURED?\nThere is no cure for psoriasis. However, there are several effective treatments available to keep psoriasis well controlled.\nSpontaneous (or sudden, unexpected) clearance of psoriasis may occur in some people.",
-      "questions": [
-        "Is there a cure for psoriasis?",
-        "Can psoriasis ever go away on its own?"
-      ],
-      "metadata": {
-        "type": "document",
-        "source": "Psoriasis.pdf",
-        "doc_id": "psoriasis",
-        "doc_title": "Psoriasis – An Overview",
-        "publisher": "British Association of Dermatologists",
-        "audience": "patient",
-        "section_title": "CAN PSORIASIS BE CURED?",
-        "page_start": 3,
-        "page_end": 3,
-        "chunk_index": 13,
-        "section_type": "overview",
-        "conditions": [
-          "psoriasis"
-        ],
-        "symptoms": [],
-        "body_locations": [],
-        "treatments": [],
-        "ingredients": [],
-        "severity": "any",
-        "has_safety_warning": false,
-        "is_substantive": true,
-        "summary": "Although psoriasis has no cure, it can be well controlled with effective treatments, and spontaneous clearance can occasionally happen."
-      }
-    },
-    {
-      "id": "doc:psoriasis#c014",
-      "text": "Treatment of psoriasis depends upon your individual circumstances. Treatment applied to the surface of your skin (topical treatment) is sufficient alone in most people. For individuals with more extensive or difficult to treat psoriasis, ultraviolet light treatment (phototherapy), tablet treatment or injection treatment may be required. 1.",
-      "embed_text": "This section from the British Association of Dermatologists leaflet on psoriasis outlines the general treatment hierarchy based on individual circumstances and severity.\n\nHOW CAN PSORIASIS BE TREATED?\nTreatment of psoriasis depends upon your individual circumstances. Treatment applied to the surface of your skin (topical treatment) is sufficient alone in most people. For individuals with more extensive or difficult to treat psoriasis, ultraviolet light treatment (phototherapy), tablet treatment or injection treatment may be required. 1.",
-      "questions": [
-        "What are the main treatment options for psoriasis?",
-        "Do I need injections or just creams for my psoriasis?"
-      ],
-      "metadata": {
-        "type": "document",
-        "source": "Psoriasis.pdf",
-        "doc_id": "psoriasis",
-        "doc_title": "Psoriasis – An Overview",
-        "publisher": "British Association of Dermatologists",
-        "audience": "patient",
-        "section_title": "HOW CAN PSORIASIS BE TREATED?",
-        "page_start": 3,
-        "page_end": 4,
-        "chunk_index": 14,
-        "section_type": "treatment",
-        "conditions": [
-          "psoriasis"
-        ],
-        "symptoms": [],
-        "body_locations": [],
-        "treatments": [
-          "topical treatment",
-          "phototherapy",
-          "ultraviolet light treatment",
-          "tablet treatment",
-          "injection treatment"
-        ],
-        "ingredients": [],
-        "severity": "any",
-        "has_safety_warning": false,
-        "is_substantive": true,
-        "summary": "Psoriasis treatment varies by individual, ranging from topical treatments for most people to phototherapy, tablets, or injections for more extensive cases."
-      }
-    },
-    {
-      "id": "doc:psoriasis#c015",
-      "text": "Topical treatments: These include creams, ointments, gels, pastes, foams and lotions. Topical treatments are dealt with in more detail in another of our leaflets (Topical treatments for psoriasis). 2.",
-      "embed_text": "This section from the British Association of Dermatologists leaflet on psoriasis introduces topical treatment formulations used for the skin.\n\nHOW CAN PSORIASIS BE TREATED?\nTopical treatments: These include creams, ointments, gels, pastes, foams and lotions. Topical treatments are dealt with in more detail in another of our leaflets (Topical treatments for psoriasis). 2.",
-      "questions": [
-        "What kinds of topical treatments are used for psoriasis?",
-        "Are creams and ointments effective for psoriasis?"
-      ],
-      "metadata": {
-        "type": "document",
-        "source": "Psoriasis.pdf",
-        "doc_id": "psoriasis",
-        "doc_title": "Psoriasis – An Overview",
-        "publisher": "British Association of Dermatologists",
-        "audience": "patient",
-        "section_title": "HOW CAN PSORIASIS BE TREATED?",
-        "page_start": 3,
-        "page_end": 4,
-        "chunk_index": 15,
-        "section_type": "treatment",
-        "conditions": [
-          "psoriasis"
-        ],
-        "symptoms": [],
-        "body_locations": [],
-        "treatments": [
-          "topical treatments",
-          "creams",
-          "ointments",
-          "gels",
-          "pastes",
-          "foams",
-          "lotions"
-        ],
-        "ingredients": [],
-        "severity": "mild",
-        "has_safety_warning": false,
-        "is_substantive": true,
-        "summary": "Topical treatments such as creams, ointments, gels, pastes, foams, and lotions are commonly used to manage psoriasis."
-      }
-    },
-    {
-      "id": "doc:psoriasis#c016",
-      "text": "Phototherapy: Phototherapy is ultraviolet light delivered in a controlled way to treat psoriasis. A course of treatment usually takes about 8-10 weeks and will require treatment sessions two to three times a week. This usually means attending a Phototherapy Unit in a hospital. Two types of light are used: narrowband ultraviolet B light (NB-UVB/TLO1) and ultraviolet A light (PUVA). A treatment called psoralen taken as a tablet or added to a bath before treatment is required for PUVA. Further information on phototherapy is available in the following information leaflets: • Phototherapy: o NB-UVB o Topical PUVA o Oral PUVA • Treatments for moderate and severe psoriasis 3. Internal (systemic) treatments • Tablet options include acitretin, apremilast, ciclosporin, fumaric acid esters and methotrexate. • Injectable treatments for psoriasis include adalimumab, bimekizumab, brodalumab, certolizumab pegol, etanercept, guselkumab, infliximab, ixekizumab, risankizumab, secukinumab, tildrakizumab, ustekinumab. Other new tablet and injected treatments are being developed in clinical studies at present.",
-      "embed_text": "This section from the British Association of Dermatologists leaflet on psoriasis details phototherapy regimens and lists specific systemic tablet and injectable treatments.\n\nHOW CAN PSORIASIS BE TREATED?\nPhototherapy: Phototherapy is ultraviolet light delivered in a controlled way to treat psoriasis. A course of treatment usually takes about 8-10 weeks and will require treatment sessions two to three times a week. This usually means attending a Phototherapy Unit in a hospital. Two types of light are used: narrowband ultraviolet B light (NB-UVB/TLO1) and ultraviolet A light (PUVA). A treatment called psoralen taken as a tablet or added to a bath before treatment is required for PUVA. Further information on phototherapy is available in the following information leaflets: • Phototherapy: o NB-UVB o Topical PUVA o Oral PUVA • Treatments for moderate and severe psoriasis 3. Internal (systemic) treatments • Tablet options include acitretin, apremilast, ciclosporin, fumaric acid esters and methotrexate. • Injectable treatments for psoriasis include adalimumab, bimekizumab, brodalumab, certolizumab pegol, etanercept, guselkumab, infliximab, ixekizumab, risankizumab, secukinumab, tildrakizumab, ustekinumab. Other new tablet and injected treatments are being developed in clinical studies at present.",
-      "questions": [
-        "What is phototherapy for psoriasis and how does it work?",
-        "What tablet and injection medications are prescribed for moderate to severe psoriasis?"
-      ],
-      "metadata": {
-        "type": "document",
-        "source": "Psoriasis.pdf",
-        "doc_id": "psoriasis",
-        "doc_title": "Psoriasis – An Overview",
-        "publisher": "British Association of Dermatologists",
-        "audience": "patient",
-        "section_title": "HOW CAN PSORIASIS BE TREATED?",
-        "page_start": 3,
-        "page_end": 4,
-        "chunk_index": 16,
-        "section_type": "treatment",
-        "conditions": [
-          "psoriasis"
-        ],
-        "symptoms": [],
-        "body_locations": [],
-        "treatments": [
-          "phototherapy",
-          "ultraviolet b light",
-          "nb-uvb",
-          "tlo1",
-          "ultraviolet a light",
-          "puva",
-          "psoralen",
-          "acitretin",
-          "apremilast",
-          "ciclosporin",
-          "fumaric acid esters",
-          "methotrexate",
-          "adalimumab",
-          "bimekizumab",
-          "brodalumab",
-          "certolizumab pegol",
-          "etanercept",
-          "guselkumab",
-          "infliximab",
-          "ixekizumab",
-          "risankizumab",
-          "secukinumab",
-          "tildrakizumab",
-          "ustekinumab"
-        ],
-        "ingredients": [
-          "psoralen",
-          "acitretin",
-          "apremilast",
-          "ciclosporin",
-          "fumaric acid esters",
-          "methotrexate",
-          "adalimumab",
-          "bimekizumab",
-          "brodalumab",
-          "certolizumab pegol",
-          "etanercept",
-          "guselkumab",
-          "infliximab",
-          "ixekizumab",
-          "risankizumab",
-          "secukinumab",
-          "tildrakizumab",
-          "ustekinumab"
-        ],
-        "severity": "moderate",
-        "has_safety_warning": false,
-        "is_substantive": true,
-        "summary": "Phototherapy and systemic medications including various oral tablets and biologic injections are available for more extensive or difficult-to-treat psoriasis."
-      }
-    },
-    {
-      "id": "doc:psoriasis#c017",
-      "text": "• Tablet or injection therapy will require some monitoring, including blood tests, which may be undertaken by your dermatologist or GP. • Further details of these treatments can be found in the Treatments for moderate and severe psoriasis and individual drug patient information leaflets.",
-      "embed_text": "This section from the British Association of Dermatologists leaflet on psoriasis highlights safety monitoring requirements like blood tests for systemic therapies.\n\nHOW CAN PSORIASIS BE TREATED?\n• Tablet or injection therapy will require some monitoring, including blood tests, which may be undertaken by your dermatologist or GP. • Further details of these treatments can be found in the Treatments for moderate and severe psoriasis and individual drug patient information leaflets.",
-      "questions": [
-        "Do I need blood tests if I take systemic medications for psoriasis?",
-        "Who monitors my tablet or injection treatments?"
-      ],
-      "metadata": {
-        "type": "document",
-        "source": "Psoriasis.pdf",
-        "doc_id": "psoriasis",
-        "doc_title": "Psoriasis – An Overview",
-        "publisher": "British Association of Dermatologists",
-        "audience": "patient",
-        "section_title": "HOW CAN PSORIASIS BE TREATED?",
-        "page_start": 3,
-        "page_end": 4,
-        "chunk_index": 17,
-        "section_type": "treatment",
-        "conditions": [
-          "psoriasis"
-        ],
-        "symptoms": [],
-        "body_locations": [],
-        "treatments": [
-          "tablet therapy",
-          "injection therapy",
-          "blood tests"
-        ],
-        "ingredients": [],
-        "severity": "moderate",
-        "has_safety_warning": true,
-        "is_substantive": true,
-        "summary": "Tablet and injection treatments for psoriasis require regular medical monitoring, such as blood tests performed by a dermatologist or GP."
-      }
-    },
-    {
-      "id": "doc:psoriasis#c018",
-      "text": "Remember that psoriasis is an inflammatory condition. Therefore, it is important to consider lifestyle changes that will help reduce chronic inflammation in the body. Here are some suggestions on what you can do:\nTalk to your general practitioner (GP) or dermatologist about your psoriasis and how it impacts your daily life. Together, you can set treatment goals.\n• Work with your GP to manage risk factors for heart disease and stroke.\n• Adopt a healthy lifestyle by eating a balanced diet, trying to lose weight if needed, and exercising regularly.\n• If you smoke, quitting can be beneficial.\n• If you consume excessive alcohol, reducing your intake may help.\n• Find ways to reduce stress whenever possible.\n• Take your prescribed medications as directed by your GP or dermatologist.\n• If you experience joint pain, discuss it with your GP or dermatologist.\n• Inform your doctor if you notice any nail symptoms.\n• Keep your skin well moisturized to prevent dryness and cracking.",
-      "embed_text": "From the Psoriasis patient leaflet by the British Association of Dermatologists, this section covers lifestyle changes and self-care measures patients can take to manage their psoriasis and reduce inflammation.\n\nWHAT CAN I DO?\nRemember that psoriasis is an inflammatory condition. Therefore, it is important to consider lifestyle changes that will help reduce chronic inflammation in the body. Here are some suggestions on what you can do:\nTalk to your general practitioner (GP) or dermatologist about your psoriasis and how it impacts your daily life. Together, you can set treatment goals.\n• Work with your GP to manage risk factors for heart disease and stroke.\n• Adopt a healthy lifestyle by eating a balanced diet, trying to lose weight if needed, and exercising regularly.\n• If you smoke, quitting can be beneficial.\n• If you consume excessive alcohol, reducing your intake may help.\n• Find ways to reduce stress whenever possible.\n• Take your prescribed medications as directed by your GP or dermatologist.\n• If you experience joint pain, discuss it with your GP or dermatologist.\n• Inform your doctor if you notice any nail symptoms.\n• Keep your skin well moisturized to prevent dryness and cracking.",
-      "questions": [
-        "What lifestyle changes can help me manage my psoriasis?",
-        "Should I quit smoking if I have psoriasis?",
-        "How can I reduce chronic inflammation from psoriasis?"
-      ],
-      "metadata": {
-        "type": "document",
-        "source": "Psoriasis.pdf",
-        "doc_id": "psoriasis",
-        "doc_title": "Psoriasis – An Overview",
-        "publisher": "British Association of Dermatologists",
-        "audience": "patient",
-        "section_title": "WHAT CAN I DO?",
-        "page_start": 4,
-        "page_end": 4,
-        "chunk_index": 18,
-        "section_type": "self_care",
-        "conditions": [
-          "other",
-          "psoriasis"
-        ],
-        "symptoms": [
-          "joint pain",
-          "nail symptoms",
-          "dryness",
-          "cracking"
-        ],
-        "body_locations": [
-          "skin",
-          "nails",
-          "joints",
-          "body"
-        ],
-        "treatments": [
-          "prescribed medications",
-          "moisturized"
-        ],
-        "ingredients": [],
-        "severity": "any",
-        "has_safety_warning": false,
-        "is_substantive": true,
-        "summary": "This section suggests lifestyle changes and self-care strategies, such as adopting a healthy diet, exercising, quitting smoking, reducing stress, and managing related health risks to help control psoriasis."
-      }
-    },
-    {
-      "id": "doc:psoriasis#c019",
-      "text": "Tel: 01604 251620 Web: www.psoriasis-association.org.uk Psoriasis and Psoriatic Arthritis Alliance\n(PAPAA)\nTel: 01923 672837 Web: www.papaa.org Weblinks to detailed leaflets:\nmptoms/ conditions/psoriasis-leaflet Jargon Buster resources/jargon-buster/ This leaflet aims to provide accurate information about the subject and is a consensus of the views held by representatives of the British Association of Dermatologists:\nindividual patient circumstances may differ, which might alter both the advice and course of therapy given to you by your doctor.\nThis leaflet has been assessed for readability by the British Association of Dermatologists' Patient Information Lay Review Panel\nBRITISH ASSOCIATION OF DERMATOLOGISTS PATIENT INFORMATION LEAFLET\nPRODUCED | MARCH 2005 UPDATED | MARCH 2009, MAY 2012, SEPTEMBER 2015, OCTOBER 2018, AUGUST 2023 NEXT REVIEW DATE | AUGUST 2026",
-      "embed_text": "From the Psoriasis patient leaflet by the British Association of Dermatologists, this section lists support organization contacts and document administrative details.\n\nThe Psoriasis Association / (PAPAA)\nTel: 01604 251620 Web: www.psoriasis-association.org.uk Psoriasis and Psoriatic Arthritis Alliance\n(PAPAA)\nTel: 01923 672837 Web: www.papaa.org Weblinks to detailed leaflets:\nmptoms/ conditions/psoriasis-leaflet Jargon Buster resources/jargon-buster/ This leaflet aims to provide accurate information about the subject and is a consensus of the views held by representatives of the British Association of Dermatologists:\nindividual patient circumstances may differ, which might alter both the advice and course of therapy given to you by your doctor.\nThis leaflet has been assessed for readability by the British Association of Dermatologists' Patient Information Lay Review Panel\nBRITISH ASSOCIATION OF DERMATOLOGISTS PATIENT INFORMATION LEAFLET\nPRODUCED | MARCH 2005 UPDATED | MARCH 2009, MAY 2012, SEPTEMBER 2015, OCTOBER 2018, AUGUST 2023 NEXT REVIEW DATE | AUGUST 2026",
-      "questions": [
-        "Where can I find support organizations for psoriasis?",
-        "Who published this information leaflet on psoriasis?"
-      ],
-      "metadata": {
-        "type": "document",
-        "source": "Psoriasis.pdf",
-        "doc_id": "psoriasis",
-        "doc_title": "Psoriasis – An Overview",
-        "publisher": "British Association of Dermatologists",
-        "audience": "patient",
-        "section_title": "The Psoriasis Association / (PAPAA)",
-        "page_start": 5,
-        "page_end": 5,
-        "chunk_index": 19,
-        "section_type": "other",
-        "conditions": [
-          "psoriasis"
-        ],
-        "symptoms": [],
-        "body_locations": [],
-        "treatments": [],
-        "ingredients": [],
-        "severity": "na",
-        "has_safety_warning": false,
-        "is_substantive": false,
-        "summary": "This section provides contact details for support organizations like the Psoriasis Association and PAPAA, along with publication and revision history details for the leaflet."
+        ]
       }
     }
   ]

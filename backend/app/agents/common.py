@@ -25,7 +25,9 @@ def status(message: str) -> None:
 
 
 def history_text(state: dict, turns: int | None = None) -> str:
-    msgs = state.get("messages", [])[-(turns or settings.HISTORY_TURNS_FOR_LLM) * 2 :]
+    """The conversation before the current question (which is always the last message)."""
+    past = state.get("messages", [])[:-1]
+    msgs = past[-(turns or settings.HISTORY_TURNS_FOR_LLM) * 2 :]
     lines = []
     for m in msgs:
         role = "User" if m.get("role") == "user" else "Assistant"

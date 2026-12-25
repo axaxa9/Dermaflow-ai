@@ -23,6 +23,8 @@ class RouteDecision(BaseModel):
     conditions: list[ConditionKey]
     standalone_query: str
     query_variants: list[str] = Field(description="2 alternative search phrasings")
+    sub_questions: list[str] = Field(default_factory=list, description="Separate questions, only if there are several")
+    wants_list: bool = Field(default=False, description="True if the user wants a complete list")
     language: str
 
 
@@ -39,6 +41,8 @@ def router(state: dict) -> dict:
             "conditions": [c for c in d.conditions if c != "other"],  # the LLM's decision is final
             "search_query": d.standalone_query or q,
             "query_variants": d.query_variants[:2],
+            "sub_questions": d.sub_questions[:3] if len(d.sub_questions) > 1 else [],
+            "wants_list": d.wants_list,
             "language": d.language or "English",
         }
     except Exception as e:  # noqa: BLE001

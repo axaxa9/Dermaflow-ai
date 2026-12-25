@@ -1,5 +1,5 @@
-import { BookOpen, ExternalLink, Globe, ScanFace } from "lucide-react";
-import type { Citation, VisionResult } from "@/lib/api";
+import { ScanFace } from "lucide-react";
+import type { VisionResult } from "@/lib/api";
 
 const likelihoodStyle = {
   high: "w-full bg-blush-500 shadow-[0_0_8px_rgba(255,20,147,0.8)]",
@@ -55,45 +55,6 @@ export function VisionCard({ v }: { v: VisionResult }) {
           )}
         </>
       )}
-    </div>
-  );
-}
-
-export function CitationList({ items, usedWeb }: { items: Citation[]; usedWeb?: boolean }) {
-  if (!items.length) return null;
-  return (
-    <div className="mt-3 border-t border-blush-100 pt-3">
-      <p className="mb-2 flex items-center gap-1.5 text-xs font-medium text-muted">
-        Sources {usedWeb && <span className="rounded-full bg-sky-500/10 px-2 py-0.5 text-sky-300">includes web</span>}
-      </p>
-      <ol className="space-y-1.5">
-        {items.map((c) => {
-          const Icon = c.kind === "web" ? Globe : BookOpen;
-          const label = (
-            <>
-              <span className="mr-1.5 inline-grid h-5 w-5 place-items-center rounded-full bg-blush-100 text-[10px] font-semibold text-blush-700">
-                {c.n}
-              </span>
-              <Icon className="mr-1 inline h-3.5 w-3.5 text-blush-400" />
-              <span className="font-medium text-ink/85">{c.title || c.source}</span>
-              {c.section && <span className="text-muted"> · {c.section}</span>}
-              {c.page && <span className="text-muted"> · p.{c.page}</span>}
-            </>
-          );
-          return (
-            <li key={c.n} id={`cite-${c.n}`} className="text-xs" title={c.snippet}>
-              {c.url ? (
-                <a href={c.url} target="_blank" rel="noreferrer" className="hover:underline">
-                  {label}
-                  <ExternalLink className="ml-1 inline h-3 w-3 text-muted" />
-                </a>
-              ) : (
-                label
-              )}
-            </li>
-          );
-        })}
-      </ol>
     </div>
   );
 }

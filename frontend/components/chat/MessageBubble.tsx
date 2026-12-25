@@ -4,10 +4,10 @@ import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import { AlertCircle, Loader2, Sparkles } from "lucide-react";
 import { imageUrl, type Message } from "@/lib/api";
-import { CitationList, VisionCard } from "./Cards";
+import { VisionCard } from "./Cards";
 
-/** Turn "[2]" markers into links the markdown renderer turns into citation chips. */
-const linkCitations = (md: string) => md.replace(/\[(\d{1,2})\](?!\()/g, "[$1](#cite-$1)");
+/** Chats saved by older versions still contain "[2]" markers: hide them. */
+const hideMarkers = (md: string) => md.replace(/ ?\[\d{1,2}\](?!\()/g, "");
 
 export function MessageBubble({ m }: { m: Message }) {
   if (m.role === "user") {
@@ -47,22 +47,14 @@ export function MessageBubble({ m }: { m: Message }) {
               <ReactMarkdown
                 remarkPlugins={[remarkGfm]}
                 components={{
-                  a: ({ href, children }) =>
-                    href?.startsWith("#cite-") ? (
-                      <a
-                        href={href}
-                        className="mx-0.5 inline-grid h-[1.15rem] min-w-[1.15rem] place-items-center rounded-full bg-blush-100 px-1 align-super text-[10px] font-semibold text-blush-700 no-underline hover:bg-blush-200"
-                      >
-                        {children}
-                      </a>
-                    ) : (
-                      <a href={href} target="_blank" rel="noreferrer" className="text-blush-600 underline">
-                        {children}
-                      </a>
-                    ),
+                  a: ({ href, children }) => (
+                    <a href={href} target="_blank" rel="noreferrer" className="text-blush-600 underline">
+                      {children}
+                    </a>
+                  ),
                 }}
               >
-                {linkCitations(m.content)}
+                {hideMarkers(m.content)}
               </ReactMarkdown>
             </div>
           )}
@@ -71,7 +63,6 @@ export function MessageBubble({ m }: { m: Message }) {
               <AlertCircle className="h-4 w-4" /> {m.error}
             </p>
           )}
-          {!m.streaming && <CitationList items={m.citations ?? []} usedWeb={m.used_web} />}
         </div>
       </div>
     </div>

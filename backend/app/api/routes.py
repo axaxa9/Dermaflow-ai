@@ -1,6 +1,6 @@
 """HTTP API.
 
-POST /api/chat           -> Server-Sent Events: session | status | route | vision | token | citations | done | error
+POST /api/chat           -> Server-Sent Events: session | status | route | vision | token | done | error
 POST /api/uploads        -> {image_id, url}
 GET  /api/uploads/{id}   -> image
 GET  /api/sessions       -> [{id, title, created_at, updated_at}]
@@ -75,10 +75,9 @@ def chat(req: ChatRequest):
         try:
             for chunk in graph.stream(turn_input, config, stream_mode="custom"):  # thinking: status lines
                 pieces.put((chunk.pop("event"), chunk))
-            for event, data in respond(graph, config):  # the answer, then respond() saves the turn
+            for event, data in respond(graph, config):  # the answer, then respond() saves it
                 pieces.put((event, data))
-            final = graph.get_state(config).values
-            pieces.put(("done", {"intent": final.get("intent"), "used_web": bool(final.get("web_results"))}))
+            pieces.put(("done", {"intent": graph.get_state(config).values.get("intent")}))
         except Exception as e:  # noqa: BLE001
             log.exception("chat turn failed")
             pieces.put(("error", {"message": "Something went wrong while answering.", "detail": str(e)[:200]}))

@@ -1,372 +1,110 @@
 {
-  "key": "431cf414e755acf78a3462c6732750e684cc6dd0",
-  "source": "acne_roseacea.pdf",
-  "pages": 1,
-  "doc": {
-    "title": "Standard Treatment Workflow: Acne and Rosacea",
-    "publisher": "Ministry of Health and Family Welfare, Government of India",
-    "document_type": "clinical_guideline",
-    "audience": "clinician",
-    "conditions": [
-      "acne",
-      "rosacea"
-    ],
-    "summary": "This standard treatment workflow provides clinical guidance for diagnosing and managing acne and rosacea within the Indian healthcare system. It covers clinical features, subtypes, differential diagnoses, and management strategies including topical and systemic therapies."
-  },
+  "key": "fa77ac9686b6ceeaa7f41c7b3f299adbc59c0404",
   "chunks": [
     {
       "id": "doc:acne_roseacea#c000",
-      "text": "July/ 2022 Department of Health Research Ministry of Health and Family Welfare, Government of India Standard Treatment Workflow (STW)\nACNE AND ROSACEA\nICD-10-L70-71 This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientific evidence. There may be variations in the management of an individual patient based on his/her specific condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information.",
-      "embed_text": "Standard Treatment Workflow: Acne and Rosacea / ACNE AND ROSACEA. This chunk introduces the introductory administrative details and advisory nature of the guidelines.\n\nStandard Treatment Workflow: Acne and Rosacea / ACNE AND ROSACEA\nJuly/ 2022 Department of Health Research Ministry of Health and Family Welfare, Government of India Standard Treatment Workflow (STW)\nACNE AND ROSACEA\nICD-10-L70-71 This STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and are based on expert opinions and available scientific evidence. There may be variations in the management of an individual patient based on his/her specific condition, as decided by the treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information.",
+      "text": "July/ 2022\nDepartment of Health Research\nMinistry of Health and Family Welfare, Government of India\nStandard Treatment Workflow (STW)\nACNE AND ROSACEA\nICD-10-L70-71\nThis STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and \nare based on expert opinions and available scientific evidence. There may be variations in the management of an individual patient based on his/her specific condition, as decided by \nthe treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information.\n©Department of Health Research, Ministry of Health & Family Welfare, Government of India.\nACNE\n• Comedones (open-blackheads, \nclosed-whiteheads) ± any one or \nmore of the following\n>  Papules, pustules\n>  Painful nodules containing pus\n>  Cysts\n>  Scarring\n• Sites: Face and/or trunk\n• Symptoms: None/pain/pricking\n• Acne and rosacea can \nco-exist\n• It is important to treat acne \nearly so that scarring is \nminimal\n• In Indian scenario, consider \n‘topical corticosteroid",
+      "embed_text": "From the Standard Treatment Workflow for Acne and Rosacea, introduction and acne clinical features: covers definitions, types of lesions, and general presentation of acne.\nKey terms: comedones, blackheads, whiteheads, papules, pustules, nodules, scarring, face\n\nJuly/ 2022\nDepartment of Health Research\nMinistry of Health and Family Welfare, Government of India\nStandard Treatment Workflow (STW)\nACNE AND ROSACEA\nICD-10-L70-71\nThis STW has been prepared by national experts of India with feasibility considerations for various levels of healthcare system in the country. These broad guidelines are advisory, and \nare based on expert opinions and available scientific evidence. There may be variations in the management of an individual patient based on his/her specific condition, as decided by \nthe treating physician. There will be no indemnity for direct or indirect consequences. Kindly visit the website of DHR for more information: (stw.icmr.org.in) for more information.\n©Department of Health Research, Ministry of Health & Family Welfare, Government of India.\nACNE\n• Comedones (open-blackheads, \nclosed-whiteheads) ± any one or \nmore of the following\n>  Papules, pustules\n>  Painful nodules containing pus\n>  Cysts\n>  Scarring\n• Sites: Face and/or trunk\n• Symptoms: None/pain/pricking\n• Acne and rosacea can \nco-exist\n• It is important to treat acne \nearly so that scarring is \nminimal\n• In Indian scenario, consider \n‘topical corticosteroid",
       "questions": [
-        "What is the standard treatment workflow for acne and rosacea?",
-        "Who created the guidelines for acne and rosacea management in India?"
-      ],
-      "metadata": {
-        "type": "document",
-        "source": "acne_roseacea.pdf",
-        "doc_id": "acne_roseacea",
-        "doc_title": "Standard Treatment Workflow: Acne and Rosacea",
-        "publisher": "Ministry of Health and Family Welfare, Government of India",
-        "audience": "clinician",
-        "section_title": "Standard Treatment Workflow: Acne and Rosacea / ACNE AND ROSACEA",
-        "page_start": 1,
-        "page_end": 1,
-        "chunk_index": 0,
-        "section_type": "overview",
-        "conditions": [
-          "acne",
-          "rosacea"
-        ],
-        "symptoms": [],
-        "body_locations": [],
-        "treatments": [],
-        "ingredients": [],
-        "severity": "na",
-        "has_safety_warning": false,
-        "is_substantive": true,
-        "summary": "This section introduces the standard treatment workflow and advisory clinical guidelines for managing acne and rosacea in India."
-      }
-    },
-    {
-      "id": "doc:acne_roseacea#c001",
-      "text": "• Comedones (open-blackheads, closed-whiteheads) ± any one or more of the following\n> Papules, pustules\n> Painful nodules containing pus\n> Cysts\n> Scarring\n• Sites: Face and/or trunk\n• Symptoms: None/pain/pricking\n• Acne and rosacea can co-exist\n• It is important to treat acne early so that scarring is minimal\n• In Indian scenario, consider 'topical corticosteroid induced acne and rosacea'\n• History of cosmetics/topical steroid use- as such, or in combination with creams/fairness creams\n• Age of onset usually around puberty; onset before 8 years of age requires hormonal evaluation\n• History of recent drug intake (>fortnight/ month)- Drug induced acne\n• History of contact with cutting oils/ halogens (ingestion of iodides/ bromides)",
-      "embed_text": "Standard Treatment Workflow: Acne and Rosacea / ACNE. This chunk details the clinical features, symptoms, and potential causes like topical steroids or cosmetics.\n\nACNE\n• Comedones (open-blackheads, closed-whiteheads) ± any one or more of the following\n> Papules, pustules\n> Painful nodules containing pus\n> Cysts\n> Scarring\n• Sites: Face and/or trunk\n• Symptoms: None/pain/pricking\n• Acne and rosacea can co-exist\n• It is important to treat acne early so that scarring is minimal\n• In Indian scenario, consider 'topical corticosteroid induced acne and rosacea'\n• History of cosmetics/topical steroid use- as such, or in combination with creams/fairness creams\n• Age of onset usually around puberty; onset before 8 years of age requires hormonal evaluation\n• History of recent drug intake (>fortnight/ month)- Drug induced acne\n• History of contact with cutting oils/ halogens (ingestion of iodides/ bromides)",
-      "questions": [
-        "What are the early signs of acne?",
+        "What are the main signs of acne?",
         "Can acne and rosacea happen at the same time?"
       ],
       "metadata": {
         "type": "document",
         "source": "acne_roseacea.pdf",
-        "doc_id": "acne_roseacea",
-        "doc_title": "Standard Treatment Workflow: Acne and Rosacea",
-        "publisher": "Ministry of Health and Family Welfare, Government of India",
-        "audience": "clinician",
-        "section_title": "ACNE",
-        "page_start": 1,
-        "page_end": 1,
-        "chunk_index": 1,
-        "section_type": "symptoms",
+        "doc_title": "Standard Treatment Workflow for Acne and Rosacea",
+        "section_title": "Introduction and Acne Clinical Features",
+        "page": 1,
         "conditions": [
           "acne",
-          "contact_dermatitis",
           "rosacea"
-        ],
-        "symptoms": [
-          "comedones",
-          "papules",
-          "pustules",
-          "nodules",
-          "cysts",
-          "scarring",
-          "pain",
-          "pricking"
-        ],
-        "body_locations": [
-          "face",
-          "trunk"
-        ],
-        "treatments": [],
-        "ingredients": [],
-        "severity": "any",
-        "has_safety_warning": true,
-        "is_substantive": true,
-        "summary": "This section outlines the clinical features, common body sites, symptoms, and potential contributing factors such as cosmetics and topical steroids for acne and rosacea."
+        ]
+      }
+    },
+    {
+      "id": "doc:acne_roseacea#c001",
+      "text": "co-exist\n• It is important to treat acne \nearly so that scarring is \nminimal\n• In Indian scenario, consider \n‘topical corticosteroid \ninduced acne and rosacea’\n• History of cosmetics/topical steroid use- as such, or in combination \nwith creams/fairness creams\n• Age of onset usually around puberty; onset before 8 years of age \nrequires hormonal evaluation\n• History of recent drug intake (>fortnight/ month)- Drug induced acne\n• History of contact with cutting oils/ halogens (ingestion of iodides/ \nbromides)\nUSEFUL INFORMATIONWHEN TO SUSPECT?\n• Acne conglobata: Severe scarring on trunk and face with nodular \nlesions\n• Drug induced acne (with corticosteroids/ antiepileptic drugs/ \nantitubercular drugs/ vitamin and protein supplements): Extensive, \nmonomorphic papules and pustules in absence of comedones\n• Topical corticosteroid induced acne: Hypertrichosis, shiny, thin skin, \npigmentary changes with papulo-pustules \n• Hormonal acne: Adult female with seborrhea, hirsutism, androgenetic \nalopecia, insulin resistance and PCOS, premenstrual flare, menstrual \nirregularities and prominent involvement of mandibular area\n• Occupational acne: Predominantly comedones with history of",
+      "embed_text": "From the Standard Treatment Workflow for Acne and Rosacea, section 'When to Suspect?': covers suspicion criteria for various acne variants including steroid-induced and hormonal acne.\nKey terms: topical corticosteroid induced acne, drug induced acne, hormonal acne, occupational acne, acne conglobata, puberty, fairness creams\n\nco-exist\n• It is important to treat acne \nearly so that scarring is \nminimal\n• In Indian scenario, consider \n‘topical corticosteroid \ninduced acne and rosacea’\n• History of cosmetics/topical steroid use- as such, or in combination \nwith creams/fairness creams\n• Age of onset usually around puberty; onset before 8 years of age \nrequires hormonal evaluation\n• History of recent drug intake (>fortnight/ month)- Drug induced acne\n• History of contact with cutting oils/ halogens (ingestion of iodides/ \nbromides)\nUSEFUL INFORMATIONWHEN TO SUSPECT?\n• Acne conglobata: Severe scarring on trunk and face with nodular \nlesions\n• Drug induced acne (with corticosteroids/ antiepileptic drugs/ \nantitubercular drugs/ vitamin and protein supplements): Extensive, \nmonomorphic papules and pustules in absence of comedones\n• Topical corticosteroid induced acne: Hypertrichosis, shiny, thin skin, \npigmentary changes with papulo-pustules \n• Hormonal acne: Adult female with seborrhea, hirsutism, androgenetic \nalopecia, insulin resistance and PCOS, premenstrual flare, menstrual \nirregularities and prominent involvement of mandibular area\n• Occupational acne: Predominantly comedones with history of",
+      "questions": [
+        "What causes steroid-induced acne?",
+        "How do I know if my acne is caused by cosmetics or steroids?",
+        "What are the signs of hormonal acne in adult women?"
+      ],
+      "metadata": {
+        "type": "document",
+        "source": "acne_roseacea.pdf",
+        "doc_title": "Standard Treatment Workflow for Acne and Rosacea",
+        "section_title": "When to Suspect Specific Types of Acne",
+        "page": 1,
+        "conditions": [
+          "acne",
+          "rosacea"
+        ]
       }
     },
     {
       "id": "doc:acne_roseacea#c002",
-      "text": "• Acne conglobata: Severe scarring on trunk and face with nodular lesions\n• Drug induced acne (with corticosteroids/ antiepileptic drugs/ antitubercular drugs/ vitamin and protein supplements): Extensive, monomorphic papules and pustules in absence of comedones\n• Topical corticosteroid induced acne: Hypertrichosis, shiny, thin skin, pigmentary changes with papulo-pustules\n• Hormonal acne: Adult female with seborrhea, hirsutism, androgenetic alopecia, insulin resistance and PCOS, premenstrual flare, menstrual irregularities and prominent involvement of mandibular area\n• Occupational acne: Predominantly comedones with history of exposure to cutting oil/ petroleum products\n• Acne excoriee: Predominantly picked and excoriated lesions with prominent pigmentation\n• Acne fulminans: Fever and bone pains in association with severe necrotic acne lesions\n• Hidradenitis suppurativa: Association to consider when axillae/groins/ other flexures are involved with polyporous comedones/ pustules/ nodules/ abscesses/ scarring",
-      "embed_text": "Standard Treatment Workflow: Acne and Rosacea / USEFUL INFORMATIONWHEN TO SUSPECT? This chunk covers specific acne subtypes and clinical presentations like hormonal or drug-induced acne.\n\nUSEFUL INFORMATIONWHEN TO SUSPECT?\n• Acne conglobata: Severe scarring on trunk and face with nodular lesions\n• Drug induced acne (with corticosteroids/ antiepileptic drugs/ antitubercular drugs/ vitamin and protein supplements): Extensive, monomorphic papules and pustules in absence of comedones\n• Topical corticosteroid induced acne: Hypertrichosis, shiny, thin skin, pigmentary changes with papulo-pustules\n• Hormonal acne: Adult female with seborrhea, hirsutism, androgenetic alopecia, insulin resistance and PCOS, premenstrual flare, menstrual irregularities and prominent involvement of mandibular area\n• Occupational acne: Predominantly comedones with history of exposure to cutting oil/ petroleum products\n• Acne excoriee: Predominantly picked and excoriated lesions with prominent pigmentation\n• Acne fulminans: Fever and bone pains in association with severe necrotic acne lesions\n• Hidradenitis suppurativa: Association to consider when axillae/groins/ other flexures are involved with polyporous comedones/ pustules/ nodules/ abscesses/ scarring",
+      "text": "irregularities and prominent involvement of mandibular area\n• Occupational acne: Predominantly comedones with history of \nexposure to cutting oil/ petroleum products \n• Acne excoriee: Predominantly picked and excoriated lesions with \nprominent pigmentation \n• Acne fulminans: Fever and bone pains in association with severe \nnecrotic acne lesions \n• Hidradenitis suppurativa: Association to consider when axillae/groins/ \nother flexures are involved with polyporous comedones/ pustules/ \nnodules/ abscesses/ scarring\nROSACEA\n• Photosensitivity\n• Persistent erythema, telangiectasia ± papules \nand pustules in absence of comedones\n• Sites: Convexities of the face (cheeks, forehead, \nnose, chin)\n• Bulbous enlargement of nose- rhinophyma\n• Symptoms: Sensitivity to hot and spicy food, and \nemotional triggers\n• History of menstrual irregularities (oligomenorrhea), \nweight gain and hirsutism- look for polycystic ovarian \nsyndrome\n• History of premenstrual flare\n• Persistence or onset/ recurrence after 25 years of age\n• History of dry and gritty eyes- requires \nophthalmologic evaluation for ocular rosacea\nROSACEA\n• Avoid triggers (alcohol, caffeine, spicy \nfood, cosmetics, topical steroids)",
+      "embed_text": "From the Standard Treatment Workflow for Acne and Rosacea, section 'Rosacea': covers clinical features, facial sites, triggers, and signs of ocular rosacea.\nKey terms: rosacea, photosensitivity, erythema, telangiectasia, rhinophyma, ocular rosacea, flushing, triggers\n\nirregularities and prominent involvement of mandibular area\n• Occupational acne: Predominantly comedones with history of \nexposure to cutting oil/ petroleum products \n• Acne excoriee: Predominantly picked and excoriated lesions with \nprominent pigmentation \n• Acne fulminans: Fever and bone pains in association with severe \nnecrotic acne lesions \n• Hidradenitis suppurativa: Association to consider when axillae/groins/ \nother flexures are involved with polyporous comedones/ pustules/ \nnodules/ abscesses/ scarring\nROSACEA\n• Photosensitivity\n• Persistent erythema, telangiectasia ± papules \nand pustules in absence of comedones\n• Sites: Convexities of the face (cheeks, forehead, \nnose, chin)\n• Bulbous enlargement of nose- rhinophyma\n• Symptoms: Sensitivity to hot and spicy food, and \nemotional triggers\n• History of menstrual irregularities (oligomenorrhea), \nweight gain and hirsutism- look for polycystic ovarian \nsyndrome\n• History of premenstrual flare\n• Persistence or onset/ recurrence after 25 years of age\n• History of dry and gritty eyes- requires \nophthalmologic evaluation for ocular rosacea\nROSACEA\n• Avoid triggers (alcohol, caffeine, spicy \nfood, cosmetics, topical steroids)",
       "questions": [
-        "What are the signs of hormonal acne?",
-        "How can I tell if my acne is caused by medications or topical steroids?"
+        "What are the symptoms of rosacea?",
+        "What foods and drinks trigger rosacea?",
+        "What is rhinophyma?"
       ],
       "metadata": {
         "type": "document",
         "source": "acne_roseacea.pdf",
-        "doc_id": "acne_roseacea",
-        "doc_title": "Standard Treatment Workflow: Acne and Rosacea",
-        "publisher": "Ministry of Health and Family Welfare, Government of India",
-        "audience": "clinician",
-        "section_title": "USEFUL INFORMATIONWHEN TO SUSPECT?",
-        "page_start": 1,
-        "page_end": 1,
-        "chunk_index": 2,
-        "section_type": "diagnosis",
+        "doc_title": "Standard Treatment Workflow for Acne and Rosacea",
+        "section_title": "Rosacea Clinical Features and Triggers",
+        "page": 1,
         "conditions": [
           "acne",
           "rosacea"
-        ],
-        "symptoms": [
-          "scarring",
-          "nodular lesions",
-          "papules",
-          "pustules",
-          "comedones",
-          "hypertrichosis",
-          "shiny, thin skin",
-          "pigmentary changes",
-          "seborrhea",
-          "hirsutism",
-          "alopecia",
-          "insulin resistance",
-          "fever",
-          "bone pains",
-          "abscesses"
-        ],
-        "body_locations": [
-          "trunk",
-          "face",
-          "mandibular area",
-          "axillae",
-          "groins"
-        ],
-        "treatments": [],
-        "ingredients": [],
-        "severity": "severe",
-        "has_safety_warning": false,
-        "is_substantive": true,
-        "summary": "This section describes various specific subtypes and presentations of acne including drug-induced, hormonal, occupational, and fulminans acne."
+        ]
       }
     },
     {
       "id": "doc:acne_roseacea#c003",
-      "text": "• Photosensitivity\n• Persistent erythema, telangiectasia ± papules and pustules in absence of comedones\n• Sites: Convexities of the face (cheeks, forehead, nose, chin)\n• Bulbous enlargement of nose- rhinophyma\n• Symptoms: Sensitivity to hot and spicy food, and emotional triggers\n• History of menstrual irregularities (oligomenorrhea), weight gain and hirsutism- look for polycystic ovarian syndrome\n• History of premenstrual flare\n• Persistence or onset/ recurrence after 25 years of age\n• History of dry and gritty eyes- requires ophthalmologic evaluation for ocular rosacea",
-      "embed_text": "Standard Treatment Workflow: Acne and Rosacea / ROSACEA. This chunk outlines rosacea symptoms, affected facial areas, and associated conditions like ocular rosacea.\n\nROSACEA\n• Photosensitivity\n• Persistent erythema, telangiectasia ± papules and pustules in absence of comedones\n• Sites: Convexities of the face (cheeks, forehead, nose, chin)\n• Bulbous enlargement of nose- rhinophyma\n• Symptoms: Sensitivity to hot and spicy food, and emotional triggers\n• History of menstrual irregularities (oligomenorrhea), weight gain and hirsutism- look for polycystic ovarian syndrome\n• History of premenstrual flare\n• Persistence or onset/ recurrence after 25 years of age\n• History of dry and gritty eyes- requires ophthalmologic evaluation for ocular rosacea",
+      "text": "ophthalmologic evaluation for ocular rosacea\nROSACEA\n• Avoid triggers (alcohol, caffeine, spicy \nfood, cosmetics, topical steroids)\n• Photoprotection\n• Mild papulopustular rosacea: topical \nAzelaic acid (15%) or Metronidazole \n(1%) or Ivermectin (1%)\n• Moderate disease, not controlled with \ntopicals: Cap Doxycycline 100mg OD \nfor minimum of 4-6 weeks\n• Severe/phymatous/ ocular rosacea:  \nrefer to a specialist for low dose \nIsotretinoin/interventional treatment\nACNE EXCORIEE\nACNE VULGARIS DRUG INDUCED ACNE\n NODULOCYSTIC ACNE ROSACEA\n• Connective tissue diseases like lupus \nerythematous or dermatomyositis: \nPhotosensitivity, presence of Raynaud’s \nphenomenon, arthralgia, muscle weakness, \ndyspnea, dysphagia, oral/ genital ulcers, abdominal \npain, frothy urine, seizures, or alopecia \n• Steroid induced rosacea: Photosensitivity, \nhypertrichosis, atrophy and pigmentary changes, \nprior history of topical corticosteroid application for \na long time \n• Seborrheic dermatitis: Predominant involvement \nof nasolabial folds, eyebrows with erythema and \ngreasy scales\n• Contact dermatitis or atopic dermatitis: \nSignificant itching, exudation and crusting\n•",
+      "embed_text": "From the Standard Treatment Workflow for Acne and Rosacea, section 'Rosacea Treatment and Differentials': outlines treatments ranging from topical acids to oral antibiotics and lists differential diagnoses.\nKey terms: Azelaic acid, Metronidazole, Ivermectin, Doxycycline, Isotretinoin, seborrheic dermatitis, contact dermatitis, lupus\n\nophthalmologic evaluation for ocular rosacea\nROSACEA\n• Avoid triggers (alcohol, caffeine, spicy \nfood, cosmetics, topical steroids)\n• Photoprotection\n• Mild papulopustular rosacea: topical \nAzelaic acid (15%) or Metronidazole \n(1%) or Ivermectin (1%)\n• Moderate disease, not controlled with \ntopicals: Cap Doxycycline 100mg OD \nfor minimum of 4-6 weeks\n• Severe/phymatous/ ocular rosacea:  \nrefer to a specialist for low dose \nIsotretinoin/interventional treatment\nACNE EXCORIEE\nACNE VULGARIS DRUG INDUCED ACNE\n NODULOCYSTIC ACNE ROSACEA\n• Connective tissue diseases like lupus \nerythematous or dermatomyositis: \nPhotosensitivity, presence of Raynaud’s \nphenomenon, arthralgia, muscle weakness, \ndyspnea, dysphagia, oral/ genital ulcers, abdominal \npain, frothy urine, seizures, or alopecia \n• Steroid induced rosacea: Photosensitivity, \nhypertrichosis, atrophy and pigmentary changes, \nprior history of topical corticosteroid application for \na long time \n• Seborrheic dermatitis: Predominant involvement \nof nasolabial folds, eyebrows with erythema and \ngreasy scales\n• Contact dermatitis or atopic dermatitis: \nSignificant itching, exudation and crusting\n•",
       "questions": [
-        "What are the common symptoms of rosacea?",
-        "Can rosacea affect my eyes?"
+        "What creams are used to treat mild rosacea?",
+        "How is moderate to severe rosacea treated?",
+        "What conditions can be mistaken for rosacea?"
       ],
       "metadata": {
         "type": "document",
         "source": "acne_roseacea.pdf",
-        "doc_id": "acne_roseacea",
-        "doc_title": "Standard Treatment Workflow: Acne and Rosacea",
-        "publisher": "Ministry of Health and Family Welfare, Government of India",
-        "audience": "clinician",
-        "section_title": "ROSACEA",
-        "page_start": 1,
-        "page_end": 1,
-        "chunk_index": 3,
-        "section_type": "symptoms",
+        "doc_title": "Standard Treatment Workflow for Acne and Rosacea",
+        "section_title": "Rosacea Treatment and Differential Diagnoses",
+        "page": 1,
         "conditions": [
           "acne",
-          "rosacea"
-        ],
-        "symptoms": [
-          "photosensitivity",
-          "persistent erythema",
-          "telangiectasia",
-          "papules",
-          "pustules",
-          "bulbous enlargement of nose",
-          "rhinophyma",
-          "sensitivity to hot and spicy food",
-          "weight gain",
-          "hirsutism",
-          "dry and gritty eyes"
-        ],
-        "body_locations": [
-          "face",
-          "cheeks",
-          "forehead",
-          "nose",
-          "chin",
-          "eyes"
-        ],
-        "treatments": [],
-        "ingredients": [],
-        "severity": "any",
-        "has_safety_warning": true,
-        "is_substantive": true,
-        "summary": "This section details the clinical symptoms, triggers, and facial sites associated with rosacea, including ocular involvement and rhinophyma."
+          "contact_dermatitis",
+          "rosacea",
+          "seborrheic_dermatitis"
+        ]
       }
     },
     {
       "id": "doc:acne_roseacea#c004",
-      "text": "• Avoid triggers (alcohol, caffeine, spicy food, cosmetics, topical steroids)\n• Photoprotection\n• Mild papulopustular rosacea: topical Azelaic acid (15%) or Metronidazole (1%) or Ivermectin (1%)\n• Moderate disease, not controlled with topicals: Cap Doxycycline 100mg OD for minimum of 4-6 weeks\n• Severe/phymatous/ ocular rosacea: refer to a specialist for low dose Isotretinoin/interventional treatment",
-      "embed_text": "Standard Treatment Workflow: Acne and Rosacea / ROSACEA. This chunk covers treatment options, topical agents, and oral medications for managing rosacea.\n\nROSACEA\n• Avoid triggers (alcohol, caffeine, spicy food, cosmetics, topical steroids)\n• Photoprotection\n• Mild papulopustular rosacea: topical Azelaic acid (15%) or Metronidazole (1%) or Ivermectin (1%)\n• Moderate disease, not controlled with topicals: Cap Doxycycline 100mg OD for minimum of 4-6 weeks\n• Severe/phymatous/ ocular rosacea: refer to a specialist for low dose Isotretinoin/interventional treatment",
+      "text": "greasy scales\n• Contact dermatitis or atopic dermatitis: \nSignificant itching, exudation and crusting\n•\nACNE VARIANTS AND DIFFERENTIALS DIFFERENTIALS OF ROSACEA\nAcne is a common dermatosis of adolescence and often persists into adulthood\nRosacea often mimics acne but has distinct management issues\nACNE \n• Stop unsupervised topical corticosteroid and cosmetic use on face\n• Clean face with soap/ mild cleanser\n• Mild-moderate acne: 2.5% Benzoyl peroxide gel or 0.025% Tretinoin cream or \n1% Adapalene gel ± Clindamycin gel for local application, at night time\n• Moderate acne, not controlled with topicals: Cap Doxycycline 100mg OD for \nminimum of 4-6 weeks\n• Severe nodulocystic acne: Isotretinoin treatment at tertiary level after \ndocumentation of normal lipid profile and liver functions\n• Acne fulminans: start Prednisolone 0.5-1 mg/kg/day and refer to higher center\n• Hormonal acne: Treatment with anti-androgens at tertiary level\n• Drug induced acne: Stop offending drugs if feasible; treatment as per severtiy \nas detailed above\n       TREAT ACNE EARLY TO PREVENT SCARRING\nMANAGEMENT \nADDITIONAL INFORMATION FOR CLINICAL EVALUATION",
+      "embed_text": "From the Standard Treatment Workflow for Acne and Rosacea, section 'Acne Management': covers topical and oral treatments for various severities of acne and emphasizes early treatment to prevent scarring.\nKey terms: Benzoyl peroxide, Tretinoin, Adapalene, Clindamycin, Doxycycline, Isotretinoin, Prednisolone, scarring\n\ngreasy scales\n• Contact dermatitis or atopic dermatitis: \nSignificant itching, exudation and crusting\n•\nACNE VARIANTS AND DIFFERENTIALS DIFFERENTIALS OF ROSACEA\nAcne is a common dermatosis of adolescence and often persists into adulthood\nRosacea often mimics acne but has distinct management issues\nACNE \n• Stop unsupervised topical corticosteroid and cosmetic use on face\n• Clean face with soap/ mild cleanser\n• Mild-moderate acne: 2.5% Benzoyl peroxide gel or 0.025% Tretinoin cream or \n1% Adapalene gel ± Clindamycin gel for local application, at night time\n• Moderate acne, not controlled with topicals: Cap Doxycycline 100mg OD for \nminimum of 4-6 weeks\n• Severe nodulocystic acne: Isotretinoin treatment at tertiary level after \ndocumentation of normal lipid profile and liver functions\n• Acne fulminans: start Prednisolone 0.5-1 mg/kg/day and refer to higher center\n• Hormonal acne: Treatment with anti-androgens at tertiary level\n• Drug induced acne: Stop offending drugs if feasible; treatment as per severtiy \nas detailed above\n       TREAT ACNE EARLY TO PREVENT SCARRING\nMANAGEMENT \nADDITIONAL INFORMATION FOR CLINICAL EVALUATION",
       "questions": [
-        "What topical creams are used to treat mild rosacea?",
-        "How is moderate to severe rosacea treated?"
+        "What is the standard treatment for mild to moderate acne?",
+        "When should I use oral antibiotics for acne?",
+        "How is severe nodulocystic acne managed?"
       ],
       "metadata": {
         "type": "document",
         "source": "acne_roseacea.pdf",
-        "doc_id": "acne_roseacea",
-        "doc_title": "Standard Treatment Workflow: Acne and Rosacea",
-        "publisher": "Ministry of Health and Family Welfare, Government of India",
-        "audience": "clinician",
-        "section_title": "ROSACEA",
-        "page_start": 1,
-        "page_end": 1,
-        "chunk_index": 4,
-        "section_type": "treatment",
+        "doc_title": "Standard Treatment Workflow for Acne and Rosacea",
+        "section_title": "Acne Management and Treatment Workflow",
+        "page": 1,
         "conditions": [
           "acne",
           "rosacea"
-        ],
-        "symptoms": [],
-        "body_locations": [],
-        "treatments": [
-          "cap doxycycline 100mg od",
-          "low dose isotretinoin",
-          "interventional treatment"
-        ],
-        "ingredients": [
-          "azelaic acid",
-          "metronidazole",
-          "ivermectin",
-          "doxycycline",
-          "isotretinoin"
-        ],
-        "severity": "moderate",
-        "has_safety_warning": true,
-        "is_substantive": true,
-        "summary": "This section outlines the treatment recommendations for rosacea based on severity, including avoidance of triggers, photoprotection, topical therapies, and oral antibiotics."
-      }
-    },
-    {
-      "id": "doc:acne_roseacea#c005",
-      "text": "• Connective tissue diseases like lupus erythematous or dermatomyositis:\nPhotosensitivity, presence of Raynaud's phenomenon, arthralgia, muscle weakness, dyspnea, dysphagia, oral/ genital ulcers, abdominal pain, frothy urine, seizures, or alopecia\n• Steroid induced rosacea: Photosensitivity, hypertrichosis, atrophy and pigmentary changes, prior history of topical corticosteroid application for a long time\n• Seborrheic dermatitis: Predominant involvement of nasolabial folds, eyebrows with erythema and greasy scales\n• Contact dermatitis or atopic dermatitis: Significant itching, exudation and crusting\n•",
-      "embed_text": "Standard Treatment Workflow: Acne and Rosacea / ACNE EXCORIEE ACNE VULGARIS DRUG INDUCED ACNE NODULOCYSTIC ACNE ROSACEA. This chunk lists differential diagnoses to consider alongside acne and rosacea.\n\nACNE EXCORIEE ACNE VULGARIS DRUG INDUCED ACNE NODULOCYSTIC ACNE ROSACEA\n• Connective tissue diseases like lupus erythematous or dermatomyositis:\nPhotosensitivity, presence of Raynaud's phenomenon, arthralgia, muscle weakness, dyspnea, dysphagia, oral/ genital ulcers, abdominal pain, frothy urine, seizures, or alopecia\n• Steroid induced rosacea: Photosensitivity, hypertrichosis, atrophy and pigmentary changes, prior history of topical corticosteroid application for a long time\n• Seborrheic dermatitis: Predominant involvement of nasolabial folds, eyebrows with erythema and greasy scales\n• Contact dermatitis or atopic dermatitis: Significant itching, exudation and crusting\n•",
-      "questions": [
-        "What other skin conditions look like acne or rosacea?",
-        "Could my facial rash be seborrheic dermatitis instead of rosacea?"
-      ],
-      "metadata": {
-        "type": "document",
-        "source": "acne_roseacea.pdf",
-        "doc_id": "acne_roseacea",
-        "doc_title": "Standard Treatment Workflow: Acne and Rosacea",
-        "publisher": "Ministry of Health and Family Welfare, Government of India",
-        "audience": "clinician",
-        "section_title": "ACNE EXCORIEE ACNE VULGARIS DRUG INDUCED ACNE NODULOCYSTIC ACNE ROSACEA",
-        "page_start": 1,
-        "page_end": 1,
-        "chunk_index": 5,
-        "section_type": "diagnosis",
-        "conditions": [
-          "acne",
-          "contact_dermatitis",
-          "eczema",
-          "rosacea",
-          "seborrheic_dermatitis"
-        ],
-        "symptoms": [
-          "photosensitivity",
-          "raynaud's phenomenon",
-          "arthralgia",
-          "muscle weakness",
-          "dyspnea",
-          "dysphagia",
-          "ulcers",
-          "abdominal pain",
-          "frothy urine",
-          "seizures",
-          "alopecia",
-          "hypertrichosis",
-          "atrophy",
-          "pigmentary changes",
-          "erythema",
-          "greasy scales",
-          "itching",
-          "exudation",
-          "crusting"
-        ],
-        "body_locations": [
-          "oral",
-          "genital",
-          "nasolabial folds",
-          "eyebrows"
-        ],
-        "treatments": [],
-        "ingredients": [],
-        "severity": "any",
-        "has_safety_warning": false,
-        "is_substantive": true,
-        "summary": "This section discusses differential diagnoses for acne and rosacea, such as connective tissue diseases, steroid-induced rosacea, seborrheic dermatitis, and contact or atopic dermatitis."
-      }
-    },
-    {
-      "id": "doc:acne_roseacea#c006",
-      "text": "Acne is a common dermatosis of adolescence and often persists into adulthood Rosacea often mimics acne but has distinct management issues\nACNE\n• Stop unsupervised topical corticosteroid and cosmetic use on face\n• Clean face with soap/ mild cleanser\n• Mild-moderate acne: 2.5% Benzoyl peroxide gel or 0.025% Tretinoin cream or 1% Adapalene gel ± Clindamycin gel for local application, at night time\n• Moderate acne, not controlled with topicals: Cap Doxycycline 100mg OD for minimum of 4-6 weeks\n• Severe nodulocystic acne: Isotretinoin treatment at tertiary level after documentation of normal lipid profile and liver functions\n• Acne fulminans: start Prednisolone 0.5-1 mg/kg/day and refer to higher center\n• Hormonal acne: Treatment with anti-androgens at tertiary level\n• Drug induced acne: Stop offending drugs if feasible; treatment as per severtiy as detailed above",
-      "embed_text": "From the Standard Treatment Workflow for Acne and Rosacea, this section details the treatment protocols for acne variants based on severity and type.\n\nACNE VARIANTS AND DIFFERENTIALS DIFFERENTIALS OF ROSACEA / ACNE\nAcne is a common dermatosis of adolescence and often persists into adulthood Rosacea often mimics acne but has distinct management issues\nACNE\n• Stop unsupervised topical corticosteroid and cosmetic use on face\n• Clean face with soap/ mild cleanser\n• Mild-moderate acne: 2.5% Benzoyl peroxide gel or 0.025% Tretinoin cream or 1% Adapalene gel ± Clindamycin gel for local application, at night time\n• Moderate acne, not controlled with topicals: Cap Doxycycline 100mg OD for minimum of 4-6 weeks\n• Severe nodulocystic acne: Isotretinoin treatment at tertiary level after documentation of normal lipid profile and liver functions\n• Acne fulminans: start Prednisolone 0.5-1 mg/kg/day and refer to higher center\n• Hormonal acne: Treatment with anti-androgens at tertiary level\n• Drug induced acne: Stop offending drugs if feasible; treatment as per severtiy as detailed above",
-      "questions": [
-        "What is the recommended treatment for mild to moderate acne?",
-        "How is severe nodulocystic acne managed?",
-        "What should I do if I have drug-induced acne or acne fulminans?"
-      ],
-      "metadata": {
-        "type": "document",
-        "source": "acne_roseacea.pdf",
-        "doc_id": "acne_roseacea",
-        "doc_title": "Standard Treatment Workflow: Acne and Rosacea",
-        "publisher": "Ministry of Health and Family Welfare, Government of India",
-        "audience": "clinician",
-        "section_title": "ACNE VARIANTS AND DIFFERENTIALS DIFFERENTIALS OF ROSACEA / ACNE",
-        "page_start": 1,
-        "page_end": 1,
-        "chunk_index": 6,
-        "section_type": "treatment",
-        "conditions": [
-          "acne",
-          "rosacea"
-        ],
-        "symptoms": [
-          "nodulocystic acne"
-        ],
-        "body_locations": [
-          "face"
-        ],
-        "treatments": [
-          "topical corticosteroid",
-          "soap",
-          "mild cleanser",
-          "2.5% benzoyl peroxide gel",
-          "0.025% tretinoin cream",
-          "1% adapalene gel",
-          "clindamycin gel",
-          "cap doxycycline 100mg od",
-          "isotretinoin treatment",
-          "prednisolone",
-          "anti-androgens"
-        ],
-        "ingredients": [
-          "benzoyl peroxide",
-          "tretinoin",
-          "adapalene",
-          "clindamycin",
-          "doxycycline",
-          "isotretinoin",
-          "prednisolone"
-        ],
-        "severity": "any",
-        "has_safety_warning": true,
-        "is_substantive": true,
-        "summary": "This section outlines the treatment workflows for acne variants based on severity, ranging from mild topical treatments to systemic therapies like doxycycline, isotretinoin, and prednisolone."
+        ]
       }
     }
   ]

@@ -3,7 +3,7 @@ import { ArrowRight, Camera, Globe, ShieldCheck } from "lucide-react";
 import { FactCarousel } from "@/components/FactCarousel";
 
 const features = [
-  { icon: ShieldCheck, title: "Trusted knowledge", text: "Answers grounded in dermatology leaflets, with page-level citations." },
+  { icon: ShieldCheck, title: "Trusted knowledge", text: "Answers grounded in dermatology leaflets." },
   { icon: Camera, title: "Photo analysis", text: "Upload a skin photo for an objective description and possible matches." },
   { icon: Globe, title: "Up to date", text: "Falls back to trusted medical sites when our library doesn't know." },
 ];

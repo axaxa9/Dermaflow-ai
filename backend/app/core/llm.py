@@ -6,6 +6,7 @@ from __future__ import annotations
 
 import logging
 import re
+import threading
 import time
 from collections.abc import Iterator
 from functools import lru_cache
@@ -27,11 +28,21 @@ _RETRYABLE = (
 )
 
 
+_client_lock = threading.Lock()
+
+
 @lru_cache
-def client() -> genai.Client:
+def _make_client() -> genai.Client:
     if not settings.GEMINI_API_KEY:
         raise RuntimeError("GEMINI_API_KEY is not set")
     return genai.Client(api_key=settings.GEMINI_API_KEY)
+
+
+def client() -> genai.Client:
+    """The one shared client. The lock matters: lru_cache alone lets simultaneous first requests
+    build several clients, and a discarded client closes its connection mid-request."""
+    with _client_lock:
+        return _make_client()
 
 
 _RETRY_HINT = re.compile(r"retry in ([\d.]+)s|'retryDelay': '(\d+)s'")

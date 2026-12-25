@@ -1,16 +1,5 @@
 export const API_URL = (process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000").replace(/\/$/, "");
 
-export type Citation = {
-  n: number;
-  kind: "kb" | "web";
-  title: string | null;
-  source: string | null;
-  section: string | null;
-  page: number | null;
-  url: string | null;
-  snippet: string;
-};
-
 export type PossibleCondition = {
   name: string;
   condition_key: string;
@@ -38,9 +27,7 @@ export type Message = {
   content: string;
   image_id?: string | null;
   intent?: string | null;
-  citations?: Citation[];
   vision?: VisionResult | null;
-  used_web?: boolean;
   // client-only
   status?: string | null;
   streaming?: boolean;
@@ -55,8 +42,7 @@ export type StreamEvent =
   | { event: "route"; intent: string }
   | { event: "vision"; data: VisionResult }
   | { event: "token"; text: string }
-  | { event: "citations"; data: Citation[] }
-  | { event: "done"; intent: string; used_web: boolean }
+  | { event: "done"; intent: string }
   | { event: "error"; message: string };
 
 export const imageUrl = (id: string) => `${API_URL}/api/uploads/${id}`;

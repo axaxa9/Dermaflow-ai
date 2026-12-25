@@ -131,11 +131,8 @@ export function useChat() {
             case "token":
               patch((m) => ({ ...m, content: m.content + ev.text, status: null }));
               break;
-            case "citations":
-              patch((m) => ({ ...m, citations: ev.data }));
-              break;
             case "done":
-              patch((m) => ({ ...m, used_web: ev.used_web, intent: ev.intent }));
+              patch((m) => ({ ...m, intent: ev.intent }));
               break;
             case "error":
               patch((m) => ({ ...m, error: ev.message }));

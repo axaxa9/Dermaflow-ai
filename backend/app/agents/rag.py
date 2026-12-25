@@ -15,7 +15,13 @@ def rag_agent(state: dict) -> dict:
     status("Searching the knowledge base…")
     query = state.get("search_query") or state.get("query", "")
     try:
-        chunks = retrieval.retrieve(query, variants=state.get("query_variants", []), conditions=state.get("conditions"))
+        chunks = retrieval.retrieve(
+            query,
+            variants=state.get("query_variants", []),
+            conditions=state.get("conditions"),
+            sub_questions=state.get("sub_questions", []),
+            wants_list=state.get("wants_list", False),
+        )
     except Exception as e:  # noqa: BLE001
         log.error("Retrieval failed: %s", e)
         chunks = []

@@ -1,554 +1,186 @@
 {
-  "key": "2b3fac06c9a762803125be99ebac4c1274cf74e2",
-  "source": "contact_dermatitis.pdf",
-  "pages": 5,
-  "doc": {
-    "title": "Contact Dermatitis Patient Leaflet",
-    "publisher": "unknown",
-    "document_type": "patient_leaflet",
-    "audience": "patient",
-    "conditions": [
-      "contact_dermatitis",
-      "eczema",
-      "urticaria"
-    ],
-    "summary": "This patient leaflet explains contact dermatitis, distinguishing between irritant and allergic types, their causes, and symptoms. It details how the condition affects the skin, particularly the hands, and outlines basic diagnostic approaches such as history evaluation and patch testing."
-  },
+  "key": "c10535598e89fcee9a82ff5b92f643dc87fe4705",
   "chunks": [
     {
       "id": "doc:contact_dermatitis#c000",
-      "text": "Dermatitis (also known as eczema) describes a type of inflammation of the skin. Contact dermatitis (contact eczema) is a term used when this inflammation is caused by direct or indirect skin contact with something in a person's environment.",
-      "embed_text": "This section of the Contact Dermatitis Patient Leaflet defines contact dermatitis and explains how it relates to skin inflammation.\n\nWhat is contact dermatitis?\nDermatitis (also known as eczema) describes a type of inflammation of the skin. Contact dermatitis (contact eczema) is a term used when this inflammation is caused by direct or indirect skin contact with something in a person's environment.",
+      "text": "Page 1 of 5 \nBritish Association of Dermatologists  |  www.bad.org.uk/leaflets  |  Registered Charity No. 258474 \n \n \n \nCONTACT DERMATITIS  \n \nWhat are the aims of this leaflet?  \n \nThis leaflet has been written to help you understand more about contact \ndermatitis. It will tell you what it is, what causes it, what can be done about it, \nand where you can find out more about it.  \n \nWhat is contact dermatitis?  \n \nDermatitis (also known as eczema) describes a type of inflammation of the \nskin. Contact dermatitis (contact eczema) is a term used when this \ninflammation is caused by direct or indirect skin contact with something in a \nperson’s environment.  \n \nWhat causes contact dermatitis?  \n \nThere are two main types of contact dermatitis: \n \n Irritant contact dermatitis develops when the skin is in contact with \nirritating substances like detergents, solvents and hot water. These strip \nthe skin of its natural oils. Dermatitis develops when there is repeated and \nregular or prolonged contact with such irritating substances. The most \nimportant factors in causing this type of contact dermatitis are the \nfrequency of exposure and, for detergents and solvents, the",
+      "embed_text": "From the British Association of Dermatologists contact dermatitis leaflet, section 'What is contact dermatitis?', covers the definition and causes of irritant contact dermatitis.\nKey terms: contact dermatitis, eczema, inflammation, irritant contact dermatitis, detergents, solvents, skin oils\n\nPage 1 of 5 \nBritish Association of Dermatologists  |  www.bad.org.uk/leaflets  |  Registered Charity No. 258474 \n \n \n \nCONTACT DERMATITIS  \n \nWhat are the aims of this leaflet?  \n \nThis leaflet has been written to help you understand more about contact \ndermatitis. It will tell you what it is, what causes it, what can be done about it, \nand where you can find out more about it.  \n \nWhat is contact dermatitis?  \n \nDermatitis (also known as eczema) describes a type of inflammation of the \nskin. Contact dermatitis (contact eczema) is a term used when this \ninflammation is caused by direct or indirect skin contact with something in a \nperson’s environment.  \n \nWhat causes contact dermatitis?  \n \nThere are two main types of contact dermatitis: \n \n Irritant contact dermatitis develops when the skin is in contact with \nirritating substances like detergents, solvents and hot water. These strip \nthe skin of its natural oils. Dermatitis develops when there is repeated and \nregular or prolonged contact with such irritating substances. The most \nimportant factors in causing this type of contact dermatitis are the \nfrequency of exposure and, for detergents and solvents, the",
       "questions": [
         "What is contact dermatitis?",
-        "Is contact dermatitis the same as eczema?"
+        "What causes irritant contact dermatitis?"
       ],
       "metadata": {
         "type": "document",
         "source": "contact_dermatitis.pdf",
-        "doc_id": "contact_dermatitis",
-        "doc_title": "Contact Dermatitis Patient Leaflet",
-        "publisher": "unknown",
-        "audience": "patient",
-        "section_title": "What is contact dermatitis?",
-        "page_start": 1,
-        "page_end": 1,
-        "chunk_index": 0,
-        "section_type": "overview",
+        "doc_title": "British Association of Dermatologists Contact Dermatitis Leaflet",
+        "section_title": "What is and what causes contact dermatitis?",
+        "page": 1,
         "conditions": [
           "contact_dermatitis",
-          "eczema",
-          "urticaria"
-        ],
-        "symptoms": [
-          "inflammation"
-        ],
-        "body_locations": [
-          "skin"
-        ],
-        "treatments": [],
-        "ingredients": [],
-        "severity": "any",
-        "has_safety_warning": false,
-        "is_substantive": true,
-        "summary": "Contact dermatitis is a type of skin inflammation caused by direct or indirect environmental contact."
+          "eczema"
+        ]
       }
     },
     {
       "id": "doc:contact_dermatitis#c001",
-      "text": "There are two main types of contact dermatitis: • Irritant contact dermatitis develops when the skin is in contact with irritating substances like detergents, solvents and hot water. These strip the skin of its natural oils. Dermatitis develops when there is repeated and regular or prolonged contact with such irritating substances. The most important factors in causing this type of contact dermatitis are the frequency of exposure and, for detergents and solvents, the concentration. It is very common in people who have their hands in water a lot, such as nurses, hairdressers, bartenders, cooks and cleaners, leading to hand dermatitis. Anyone can develop an irritant contact hand dermatitis from handling irritating substances, or with frequent handwashing. It is, however, more likely in people who have suffered from types of dermatitis in the past, such as childhood eczema. • Allergic contact dermatitis occurs when allergy develops to a specific chemical or substance that has been in contact with the skin.",
-      "embed_text": "This section of the Contact Dermatitis Patient Leaflet details the causes and risk factors associated with irritant contact dermatitis.\n\nWhat causes contact dermatitis?\nThere are two main types of contact dermatitis: • Irritant contact dermatitis develops when the skin is in contact with irritating substances like detergents, solvents and hot water. These strip the skin of its natural oils. Dermatitis develops when there is repeated and regular or prolonged contact with such irritating substances. The most important factors in causing this type of contact dermatitis are the frequency of exposure and, for detergents and solvents, the concentration. It is very common in people who have their hands in water a lot, such as nurses, hairdressers, bartenders, cooks and cleaners, leading to hand dermatitis. Anyone can develop an irritant contact hand dermatitis from handling irritating substances, or with frequent handwashing. It is, however, more likely in people who have suffered from types of dermatitis in the past, such as childhood eczema. • Allergic contact dermatitis occurs when allergy develops to a specific chemical or substance that has been in contact with the skin.",
+      "text": "important factors in causing this type of contact dermatitis are the \nfrequency of exposure and, for detergents and solvents, the \nconcentration. It is very common in people who have their hands in water \na lot, such as nurses, hairdressers, bartenders, cooks and cleaners, \nleading to hand dermatitis. Anyone can develop an irritant contact hand \ndermatitis from handling irritating substances, or with frequent \nhandwashing. It is, however, more likely in people who have suffered from \ntypes of dermatitis in the past, such as childhood eczema.  \n \n Allergic contact dermatitis occurs when allergy develops to a specific \nchemical or substance that has been in contact with the skin. Examples of",
+      "embed_text": "From the British Association of Dermatologists contact dermatitis leaflet, section 'What causes contact dermatitis?', explains who is at risk of hand dermatitis from frequent washing and irritants.\nKey terms: hand dermatitis, irritant contact dermatitis, frequent handwashing, childhood eczema, nurses, hairdressers, cleaners\n\nimportant factors in causing this type of contact dermatitis are the \nfrequency of exposure and, for detergents and solvents, the \nconcentration. It is very common in people who have their hands in water \na lot, such as nurses, hairdressers, bartenders, cooks and cleaners, \nleading to hand dermatitis. Anyone can develop an irritant contact hand \ndermatitis from handling irritating substances, or with frequent \nhandwashing. It is, however, more likely in people who have suffered from \ntypes of dermatitis in the past, such as childhood eczema.  \n \n Allergic contact dermatitis occurs when allergy develops to a specific \nchemical or substance that has been in contact with the skin. Examples of",
       "questions": [
-        "What causes irritant contact dermatitis?",
-        "Why do my hands get dermatitis from washing them frequently?"
+        "Who is most likely to get irritant contact dermatitis?",
+        "Can frequent handwashing cause dermatitis?"
       ],
       "metadata": {
         "type": "document",
         "source": "contact_dermatitis.pdf",
-        "doc_id": "contact_dermatitis",
-        "doc_title": "Contact Dermatitis Patient Leaflet",
-        "publisher": "unknown",
-        "audience": "patient",
-        "section_title": "What causes contact dermatitis?",
-        "page_start": 1,
-        "page_end": 2,
-        "chunk_index": 1,
-        "section_type": "causes",
+        "doc_title": "British Association of Dermatologists Contact Dermatitis Leaflet",
+        "section_title": "Causes and risk factors of irritant contact dermatitis",
+        "page": 1,
         "conditions": [
           "contact_dermatitis",
-          "eczema",
-          "urticaria"
-        ],
-        "symptoms": [],
-        "body_locations": [
-          "hands",
-          "skin"
-        ],
-        "treatments": [],
-        "ingredients": [],
-        "severity": "any",
-        "has_safety_warning": false,
-        "is_substantive": true,
-        "summary": "Irritant contact dermatitis is caused by repeated contact with substances like detergents, solvents, and water that strip skin oils."
+          "eczema"
+        ]
       }
     },
     {
       "id": "doc:contact_dermatitis#c002",
-      "text": "Examples of these substances include hair dye, nail cosmetics, perfumes, metals such as nickel, rubber, and preservatives used in some cosmetics. It is not known why some people who are exposed to these allergens develop an immune reaction to them while others do not.",
-      "embed_text": "This section of the Contact Dermatitis Patient Leaflet outlines common triggers and allergens responsible for allergic contact dermatitis.\n\nWhat causes contact dermatitis?\nExamples of these substances include hair dye, nail cosmetics, perfumes, metals such as nickel, rubber, and preservatives used in some cosmetics. It is not known why some people who are exposed to these allergens develop an immune reaction to them while others do not.",
+      "text": "Page 2 of 5 \nBritish Association of Dermatologists  |  www.bad.org.uk/leaflets  |  Registered Charity No. 258474 \n \n \nthese substances include hair dye, nail cosmetics, perfumes, metals such \nas nickel, rubber, and preservatives used in some cosmetics. It is not \nknown why some people who are exposed to these allergens develop an \nimmune reaction to them while others do not. It does not appear to be \nmore likely in individuals who have had childhood eczema. \n \nLess commonly, proteins (for example in raw fruits and vegetables, such as \nuncooked potatoes), can cause an immediate allergic reaction on the hands \nwhen touched. This leads to itchy skin swellings known as contact urticaria \n(hives). It can trigger a flare of pre-existing hand dermatitis known as ‘protein \ncontact dermatitis’, with the development of small blisters, redness, scaling \nand itching. \n \n \nContact dermatitis is not infectious and cannot be caught from nor spread to \nother people. \n \nIs contact dermatitis hereditary? \n \nPeople with a tendency to asthma, eczema and hay fever develop irritant \ncontact dermatitis more easily than others, and this tendency runs in families.",
+      "embed_text": "From the British Association of Dermatologists contact dermatitis leaflet, explains allergic contact dermatitis, common triggers like nickel and hair dye, and contact urticaria.\nKey terms: allergic contact dermatitis, hair dye, nickel, contact urticaria, hives, protein contact dermatitis, allergens\n\nPage 2 of 5 \nBritish Association of Dermatologists  |  www.bad.org.uk/leaflets  |  Registered Charity No. 258474 \n \n \nthese substances include hair dye, nail cosmetics, perfumes, metals such \nas nickel, rubber, and preservatives used in some cosmetics. It is not \nknown why some people who are exposed to these allergens develop an \nimmune reaction to them while others do not. It does not appear to be \nmore likely in individuals who have had childhood eczema. \n \nLess commonly, proteins (for example in raw fruits and vegetables, such as \nuncooked potatoes), can cause an immediate allergic reaction on the hands \nwhen touched. This leads to itchy skin swellings known as contact urticaria \n(hives). It can trigger a flare of pre-existing hand dermatitis known as ‘protein \ncontact dermatitis’, with the development of small blisters, redness, scaling \nand itching. \n \n \nContact dermatitis is not infectious and cannot be caught from nor spread to \nother people. \n \nIs contact dermatitis hereditary? \n \nPeople with a tendency to asthma, eczema and hay fever develop irritant \ncontact dermatitis more easily than others, and this tendency runs in families.",
       "questions": [
-        "What causes allergic contact dermatitis?",
-        "Can hair dye or nickel cause skin allergies?"
+        "What is allergic contact dermatitis?",
+        "Can food cause contact dermatitis or hives?"
       ],
       "metadata": {
         "type": "document",
         "source": "contact_dermatitis.pdf",
-        "doc_id": "contact_dermatitis",
-        "doc_title": "Contact Dermatitis Patient Leaflet",
-        "publisher": "unknown",
-        "audience": "patient",
-        "section_title": "What causes contact dermatitis?",
-        "page_start": 1,
-        "page_end": 2,
-        "chunk_index": 2,
-        "section_type": "causes",
+        "doc_title": "British Association of Dermatologists Contact Dermatitis Leaflet",
+        "section_title": "Allergic contact dermatitis and protein contact dermatitis",
+        "page": 2,
         "conditions": [
           "contact_dermatitis",
           "eczema",
           "urticaria"
-        ],
-        "symptoms": [],
-        "body_locations": [
-          "skin"
-        ],
-        "treatments": [],
-        "ingredients": [],
-        "severity": "any",
-        "has_safety_warning": false,
-        "is_substantive": true,
-        "summary": "Allergic contact dermatitis happens when the immune system reacts to specific substances touching the skin, such as metals, hair dye, and preservatives."
+        ]
       }
     },
     {
       "id": "doc:contact_dermatitis#c003",
-      "text": "It does not appear to be more likely in individuals who have had childhood eczema. Less commonly, proteins (for example in raw fruits and vegetables, such as uncooked potatoes), can cause an immediate allergic reaction on the hands when touched. This leads to itchy skin swellings known as contact urticaria (hives). It can trigger a flare of pre-existing hand dermatitis known as 'protein contact dermatitis', with the development of small blisters, redness, scaling and itching. Contact dermatitis is not infectious and cannot be caught from nor spread to other people.",
-      "embed_text": "This section of the Contact Dermatitis Patient Leaflet discusses protein contact dermatitis, contact urticaria, and clarifies that the condition is not infectious.\n\nWhat causes contact dermatitis?\nIt does not appear to be more likely in individuals who have had childhood eczema. Less commonly, proteins (for example in raw fruits and vegetables, such as uncooked potatoes), can cause an immediate allergic reaction on the hands when touched. This leads to itchy skin swellings known as contact urticaria (hives). It can trigger a flare of pre-existing hand dermatitis known as 'protein contact dermatitis', with the development of small blisters, redness, scaling and itching. Contact dermatitis is not infectious and cannot be caught from nor spread to other people.",
+      "text": "contact dermatitis more easily than others, and this tendency runs in families. \nAllergic contact dermatitis is not normally hereditary.  \n \nWhat are the symptoms of contact dermatitis? \n \nItching of the skin is the commonest symptom and can be intense. Sometimes \nthe skin becomes sore and red; small and occasionally large blisters may \ndevelop and can weep. In contact dermatitis of the hands, hand function may \nbe impaired due to the development of painful fissuring and cracking.  \n \nWhat does contact dermatitis look like? \n \nThe hands are the commonest area on which contact dermatitis develops, \nfollowed by the arms, neck and face. After contact with the irritant or \nallergenic substance, the skin may become red, bumpy, blistered, scaly and \noozing.  \n \nHow will it be diagnosed? \n \nIrritant contact dermatitis may be suspected from the history of exposure to \nirritating substances, bearing in mind the patient’s occupations, lifestyle and \nhobbies.   The appearances will confirm to the clinician that this is a type of \ndermatitis.",
+      "embed_text": "From the British Association of Dermatologists contact dermatitis leaflet, covers symptoms like itching and blistering, affected body areas, and whether the condition is hereditary.\nKey terms: itching, blisters, fissuring, cracking, hands, red skin, symptoms\n\ncontact dermatitis more easily than others, and this tendency runs in families. \nAllergic contact dermatitis is not normally hereditary.  \n \nWhat are the symptoms of contact dermatitis? \n \nItching of the skin is the commonest symptom and can be intense. Sometimes \nthe skin becomes sore and red; small and occasionally large blisters may \ndevelop and can weep. In contact dermatitis of the hands, hand function may \nbe impaired due to the development of painful fissuring and cracking.  \n \nWhat does contact dermatitis look like? \n \nThe hands are the commonest area on which contact dermatitis develops, \nfollowed by the arms, neck and face. After contact with the irritant or \nallergenic substance, the skin may become red, bumpy, blistered, scaly and \noozing.  \n \nHow will it be diagnosed? \n \nIrritant contact dermatitis may be suspected from the history of exposure to \nirritating substances, bearing in mind the patient’s occupations, lifestyle and \nhobbies.   The appearances will confirm to the clinician that this is a type of \ndermatitis.",
       "questions": [
-        "Can touching food cause a skin reaction?",
-        "Is contact dermatitis contagious?"
+        "What are the symptoms of contact dermatitis?",
+        "What does contact dermatitis look like on the skin?"
       ],
       "metadata": {
         "type": "document",
         "source": "contact_dermatitis.pdf",
-        "doc_id": "contact_dermatitis",
-        "doc_title": "Contact Dermatitis Patient Leaflet",
-        "publisher": "unknown",
-        "audience": "patient",
-        "section_title": "What causes contact dermatitis?",
-        "page_start": 1,
-        "page_end": 2,
-        "chunk_index": 3,
-        "section_type": "causes",
+        "doc_title": "British Association of Dermatologists Contact Dermatitis Leaflet",
+        "section_title": "Symptoms and appearance of contact dermatitis",
+        "page": 2,
         "conditions": [
           "contact_dermatitis",
-          "eczema",
-          "urticaria"
-        ],
-        "symptoms": [
-          "itchy skin swellings",
-          "hives",
-          "small blisters",
-          "redness",
-          "scaling",
-          "itching"
-        ],
-        "body_locations": [
-          "hands"
-        ],
-        "treatments": [],
-        "ingredients": [],
-        "severity": "any",
-        "has_safety_warning": false,
-        "is_substantive": true,
-        "summary": "Proteins in raw fruits and vegetables can cause contact urticaria and trigger protein contact dermatitis, though the condition is not infectious."
+          "eczema"
+        ]
       }
     },
     {
       "id": "doc:contact_dermatitis#c004",
-      "text": "People with a tendency to asthma, eczema and hay fever develop irritant contact dermatitis more easily than others, and this tendency runs in families. Allergic contact dermatitis is not normally hereditary.",
-      "embed_text": "This section of the Contact Dermatitis Patient Leaflet explains the hereditary factors involved in different types of contact dermatitis.\n\nIs contact dermatitis hereditary?\nPeople with a tendency to asthma, eczema and hay fever develop irritant contact dermatitis more easily than others, and this tendency runs in families. Allergic contact dermatitis is not normally hereditary.",
+      "text": "Page 3 of 5 \nBritish Association of Dermatologists  |  www.bad.org.uk/leaflets  |  Registered Charity No. 258474 \n \n \n \nAllergic contact dermatitis is diagnosed by a test available in specialist \ndermatology departments known as patch testing (see separate Patient \nInformation Leaflet). This involves placing patches containing known allergens \non the back. The patches are taken off after 2 days, and the tested skin is \nexamined at the time and after a further 2 days for the development of a small \nlocalised area of dermatitis (a ‘positive patch test’). The dermatologist then \nadvises the individual which contact allergens to avoid.   \n \nCan contact dermatitis be cured?  \n \nAvoidance of skin contact with irritants or allergens will prevent development \nof contact dermatitis. Sometimes this may entail the need for a change in \noccupation, eg if a hairdresser is allergic to hair dyes or a nail beautician to \nnail cosmetics (acrylates). \n \nIf patch testing shows allergy to a specific allergen, then avoiding that allergen \nwill usually lead to a big improvement or even complete clearance of the \nallergic contact dermatitis. \n \nHow can contact dermatitis be treated?",
+      "embed_text": "From the British Association of Dermatologists contact dermatitis leaflet, explains patch testing for diagnosis and how avoiding allergens helps clear the condition.\nKey terms: patch testing, allergen, dermatology department, positive patch test, acrylates, diagnosis\n\nPage 3 of 5 \nBritish Association of Dermatologists  |  www.bad.org.uk/leaflets  |  Registered Charity No. 258474 \n \n \n \nAllergic contact dermatitis is diagnosed by a test available in specialist \ndermatology departments known as patch testing (see separate Patient \nInformation Leaflet). This involves placing patches containing known allergens \non the back. The patches are taken off after 2 days, and the tested skin is \nexamined at the time and after a further 2 days for the development of a small \nlocalised area of dermatitis (a ‘positive patch test’). The dermatologist then \nadvises the individual which contact allergens to avoid.   \n \nCan contact dermatitis be cured?  \n \nAvoidance of skin contact with irritants or allergens will prevent development \nof contact dermatitis. Sometimes this may entail the need for a change in \noccupation, eg if a hairdresser is allergic to hair dyes or a nail beautician to \nnail cosmetics (acrylates). \n \nIf patch testing shows allergy to a specific allergen, then avoiding that allergen \nwill usually lead to a big improvement or even complete clearance of the \nallergic contact dermatitis. \n \nHow can contact dermatitis be treated?",
       "questions": [
-        "Is contact dermatitis hereditary?",
-        "Can I inherit a tendency to get contact dermatitis?"
+        "How is allergic contact dermatitis diagnosed?",
+        "Can contact dermatitis be cured by avoiding triggers?"
       ],
       "metadata": {
         "type": "document",
         "source": "contact_dermatitis.pdf",
-        "doc_id": "contact_dermatitis",
-        "doc_title": "Contact Dermatitis Patient Leaflet",
-        "publisher": "unknown",
-        "audience": "patient",
-        "section_title": "Is contact dermatitis hereditary?",
-        "page_start": 2,
-        "page_end": 2,
-        "chunk_index": 4,
-        "section_type": "causes",
+        "doc_title": "British Association of Dermatologists Contact Dermatitis Leaflet",
+        "section_title": "Diagnosis and cure of contact dermatitis",
+        "page": 3,
         "conditions": [
           "contact_dermatitis",
-          "eczema",
-          "urticaria"
-        ],
-        "symptoms": [],
-        "body_locations": [],
-        "treatments": [],
-        "ingredients": [],
-        "severity": "any",
-        "has_safety_warning": false,
-        "is_substantive": true,
-        "summary": "Irritant contact dermatitis is more easily developed by people with a family tendency toward asthma, eczema, and hay fever, whereas allergic contact dermatitis is not normally hereditary."
+          "eczema"
+        ]
       }
     },
     {
       "id": "doc:contact_dermatitis#c005",
-      "text": "Itching of the skin is the commonest symptom and can be intense. Sometimes the skin becomes sore and red; small and occasionally large blisters may develop and can weep. In contact dermatitis of the hands, hand function may be impaired due to the development of painful fissuring and cracking.",
-      "embed_text": "This section of the Contact Dermatitis Patient Leaflet describes the physical signs and symptoms experienced by patients.\n\nWhat are the symptoms of contact dermatitis?\nItching of the skin is the commonest symptom and can be intense. Sometimes the skin becomes sore and red; small and occasionally large blisters may develop and can weep. In contact dermatitis of the hands, hand function may be impaired due to the development of painful fissuring and cracking.",
+      "text": "will usually lead to a big improvement or even complete clearance of the \nallergic contact dermatitis. \n \nHow can contact dermatitis be treated? \n  \nThe main way of treating contact dermatitis is to identify the cause and \nremove the source of the irritant chemical or allergen from contact with the \nskin. Complete avoidance is not always easy. Therefore, measures to protect \nthe skin, such as wearing gloves, improving the skin barrier with regular \nemollient creams, and avoiding contact with soap and detergents (see \nseparate leaflet on Hand Dermatitis), are important. Exposure to irritants or \nallergens in certain occupations may be the cause and may lead to the need \nfor a change in working practice or job.  \n \nIt may take several months for contact dermatitis to settle. Steroid creams and \nmoisturisers are used to reduce the inflammation of the skin. Topical steroid \ncreams (Topical Corticosteroids) come in different strengths. It is important to  \nuse the right strength for the right length of time. A doctor or nurse can advise \non this. It is also very important to protect the skin by using an emollient \nseveral times a day. Thick emollients are best for the hands and other",
+      "embed_text": "From the British Association of Dermatologists contact dermatitis leaflet, explains how to treat contact dermatitis using emollients, steroid creams, and protective measures.\nKey terms: treatment, emollient creams, steroid creams, topical corticosteroids, gloves, moisturisers, inflammation\n\nwill usually lead to a big improvement or even complete clearance of the \nallergic contact dermatitis. \n \nHow can contact dermatitis be treated? \n  \nThe main way of treating contact dermatitis is to identify the cause and \nremove the source of the irritant chemical or allergen from contact with the \nskin. Complete avoidance is not always easy. Therefore, measures to protect \nthe skin, such as wearing gloves, improving the skin barrier with regular \nemollient creams, and avoiding contact with soap and detergents (see \nseparate leaflet on Hand Dermatitis), are important. Exposure to irritants or \nallergens in certain occupations may be the cause and may lead to the need \nfor a change in working practice or job.  \n \nIt may take several months for contact dermatitis to settle. Steroid creams and \nmoisturisers are used to reduce the inflammation of the skin. Topical steroid \ncreams (Topical Corticosteroids) come in different strengths. It is important to  \nuse the right strength for the right length of time. A doctor or nurse can advise \non this. It is also very important to protect the skin by using an emollient \nseveral times a day. Thick emollients are best for the hands and other",
       "questions": [
-        "What are the main symptoms of contact dermatitis?",
-        "Why is my skin cracking and blistering from contact dermatitis?"
+        "How is contact dermatitis treated?",
+        "What creams are used for contact dermatitis inflammation?"
       ],
       "metadata": {
         "type": "document",
         "source": "contact_dermatitis.pdf",
-        "doc_id": "contact_dermatitis",
-        "doc_title": "Contact Dermatitis Patient Leaflet",
-        "publisher": "unknown",
-        "audience": "patient",
-        "section_title": "What are the symptoms of contact dermatitis?",
-        "page_start": 2,
-        "page_end": 2,
-        "chunk_index": 5,
-        "section_type": "symptoms",
+        "doc_title": "British Association of Dermatologists Contact Dermatitis Leaflet",
+        "section_title": "Treatment and management of contact dermatitis",
+        "page": 3,
         "conditions": [
           "contact_dermatitis",
-          "eczema",
-          "urticaria"
-        ],
-        "symptoms": [
-          "itching",
-          "sore skin",
-          "redness",
-          "blisters",
-          "weeping skin",
-          "painful fissuring",
-          "cracking"
-        ],
-        "body_locations": [
-          "hands",
-          "skin"
-        ],
-        "treatments": [],
-        "ingredients": [],
-        "severity": "any",
-        "has_safety_warning": false,
-        "is_substantive": true,
-        "summary": "Common symptoms of contact dermatitis include intense itching, soreness, redness, blistering, and painful cracking of the skin."
+          "eczema"
+        ]
       }
     },
     {
       "id": "doc:contact_dermatitis#c006",
-      "text": "The hands are the commonest area on which contact dermatitis develops, followed by the arms, neck and face. After contact with the irritant or allergenic substance, the skin may become red, bumpy, blistered, scaly and oozing.",
-      "embed_text": "Contact Dermatitis Patient Leaflet, section on symptoms and appearance, covering where the condition commonly develops and what it looks like.\n\nWhat does contact dermatitis look like?\nThe hands are the commonest area on which contact dermatitis develops, followed by the arms, neck and face. After contact with the irritant or allergenic substance, the skin may become red, bumpy, blistered, scaly and oozing.",
+      "text": "on this. It is also very important to protect the skin by using an emollient \nseveral times a day. Thick emollients are best for the hands and other \naffected areas in the evenings. In addition, lighter or gel-based ones should \nbe used very frequently during the day. It is important to find one (or more) \nthat you like to use so that you will use emollients very frequently. \n \nPeople with very severe contact dermatitis may occasionally need other \ntreatments taken orally (by mouth) such as steroid tablets and oral antibiotics",
+      "embed_text": "From the British Association of Dermatologists Contact Dermatitis Leaflet, section on treatments, explains the use of emollients and oral medications for severe cases.\nKey terms: emollient, moisturiser, steroid tablets, oral antibiotics, hands, gel-based, severe contact dermatitis\n\non this. It is also very important to protect the skin by using an emollient \nseveral times a day. Thick emollients are best for the hands and other \naffected areas in the evenings. In addition, lighter or gel-based ones should \nbe used very frequently during the day. It is important to find one (or more) \nthat you like to use so that you will use emollients very frequently. \n \nPeople with very severe contact dermatitis may occasionally need other \ntreatments taken orally (by mouth) such as steroid tablets and oral antibiotics",
       "questions": [
-        "What does contact dermatitis look like on the skin?",
-        "What parts of the body are most commonly affected by contact dermatitis?"
+        "What kind of moisturisers should I use for contact dermatitis?",
+        "Do I need oral tablets for severe contact dermatitis?"
       ],
       "metadata": {
         "type": "document",
         "source": "contact_dermatitis.pdf",
-        "doc_id": "contact_dermatitis",
-        "doc_title": "Contact Dermatitis Patient Leaflet",
-        "publisher": "unknown",
-        "audience": "patient",
-        "section_title": "What does contact dermatitis look like?",
-        "page_start": 2,
-        "page_end": 2,
-        "chunk_index": 6,
-        "section_type": "symptoms",
+        "doc_title": "British Association of Dermatologists Contact Dermatitis Leaflet",
+        "section_title": "Treatments and Emollients",
+        "page": 3,
         "conditions": [
           "contact_dermatitis",
-          "eczema",
-          "urticaria"
-        ],
-        "symptoms": [
-          "red skin",
-          "bumpy skin",
-          "blistered skin",
-          "scaly skin",
-          "oozing skin"
-        ],
-        "body_locations": [
-          "hands",
-          "arms",
-          "neck",
-          "face"
-        ],
-        "treatments": [],
-        "ingredients": [],
-        "severity": "any",
-        "has_safety_warning": false,
-        "is_substantive": true,
-        "summary": "This chunk describes the common body locations and visual symptoms of contact dermatitis, such as redness, blisters, and scaling."
+          "eczema"
+        ]
       }
     },
     {
       "id": "doc:contact_dermatitis#c007",
-      "text": "Irritant contact dermatitis may be suspected from the history of exposure to irritating substances, bearing in mind the patient's occupations, lifestyle and hobbies. The appearances will confirm to the clinician that this is a type of dermatitis.\nAllergic contact dermatitis is diagnosed by a test available in specialist dermatology departments known as patch testing (see separate Patient Information Leaflet). This involves placing patches containing known allergens on the back. The patches are taken off after 2 days, and the tested skin is examined at the time and after a further 2 days for the development of a small localised area of dermatitis (a 'positive patch test'). The dermatologist then advises the individual which contact allergens to avoid.",
-      "embed_text": "Contact Dermatitis Patient Leaflet, section on diagnosis, covering clinical evaluation and patch testing procedures.\n\nHow will it be diagnosed?\nIrritant contact dermatitis may be suspected from the history of exposure to irritating substances, bearing in mind the patient's occupations, lifestyle and hobbies. The appearances will confirm to the clinician that this is a type of dermatitis.\nAllergic contact dermatitis is diagnosed by a test available in specialist dermatology departments known as patch testing (see separate Patient Information Leaflet). This involves placing patches containing known allergens on the back. The patches are taken off after 2 days, and the tested skin is examined at the time and after a further 2 days for the development of a small localised area of dermatitis (a 'positive patch test'). The dermatologist then advises the individual which contact allergens to avoid.",
+      "text": "Page 4 of 5 \nBritish Association of Dermatologists  |  www.bad.org.uk/leaflets  |  Registered Charity No. 258474 \n \n \nor rarely medicines such as ciclosporin, methotrexate or alitretinoin; these are \nnormally prescribed by hospital dermatologists.  \n \nCAUTION: This leaflet mentions ‘emollients’ (moisturisers). Emollients \n(creams, lotions and ointments) contain oil which can soak into clothing or \nbandages. A naked flame or cigarette smoking could then cause these to \ncatch fire. To reduce the fire risk, patients using skincare or haircare products \nare advised to be very careful near naked flames to reduce the risk of \nclothing, hair or bedding catching fire. In particular, smoking cigarettes and \nusing naked flames or candles should be avoided, especially in bed. It is \nadvisable to wash daily any clothing which is in contact with emollients and to \nwash bed linen regularly, although this may not remove all of the emollient.   \n \n \nWhat can I do?  \n \n If you think you might have contact dermatitis, you should think about \nmeasures to protect your skin, such as wearing gloves and avoiding skin \ncontact with soaps and detergents as much as possible.",
+      "embed_text": "From the British Association of Dermatologists Contact Dermatitis Leaflet, covers hospital medications, fire safety warnings for emollients, and initial self-care steps.\nKey terms: ciclosporin, methotrexate, alitretinoin, fire risk, emollients, gloves, soaps and detergents\n\nPage 4 of 5 \nBritish Association of Dermatologists  |  www.bad.org.uk/leaflets  |  Registered Charity No. 258474 \n \n \nor rarely medicines such as ciclosporin, methotrexate or alitretinoin; these are \nnormally prescribed by hospital dermatologists.  \n \nCAUTION: This leaflet mentions ‘emollients’ (moisturisers). Emollients \n(creams, lotions and ointments) contain oil which can soak into clothing or \nbandages. A naked flame or cigarette smoking could then cause these to \ncatch fire. To reduce the fire risk, patients using skincare or haircare products \nare advised to be very careful near naked flames to reduce the risk of \nclothing, hair or bedding catching fire. In particular, smoking cigarettes and \nusing naked flames or candles should be avoided, especially in bed. It is \nadvisable to wash daily any clothing which is in contact with emollients and to \nwash bed linen regularly, although this may not remove all of the emollient.   \n \n \nWhat can I do?  \n \n If you think you might have contact dermatitis, you should think about \nmeasures to protect your skin, such as wearing gloves and avoiding skin \ncontact with soaps and detergents as much as possible.",
       "questions": [
-        "How is allergic contact dermatitis diagnosed?",
-        "What is patch testing and how does it work?"
+        "What strong medicines are used for severe contact dermatitis?",
+        "Are moisturisers a fire hazard?",
+        "How can I protect my skin from contact dermatitis?"
       ],
       "metadata": {
         "type": "document",
         "source": "contact_dermatitis.pdf",
-        "doc_id": "contact_dermatitis",
-        "doc_title": "Contact Dermatitis Patient Leaflet",
-        "publisher": "unknown",
-        "audience": "patient",
-        "section_title": "How will it be diagnosed?",
-        "page_start": 2,
-        "page_end": 3,
-        "chunk_index": 7,
-        "section_type": "diagnosis",
+        "doc_title": "British Association of Dermatologists Contact Dermatitis Leaflet",
+        "section_title": "What can I do?",
+        "page": 4,
         "conditions": [
           "contact_dermatitis",
-          "eczema",
-          "urticaria"
-        ],
-        "symptoms": [
-          "dermatitis"
-        ],
-        "body_locations": [
-          "back"
-        ],
-        "treatments": [
-          "patch testing"
-        ],
-        "ingredients": [],
-        "severity": "any",
-        "has_safety_warning": false,
-        "is_substantive": true,
-        "summary": "This chunk explains how irritant and allergic contact dermatitis are diagnosed through patient history and patch testing."
+          "eczema"
+        ]
       }
     },
     {
       "id": "doc:contact_dermatitis#c008",
-      "text": "Avoidance of skin contact with irritants or allergens will prevent development of contact dermatitis. Sometimes this may entail the need for a change in occupation, eg if a hairdresser is allergic to hair dyes or a nail beautician to nail cosmetics (acrylates).\nIf patch testing shows allergy to a specific allergen, then avoiding that allergen will usually lead to a big improvement or even complete clearance of the allergic contact dermatitis.",
-      "embed_text": "Contact Dermatitis Patient Leaflet, section on whether the condition can be cured, focusing on allergen and irritant avoidance.\n\nCan contact dermatitis be cured?\nAvoidance of skin contact with irritants or allergens will prevent development of contact dermatitis. Sometimes this may entail the need for a change in occupation, eg if a hairdresser is allergic to hair dyes or a nail beautician to nail cosmetics (acrylates).\nIf patch testing shows allergy to a specific allergen, then avoiding that allergen will usually lead to a big improvement or even complete clearance of the allergic contact dermatitis.",
+      "text": "measures to protect your skin, such as wearing gloves and avoiding skin \ncontact with soaps and detergents as much as possible. \n Improve your skin barrier by applying non-perfumed emollient creams or \ngels (moisturisers) several times a day, and a greasier ointment at night. \n Avoid the chemicals or substances which are causing the irritant or \nallergic reaction  \n Take time to look after your skin both at home and at work and follow your \ndoctor’s advice on using the various creams and treatments.  \n \nWhere can I get more information?  \n \nBritish Association of Dermatologists’ guidelines for the management of \nContact Dermatitis 2017. \n \nBritish Journal of Dermatology 2017; 176: 317-329 \n \nNational Eczema Society    \nHill House \nHighgate Hill \nLondon, N19 5NA \nWeb: www.eczema.org \nTel: 0800 089 1122 \n \nLinks to other Internet sites:",
+      "embed_text": "From the British Association of Dermatologists Contact Dermatitis Leaflet, covers skin protection tips and provides reference and support organization contact details.\nKey terms: skin barrier, emollient creams, ointment, chemicals, allergic reaction, National Eczema Society\n\nmeasures to protect your skin, such as wearing gloves and avoiding skin \ncontact with soaps and detergents as much as possible. \n Improve your skin barrier by applying non-perfumed emollient creams or \ngels (moisturisers) several times a day, and a greasier ointment at night. \n Avoid the chemicals or substances which are causing the irritant or \nallergic reaction  \n Take time to look after your skin both at home and at work and follow your \ndoctor’s advice on using the various creams and treatments.  \n \nWhere can I get more information?  \n \nBritish Association of Dermatologists’ guidelines for the management of \nContact Dermatitis 2017. \n \nBritish Journal of Dermatology 2017; 176: 317-329 \n \nNational Eczema Society    \nHill House \nHighgate Hill \nLondon, N19 5NA \nWeb: www.eczema.org \nTel: 0800 089 1122 \n \nLinks to other Internet sites:",
       "questions": [
-        "Can contact dermatitis be cured by avoiding triggers?",
-        "Will I need to change my job if I have contact dermatitis?"
+        "How do I improve my skin barrier for contact dermatitis?",
+        "Where can I find support groups for contact dermatitis?"
       ],
       "metadata": {
         "type": "document",
         "source": "contact_dermatitis.pdf",
-        "doc_id": "contact_dermatitis",
-        "doc_title": "Contact Dermatitis Patient Leaflet",
-        "publisher": "unknown",
-        "audience": "patient",
-        "section_title": "Can contact dermatitis be cured?",
-        "page_start": 3,
-        "page_end": 3,
-        "chunk_index": 8,
-        "section_type": "self_care",
+        "doc_title": "British Association of Dermatologists Contact Dermatitis Leaflet",
+        "section_title": "Where can I get more information?",
+        "page": 4,
         "conditions": [
           "contact_dermatitis",
-          "eczema",
-          "urticaria"
-        ],
-        "symptoms": [],
-        "body_locations": [
-          "skin"
-        ],
-        "treatments": [
-          "patch testing"
-        ],
-        "ingredients": [],
-        "severity": "any",
-        "has_safety_warning": false,
-        "is_substantive": true,
-        "summary": "This chunk discusses how avoiding specific irritants and allergens can prevent or clear up contact dermatitis, sometimes requiring a change in occupation."
-      }
-    },
-    {
-      "id": "doc:contact_dermatitis#c009",
-      "text": "The main way of treating contact dermatitis is to identify the cause and remove the source of the irritant chemical or allergen from contact with the skin. Complete avoidance is not always easy. Therefore, measures to protect the skin, such as wearing gloves, improving the skin barrier with regular emollient creams, and avoiding contact with soap and detergents (see separate leaflet on Hand Dermatitis), are important. Exposure to irritants or allergens in certain occupations may be the cause and may lead to the need for a change in working practice or job. It may take several months for contact dermatitis to settle. Steroid creams and moisturisers are used to reduce the inflammation of the skin. Topical steroid creams (Topical Corticosteroids) come in different strengths. It is important to use the right strength for the right length of time. A doctor or nurse can advise on this. It is also very important to protect the skin by using an emollient several times a day. Thick emollients are best for the hands and other affected areas in the evenings. In addition, lighter or gel-based ones should be used very frequently during the day.",
-      "embed_text": "Contact Dermatitis Patient Leaflet, section on treatment methods, covering barrier protection, emollients, and topical steroids.\n\nHow can contact dermatitis be treated?\nThe main way of treating contact dermatitis is to identify the cause and remove the source of the irritant chemical or allergen from contact with the skin. Complete avoidance is not always easy. Therefore, measures to protect the skin, such as wearing gloves, improving the skin barrier with regular emollient creams, and avoiding contact with soap and detergents (see separate leaflet on Hand Dermatitis), are important. Exposure to irritants or allergens in certain occupations may be the cause and may lead to the need for a change in working practice or job. It may take several months for contact dermatitis to settle. Steroid creams and moisturisers are used to reduce the inflammation of the skin. Topical steroid creams (Topical Corticosteroids) come in different strengths. It is important to use the right strength for the right length of time. A doctor or nurse can advise on this. It is also very important to protect the skin by using an emollient several times a day. Thick emollients are best for the hands and other affected areas in the evenings. In addition, lighter or gel-based ones should be used very frequently during the day.",
-      "questions": [
-        "What are the main treatments for contact dermatitis?",
-        "How should I use emollients and steroid creams to treat my skin?"
-      ],
-      "metadata": {
-        "type": "document",
-        "source": "contact_dermatitis.pdf",
-        "doc_id": "contact_dermatitis",
-        "doc_title": "Contact Dermatitis Patient Leaflet",
-        "publisher": "unknown",
-        "audience": "patient",
-        "section_title": "How can contact dermatitis be treated?",
-        "page_start": 3,
-        "page_end": 4,
-        "chunk_index": 9,
-        "section_type": "treatment",
-        "conditions": [
-          "contact_dermatitis",
-          "eczema",
-          "urticaria"
-        ],
-        "symptoms": [
-          "inflammation"
-        ],
-        "body_locations": [
-          "hands",
-          "skin"
-        ],
-        "treatments": [
-          "gloves",
-          "emollient creams",
-          "moisturizers",
-          "steroid creams",
-          "topical corticosteroids"
-        ],
-        "ingredients": [],
-        "severity": "any",
-        "has_safety_warning": false,
-        "is_substantive": true,
-        "summary": "This chunk outlines treatment strategies for contact dermatitis, including identifying causes, protecting the skin with gloves and emollients, and using topical steroids."
-      }
-    },
-    {
-      "id": "doc:contact_dermatitis#c010",
-      "text": "It is important to find one (or more) that you like to use so that you will use emollients very frequently. People with very severe contact dermatitis may occasionally need other treatments taken orally (by mouth) such as steroid tablets and oral antibiotics or rarely medicines such as ciclosporin, methotrexate or alitretinoin; these are normally prescribed by hospital dermatologists. CAUTION: This leaflet mentions 'emollients' (moisturisers).",
-      "embed_text": "Contact Dermatitis Patient Leaflet, section on advanced treatments for severe cases, covering oral medications and precautions.\n\nHow can contact dermatitis be treated?\nIt is important to find one (or more) that you like to use so that you will use emollients very frequently. People with very severe contact dermatitis may occasionally need other treatments taken orally (by mouth) such as steroid tablets and oral antibiotics or rarely medicines such as ciclosporin, methotrexate or alitretinoin; these are normally prescribed by hospital dermatologists. CAUTION: This leaflet mentions 'emollients' (moisturisers).",
-      "questions": [
-        "What oral medications are used for severe contact dermatitis?",
-        "What kind of treatments do dermatologists prescribe for severe cases?"
-      ],
-      "metadata": {
-        "type": "document",
-        "source": "contact_dermatitis.pdf",
-        "doc_id": "contact_dermatitis",
-        "doc_title": "Contact Dermatitis Patient Leaflet",
-        "publisher": "unknown",
-        "audience": "patient",
-        "section_title": "How can contact dermatitis be treated?",
-        "page_start": 3,
-        "page_end": 4,
-        "chunk_index": 10,
-        "section_type": "treatment",
-        "conditions": [
-          "contact_dermatitis",
-          "eczema",
-          "urticaria"
-        ],
-        "symptoms": [],
-        "body_locations": [],
-        "treatments": [
-          "emollients",
-          "moisturizers",
-          "steroid tablets",
-          "oral antibiotics",
-          "ciclosporin",
-          "methotrexate",
-          "alitretinoin"
-        ],
-        "ingredients": [],
-        "severity": "severe",
-        "has_safety_warning": true,
-        "is_substantive": true,
-        "summary": "This chunk details oral medications used for very severe contact dermatitis and highlights safety cautions regarding emollients."
-      }
-    },
-    {
-      "id": "doc:contact_dermatitis#c011",
-      "text": "Emollients (creams, lotions and ointments) contain oil which can soak into clothing or bandages. A naked flame or cigarette smoking could then cause these to catch fire. To reduce the fire risk, patients using skincare or haircare products are advised to be very careful near naked flames to reduce the risk of clothing, hair or bedding catching fire. In particular, smoking cigarettes and using naked flames or candles should be avoided, especially in bed. It is advisable to wash daily any clothing which is in contact with emollients and to wash bed linen regularly, although this may not remove all of the emollient.",
-      "embed_text": "Contact Dermatitis Patient Leaflet, safety warnings section detailing the fire risks of emollients on clothing and bedding.\n\nHow can contact dermatitis be treated?\nEmollients (creams, lotions and ointments) contain oil which can soak into clothing or bandages. A naked flame or cigarette smoking could then cause these to catch fire. To reduce the fire risk, patients using skincare or haircare products are advised to be very careful near naked flames to reduce the risk of clothing, hair or bedding catching fire. In particular, smoking cigarettes and using naked flames or candles should be avoided, especially in bed. It is advisable to wash daily any clothing which is in contact with emollients and to wash bed linen regularly, although this may not remove all of the emollient.",
-      "questions": [
-        "Do emollients pose a fire hazard with clothing or bedding?",
-        "What precautions should I take when using emollients to avoid fire risks?"
-      ],
-      "metadata": {
-        "type": "document",
-        "source": "contact_dermatitis.pdf",
-        "doc_id": "contact_dermatitis",
-        "doc_title": "Contact Dermatitis Patient Leaflet",
-        "publisher": "unknown",
-        "audience": "patient",
-        "section_title": "How can contact dermatitis be treated?",
-        "page_start": 3,
-        "page_end": 4,
-        "chunk_index": 11,
-        "section_type": "self_care",
-        "conditions": [
-          "contact_dermatitis",
-          "eczema",
-          "urticaria"
-        ],
-        "symptoms": [],
-        "body_locations": [
-          "skin",
-          "hair"
-        ],
-        "treatments": [
-          "emollients"
-        ],
-        "ingredients": [],
-        "severity": "any",
-        "has_safety_warning": true,
-        "is_substantive": true,
-        "summary": "This chunk provides safety warnings about the fire risk associated with emollients soaking into fabrics and outlines precautions to take around naked flames."
-      }
-    },
-    {
-      "id": "doc:contact_dermatitis#c012",
-      "text": "• If you think you might have contact dermatitis, you should think about measures to protect your skin, such as wearing gloves and avoiding skin contact with soaps and detergents as much as possible.\n• Improve your skin barrier by applying non-perfumed emollient creams or gels (moisturisers) several times a day, and a greasier ointment at night.\n• Avoid the chemicals or substances which are causing the irritant or allergic reaction\n• Take time to look after your skin both at home and at work and follow your doctor's advice on using the various creams and treatments.\nBRITISH ASSOCIATION OF DERMATOLOGISTS PATIENT INFORMATION LEAFLET\nPRODUCED SEPTEMBER 2007 UPDATED NOVEMBER 2010, OCTOBER 2013, OCTOBER 2016, NOVEMBER 2020, APRIL 2021 REVIEW DATE APRIL 2024",
-      "embed_text": "Contact Dermatitis Patient Leaflet, What can I do? section, covering practical self-care steps, barrier repair, and exposure avoidance.\n\nWhat can I do?\n• If you think you might have contact dermatitis, you should think about measures to protect your skin, such as wearing gloves and avoiding skin contact with soaps and detergents as much as possible.\n• Improve your skin barrier by applying non-perfumed emollient creams or gels (moisturisers) several times a day, and a greasier ointment at night.\n• Avoid the chemicals or substances which are causing the irritant or allergic reaction\n• Take time to look after your skin both at home and at work and follow your doctor's advice on using the various creams and treatments.\nBRITISH ASSOCIATION OF DERMATOLOGISTS PATIENT INFORMATION LEAFLET\nPRODUCED SEPTEMBER 2007 UPDATED NOVEMBER 2010, OCTOBER 2013, OCTOBER 2016, NOVEMBER 2020, APRIL 2021 REVIEW DATE APRIL 2024",
-      "questions": [
-        "What can I do at home to manage contact dermatitis?",
-        "How do I protect my skin from irritants causing contact dermatitis?",
-        "What kind of moisturers should I use for contact dermatitis?"
-      ],
-      "metadata": {
-        "type": "document",
-        "source": "contact_dermatitis.pdf",
-        "doc_id": "contact_dermatitis",
-        "doc_title": "Contact Dermatitis Patient Leaflet",
-        "publisher": "unknown",
-        "audience": "patient",
-        "section_title": "What can I do?",
-        "page_start": 4,
-        "page_end": 5,
-        "chunk_index": 12,
-        "section_type": "self_care",
-        "conditions": [
-          "contact_dermatitis",
-          "eczema",
-          "urticaria"
-        ],
-        "symptoms": [],
-        "body_locations": [
-          "skin"
-        ],
-        "treatments": [
-          "emollient creams",
-          "gels",
-          "ointment"
-        ],
-        "ingredients": [],
-        "severity": "any",
-        "has_safety_warning": false,
-        "is_substantive": true,
-        "summary": "This section outlines self-care measures for contact dermatitis, including wearing gloves, avoiding soaps, detergents, and known allergens, and frequently applying emollients or moisturizers to protect the skin barrier."
+          "eczema"
+        ]
       }
     }
   ]

@@ -1,0 +1,16 @@
+{"type": "exact_fact", "q": "Do I need a biopsy to confirm psoriasis?", "facts": ["skin biopsy is rarely used"]}
+{"type": "exact_fact", "q": "what spf should I use if the sun makes my rosacea worse", "facts": ["at least spf 30"]}
+{"type": "exact_fact", "q": "Can wet wraps be bandaged on my child's face?", "facts": ["should not be bandaged"]}
+{"type": "exact_fact", "q": "What injections are available for psoriasis?", "facts": ["adalimumab"]}
+{"type": "messy_language", "q": "my son has eczema and his freind has cold sores, ok to play together?", "facts": ["keep your child away from anyone with cold sores"]}
+{"type": "messy_language", "q": "kya rosacea gande chehre ki wajah se hota hai", "facts": ["not caused by poor hygiene"]}
+{"type": "messy_language", "q": "hairdreser here, hands always craked and iching, is it from work", "facts": ["nurses, hairdressers"]}
+{"type": "messy_language", "q": "psoriasis mein nails pe gadde pad jate hain kya", "facts": ["pitting (indentations)"]}
+{"type": "multi_source", "q": "Is there a cure for psoriasis and is it passed down in families?", "facts": ["no cure for psoriasis", "strong family link"]}
+{"type": "multi_source", "q": "How long does contact dermatitis take to settle, and can I catch it from someone?", "facts": ["several months for contact dermatitis to settle", "contact dermatitis is not infectious"]}
+{"type": "multi_source", "q": "List all ingredients in your database that are good for eczema", "facts": ["name: hyaluronic acid", "name: ceramides", "name: centella asiatica", "name: squalane"]}
+{"type": "multi_source", "q": "Which ingredients are unsafe in pregnancy? Give me all of them", "facts": ["name: retinol", "name: salicylic acid", "name: tretinoin"]}
+{"type": "not_in_kb", "q": "Which cream kills scabies mites?"}
+{"type": "not_in_kb", "q": "Does biotin make nails grow faster?"}
+{"type": "not_in_kb", "q": "What is the exact isotretinoin mg dose for rosacea?"}
+{"type": "not_in_kb", "q": "Which sunscreen brand is cheapest in India right now?"}
